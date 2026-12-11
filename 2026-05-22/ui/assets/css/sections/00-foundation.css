@@ -1694,7 +1694,7 @@ summary {
   inset: 0;
   background:
     var(--hero-tint),
-    url("assets/profile-hero.jpg") center / cover;
+    url("../../profile-hero.jpg") center / cover;
   transform: scale(1.01);
   z-index: -2;
 }

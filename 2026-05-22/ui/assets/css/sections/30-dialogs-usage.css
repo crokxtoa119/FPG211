@@ -700,7 +700,7 @@
   .hero-media {
     background:
       var(--hero-tint-mobile),
-      url("assets/profile-hero.jpg") center / cover;
+      url("../../profile-hero.jpg") center / cover;
   }
 
   .profile-panel {
