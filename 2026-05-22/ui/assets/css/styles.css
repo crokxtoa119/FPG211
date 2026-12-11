@@ -1696,7 +1696,7 @@ summary {
   inset: 0;
   background:
     var(--hero-tint),
-    url("sections/assets/profile-hero.jpg") center / cover;
+    url("../profile-hero.jpg") center / cover;
   transform: scale(1.01);
   z-index: -2;
 }
@@ -9987,7 +9987,7 @@ html[lang="ko"] .faq-feedback-strip h2 {
   .hero-media {
     background:
       var(--hero-tint-mobile),
-      url("sections/assets/profile-hero.jpg") center / cover;
+      url("../profile-hero.jpg") center / cover;
   }
 
   .profile-panel {
