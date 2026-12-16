@@ -1,0 +1,36 @@
+/* Keyboard focus, last so it wins.
+
+   Earlier sections restyle hover and focus together and some of them drop
+   the outline or change the text colour, which left a few controls with no
+   visible focus (dialog close buttons, the cookie dialog's buttons) and made
+   the primary button's label vanish on hover and focus in the dark theme.
+   This section gives every interactive control one ring in the brand colour
+   and keeps the primary button's label readable. Text fields keep their own
+   focus styling. */
+
+html[data-theme] body :is(
+  a[href],
+  button,
+  summary,
+  [role="button"],
+  [role="switch"],
+  [role="tab"],
+  [role="menuitem"],
+  [role="option"],
+  [tabindex]:not([tabindex="-1"]):not(input):not(textarea):not(select)
+):focus-visible {
+  outline: 2px solid var(--brand, var(--accent)) !important;
+  outline-offset: 2px !important;
+}
+
+/* The primary button keeps its own label colour on hover and focus. */
+html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a):is(:hover, :focus-visible),
+html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
+  color: var(--m-action-ink, var(--action-ink));
+}
+
+/* The skip link moves focus to the start of the page content. That block is
+   not a control, so it needs no ring of its own. */
+[data-skip-target]:focus {
+  outline: none;
+}
