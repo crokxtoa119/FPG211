@@ -515,7 +515,9 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-settings-actions {
   display: flex;
-  flex-direction: row-reverse;
+  /* The buttons sit in the same order on screen as in the page, so Tab moves
+     left to right: "Essential only" first, then "Save". */
+  flex-direction: row;
   gap: 8px;
   margin-top: 12px;
 }

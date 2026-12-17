@@ -559,7 +559,7 @@ const createSettingsDialog = () => {
           <a href="/privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
           <a href="/privacy#cookies" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
         </div>
-        <div class="cookie-choice-list" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
+        <div class="cookie-choice-list" role="group" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
           <div class="cookie-choice is-required">
             <span class="cookie-choice-copy">
               <strong data-i18n="settings.cookieEssentialTitle">필수 사이트 기능</strong>
@@ -580,8 +580,8 @@ const createSettingsDialog = () => {
         </div>
         <p class="cookie-settings-status" data-cookie-settings-status role="status" aria-live="polite"></p>
         <div class="cookie-settings-actions">
-          <button class="button cookie-settings-save" type="button" data-cookie-settings-save data-i18n="settings.cookieSave">설정 저장</button>
           <button class="button cookie-settings-essential" type="button" data-cookie-settings-essential data-i18n="settings.cookieEssentialOnly">필수 기능만 사용</button>
+          <button class="button cookie-settings-save" type="button" data-cookie-settings-save data-i18n="settings.cookieSave">설정 저장</button>
         </div>
       </div>
     </div>
@@ -4727,6 +4727,18 @@ window.addEventListener("resize", positionOpenSelectMenus);
 window.addEventListener("scroll", positionOpenSelectMenus, { passive: true });
 desktopSidebarQuery.addEventListener("change", syncNavigationToggleLabel);
 
+// Tell assistive technology which list of links the menu button opens
+// (or, on desktop, collapses into the sidebar's icon rail).
+const linkMenuButtonToMenu = () => {
+  if (!mobileMenuButton) return;
+  const menu = mobileMenuButton.closest(".topbar")?.querySelector("[data-mobile-menu]") || mobileMenu;
+  if (!menu) return;
+  if (!menu.id) menu.id = "site-menu";
+  mobileMenuButton.setAttribute("aria-controls", menu.id);
+};
+
+linkMenuButtonToMenu();
+
 mobileMenuButton?.addEventListener("click", () => {
   if (
     desktopSidebarQuery.matches &&
@@ -5217,6 +5229,26 @@ const setupSkipLink = () => {
         element.getClientRects().length > 0,
     ) || null;
 
+  // The window toolbar (and, on narrow screens, the top bar) stays stuck to
+  // the top while the page scrolls. Measure how far down the lowest of them
+  // reaches when stuck, so the skip target lands just below it instead of
+  // underneath. The sidebar is also sticky but runs down the side, so tall
+  // bars are left out.
+  const stickyHeaderOffset = (target) => {
+    const targetRect = target.getBoundingClientRect();
+    let offset = 0;
+    main.querySelectorAll(":scope > .topbar, :scope > [data-content-toolbar]").forEach((bar) => {
+      const style = getComputedStyle(bar);
+      if (style.position !== "sticky" && style.position !== "fixed") return;
+      const rect = bar.getBoundingClientRect();
+      if (!rect.height || rect.height > window.innerHeight / 2) return;
+      if (rect.right <= targetRect.left || rect.left >= targetRect.right) return;
+      const stuckTop = Number.parseFloat(style.top) || 0;
+      offset = Math.max(offset, stuckTop + rect.height);
+    });
+    return offset ? Math.ceil(offset + 12) : 0;
+  };
+
   document.addEventListener("click", (event) => {
     const link = event.target instanceof Element ? event.target.closest('a.skip-link[href="#main-content"]') : null;
     if (!link) return;
@@ -5226,6 +5258,7 @@ const setupSkipLink = () => {
     event.preventDefault();
     if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
     target.dataset.skipTarget = "";
+    target.style.scrollMarginTop = `${stickyHeaderOffset(target)}px`;
     target.focus({ preventScroll: true });
     target.scrollIntoView({ block: "start" });
   });

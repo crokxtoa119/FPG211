@@ -439,7 +439,12 @@ const enhanceSidebarNavigation = () => {
 
       const menu = document.createElement("div");
       menu.className = "nav-group-menu";
+      menu.id = `${triggerId}-menu`;
+      // A plain div cannot carry a name; role="group" lets screen readers
+      // announce the group's label when focus moves into its links.
+      menu.setAttribute("role", "group");
       menu.setAttribute("aria-labelledby", triggerId);
+      trigger.setAttribute("aria-controls", menu.id);
 
       const sectionLabel = document.createElement("span");
       sectionLabel.className = "nav-section-label";
