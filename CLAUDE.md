@@ -25,6 +25,13 @@ with its own grouped menu, so a new page must be added to the list there too.
 The right-click menu and the floating scroll buttons are not in the HTML.
 `ui/assets/js/script.js` creates them (`ensureContextMenu`, `ensureScrollActions`).
 
+## Design tokens
+
+`ui/assets/css/sections/02-tokens.css` names the colours, spacing, type sizes,
+weights and line heights. New and rewritten CSS uses those (`var(--space-4)`,
+`var(--text-sm)`, `var(--color-line)`) instead of raw values. Corner radii are
+`--radius-sm/md/lg`, set in `80-minimal.css`.
+
 ## Cache version
 
 CSS and JS URLs carry `?v=20261022-<tag>` and `ui/sw.js` has a matching
