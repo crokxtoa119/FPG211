@@ -3430,7 +3430,7 @@ html[lang="ko"] .home-subscribe h2 {
    value changes here and nowhere else.
 
    Colours are the dark theme by default; the light theme overrides them
-   below. Corner radii are set in 80-minimal.css (--radius-sm/md/lg), because
+   below. The corner radii --radius-sm/md/lg are set in 80-minimal.css, because
    an earlier layer also sets those names.
 --------------------------------------------------------------------------- */
 
@@ -3483,6 +3483,10 @@ html[lang="ko"] .home-subscribe h2 {
   --leading-snug: 1.25;
   --leading-normal: 1.5;
   --leading-relaxed: 1.7;
+
+  /* Shape */
+  --radius-pill: 999px;
+  --size-control: 40px;
 }
 
 :root[data-theme="light"] {
@@ -22932,14 +22936,14 @@ html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
 }
 
 html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])),
-html:root[data-theme] body main.shell :is(.updates-action-link, .bio-hero-actions a, .sitemap-xml-link) {
+html:root[data-theme] body main.shell :is(.updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a) {
   background: transparent;
   color: var(--m-ink);
   border: 1px solid var(--m-line-strong);
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a):is(:hover, :focus-visible) {
   background: var(--m-hover);
   transform: none;
 }
@@ -23383,6 +23387,35 @@ html:root[data-theme="light"] body :is(.status-overall-card, .status-list articl
 html:root[data-theme="light"] body :is(.nav-search-button, .sidebar-search) kbd,
 html:root[data-nav-layout="sidebar"][data-theme="light"] body .topbar :is(.nav-links .nav-search-button, .sidebar-search) kbd {
   color: #555555;
+}
+
+/* ---- 82-buttons.css ---- */
+/* ---------------------------------------------------------------------------
+   Buttons
+   Every action button in page content has one shape: a 40px pill with 14px
+   semibold text. Colour comes from the minimal layer (solid for the primary
+   action, outlined for the rest); this file only sets the shape, so a button
+   looks the same whichever page and class it comes from.
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell :is(
+  .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
+  .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
+  .creator-resource-links > a, .terms-related-links > a
+) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  height: auto;
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: normal;
+  text-transform: none;
 }
 
 /* ---- 90-focus.css ---- */

@@ -1,0 +1,27 @@
+/* ---------------------------------------------------------------------------
+   Buttons
+   Every action button in page content has one shape: a 40px pill with 14px
+   semibold text. Colour comes from the minimal layer (solid for the primary
+   action, outlined for the rest); this file only sets the shape, so a button
+   looks the same whichever page and class it comes from.
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell :is(
+  .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
+  .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
+  .creator-resource-links > a, .terms-related-links > a
+) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  height: auto;
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: normal;
+  text-transform: none;
+}
