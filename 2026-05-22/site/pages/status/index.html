@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Status · First PrizeGames</title>
+    <meta name="description" content="Live browser-based checks for First PrizeGames site responses, core routes, shared assets, and connectivity." />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/status" />
+    <meta property="og:title" content="Status · First PrizeGames" />
+    <meta property="og:description" content="Check current First PrizeGames site responses, core routes, shared assets, and browser connectivity." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/status" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <meta property="og:image:width" content="1586" />
+    <meta property="og:image:height" content="992" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Status · First PrizeGames" />
+    <meta name="twitter:description" content="Check current First PrizeGames site responses, core routes, shared assets, and browser connectivity." />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <!--@include head-icons-->
+    <script>
+      (() => {
+        const b = (value, fallback = false) => [true, "true", "1", "on"].includes(value) ? true : [false, "false", "0", "off"].includes(value) ? false : fallback;
+        const savedTheme = ["dark", "light", "lights-off", "system"].includes(localStorage.getItem("profile-theme")) ? localStorage.getItem("profile-theme") : "dark";
+        document.documentElement.dataset.themePreference = savedTheme;
+        document.documentElement.dataset.theme = savedTheme === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : savedTheme;
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
+        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
+          .map((language) => String(language || "").toLowerCase())
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
+        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
+        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.kidMode = "off";
+        document.documentElement.dataset.navLayout = "sidebar";
+        document.documentElement.dataset.sidebarCollapsed = b(localStorage.getItem("profile-sidebar-collapsed"), false) ? "true" : "false";
+      })();
+    </script>
+    <!--@include stylesheet-->
+  </head>
+  <body class="status-body">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <main class="shell trust-page status-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="상태 안내 메뉴">
+        <a class="brand-logo" href="/" aria-label="Home"><img src="/assets/logo.png" alt="" width="537" height="532" /><span>FP</span></a>
+        <button class="mobile-menu-button" type="button" aria-expanded="false" data-mobile-menu-toggle><span data-i18n="nav.menu">Menu</span><svg class="mobile-menu-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></button>
+        <div class="nav-links" data-mobile-menu>
+          <a href="/"><span data-i18n="nav.home">Home</span></a>
+          <a href="/trust"><span data-i18n="nav.trust">Trust Center</span></a>
+          <a href="/security"><span data-i18n="nav.security">Security</span></a>
+          <a href="/settings"><span data-i18n="nav.settings">Settings</span></a>
+        </div>
+      </nav>
+      <section class="trust-hero status-live-hero" aria-labelledby="status-title">
+        <div>
+          <p class="eyebrow" data-i18n="status.eyebrow">상태 안내</p>
+          <h1 id="status-title" data-i18n="status.title">사이트 운영 상태</h1>
+          <p data-i18n="status.lead">이 페이지가 열려 있는 동안 30초마다 사이트 응답과 주요 경로를 확인합니다.</p>
+          <button class="button ghost status-check-button" type="button" data-status-refresh>
+            <span data-i18n="status.checkNow">지금 확인</span>
+          </button>
+        </div>
+        <div class="trust-status-card status-overall-card" data-status-state="checking" aria-live="polite" aria-atomic="true">
+          <div class="status-overall-heading">
+            <span data-i18n="status.overallLabel">현재 상태</span>
+            <span class="status-live-label"><i aria-hidden="true"></i><span data-i18n="status.live">실시간</span></span>
+          </div>
+          <strong data-status-overall data-i18n="status.stateChecking">확인 중</strong>
+          <p data-status-summary data-i18n="status.checkingBody">최신 응답을 확인하고 있습니다.</p>
+          <dl class="status-overall-meta">
+            <div>
+              <dt data-i18n="status.lastChecked">마지막 확인</dt>
+              <dd data-status-checked>--</dd>
+            </div>
+            <div>
+              <dt data-i18n="status.responseTime">응답 시간</dt>
+              <dd data-status-latency>--</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="status-list" aria-label="상태 확인 항목" data-i18n-aria-label="status.checksLabel">
+        <article data-status-item="health" data-status-state="checking">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <div>
+            <div class="status-item-heading"><strong data-i18n="status.healthTitle">사이트 응답</strong><span data-status-label data-i18n="status.stateChecking">확인 중</span></div>
+            <p data-i18n="status.healthBody">배포 환경의 상태 응답이 정상적으로 도착하는지 확인합니다.</p>
+            <small data-status-detail>--</small>
+          </div>
+        </article>
+        <article data-status-item="routes" data-status-state="checking">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <div>
+            <div class="status-item-heading"><strong data-i18n="status.routesTitle">주요 공개 경로</strong><span data-status-label data-i18n="status.stateChecking">확인 중</span></div>
+            <p data-i18n="status.routesBody">홈, 소개, 설정, 개인정보 처리방침의 응답을 확인합니다.</p>
+            <small data-status-detail>--</small>
+          </div>
+        </article>
+        <article data-status-item="assets" data-status-state="checking">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <div>
+            <div class="status-item-heading"><strong data-i18n="status.assetsTitle">화면 자산</strong><span data-status-label data-i18n="status.stateChecking">확인 중</span></div>
+            <p data-i18n="status.assetsBody">공통 스타일과 스크립트를 불러올 수 있는지 확인합니다.</p>
+            <small data-status-detail>--</small>
+          </div>
+        </article>
+        <article data-status-item="network" data-status-state="checking">
+          <span class="status-indicator" aria-hidden="true"></span>
+          <div>
+            <div class="status-item-heading"><strong data-i18n="status.networkTitle">브라우저 연결</strong><span data-status-label data-i18n="status.stateChecking">확인 중</span></div>
+            <p data-i18n="status.networkBody">현재 브라우저에서 사이트에 연결할 수 있는지 확인합니다.</p>
+            <small data-status-detail>--</small>
+          </div>
+        </article>
+      </section>
+      <p class="status-monitor-note" data-i18n="status.monitorNote">이 점검은 현재 브라우저에서 실행됩니다. 24시간 장애 기록과 알림에는 별도의 외부 모니터링이 필요합니다.</p>
+    </main>
+    <script src="../assets/js/translations.js?v=20261022-img1" defer></script>
+
+    <script src="../assets/js/navigation.js?v=20261022-img1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-img1" defer></script>
+    <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
+    <script src="../assets/js/status.js?v=20260721-member-news1" defer></script>
+  </body>
+</html>

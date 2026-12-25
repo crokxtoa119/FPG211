@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Trust Center · First PrizeGames</title>
+    <meta
+      name="description"
+      content="A trust center collecting privacy, security, accessibility, status, and legal information for the site."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/trust" />
+    <meta property="og:title" content="Trust Center · First PrizeGames" />
+    <meta property="og:description" content="Review privacy, security, accessibility, status, and legal information from one place." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/trust" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <meta property="og:image:width" content="1586" />
+    <meta property="og:image:height" content="992" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Trust Center · First PrizeGames" />
+    <meta name="twitter:description" content="Review privacy, security, accessibility, status, and legal information from one place." />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <!--@include head-icons-->
+    <script>
+      (() => {
+        const normalizeTheme = (theme) => ["dark", "light", "lights-off", "system"].includes(theme) ? theme : "dark";
+        const normalizeBoolean = (value, fallback = false) => {
+          if ([true, "true", "1", "on"].includes(value)) return true;
+          if ([false, "false", "0", "off"].includes(value)) return false;
+          return fallback;
+        };
+        const normalizeKidMode = (mode) => mode === "true" ? "strong" : ["soft", "strong"].includes(mode) ? mode : "off";
+        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme"));
+        document.documentElement.dataset.themePreference = savedTheme;
+        document.documentElement.dataset.theme = savedTheme === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : savedTheme;
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
+        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
+          .map((language) => String(language || "").toLowerCase())
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
+        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
+        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
+        document.documentElement.dataset.navLayout = "sidebar";
+        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
+          ? "true"
+          : "false";
+      })();
+    </script>
+    <!--@include stylesheet-->
+  </head>
+  <body class="trust-body">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <main class="shell trust-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="Trust Center menu">
+        <a class="brand-logo" href="/" aria-label="Home">
+          <img src="/assets/logo.png" alt="" width="537" height="532" loading="eager" decoding="async" draggable="false" />
+          <span>FP</span>
+        </a>
+        <button class="mobile-menu-button" type="button" aria-expanded="false" data-mobile-menu-toggle>
+          <span data-i18n="nav.menu">Menu</span>
+          <svg class="mobile-menu-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <div class="nav-links" data-mobile-menu>
+          <a href="/"><span data-i18n="nav.home">Home</span></a>
+          <a href="/about"><span data-i18n="nav.aboutUs">About us</span></a>
+          <a href="/settings"><span data-i18n="nav.settings">Settings</span></a>
+          <a href="/privacy"><span data-i18n="nav.privacy">Privacy Policy</span></a>
+          <a href="/feedback"><span data-i18n="nav.feedback">Feedback</span></a>
+        </div>
+      </nav>
+
+      <section class="trust-hero" aria-labelledby="trust-title">
+        <div>
+          <p class="eyebrow" data-i18n="trust.eyebrow">Trust Center</p>
+          <h1 id="trust-title" data-i18n="trust.title">신뢰와 운영에 관한 모든 정보</h1>
+          <p data-i18n="trust.lead">개인정보, 보안, 접근성, 서비스 상태, 법적 고지를 한곳에서 투명하게 안내합니다.</p>
+        </div>
+        <div class="trust-status-card" aria-label="Trust summary">
+          <span data-i18n="trust.summaryLabel">Current posture</span>
+          <strong data-i18n="trust.summaryValue">로컬 우선, 투명한 안내</strong>
+          <p data-i18n="trust.summaryBody">로그인 추적 쿠키 없이 브라우저 설정을 중심으로 작동합니다. 실시간 가용성 모니터링은 연결되어 있지 않습니다.</p>
+        </div>
+      </section>
+
+      <section class="trust-grid" aria-label="Trust documents">
+        <a href="/security">
+          <span data-i18n="nav.security">Security</span>
+          <strong data-i18n="trust.securityTitle">보안</strong>
+          <p data-i18n="trust.securityBody">브라우저 저장소, 알림 권한, 외부 서비스의 경계를 안내합니다.</p>
+        </a>
+        <a href="/status">
+          <span data-i18n="nav.status">Status</span>
+          <strong data-i18n="trust.statusTitle">운영 상태</strong>
+          <p data-i18n="trust.statusBody">주요 경로, 알림, 오프라인 지원, 공유 메타 정보를 안내합니다.</p>
+        </a>
+        <a href="/privacy">
+          <span data-i18n="nav.privacy">Privacy Policy</span>
+          <strong data-i18n="trust.privacyTitle">개인정보</strong>
+          <p data-i18n="trust.privacyBody">로컬 설정 저장, 쿠키 선택, 피드백 입력 범위를 안내합니다.</p>
+        </a>
+        <a href="/accessibility">
+          <span data-i18n="nav.accessibility">Accessibility</span>
+          <strong data-i18n="trust.accessTitle">접근성</strong>
+          <p data-i18n="trust.accessBody">키보드 이동, 대비, 언어, 모바일 표시 기준을 안내합니다.</p>
+        </a>
+        <a href="/terms">
+          <span data-i18n="nav.terms">Terms</span>
+          <strong data-i18n="trust.termsTitle">이용 기준</strong>
+          <p data-i18n="trust.termsBody">사이트 이용과 피드백 제출 기준을 안내합니다.</p>
+        </a>
+        <a href="/sitemap">
+          <span data-i18n="nav.sitemap">Sitemap</span>
+          <strong data-i18n="trust.sitemapTitle">사이트맵</strong>
+          <p data-i18n="trust.sitemapBody">공개 페이지와 정책 문서로 바로 이동합니다.</p>
+        </a>
+      </section>
+    </main>
+    <!--@include scripts-->
+  </body>
+</html>

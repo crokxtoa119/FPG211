@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Settings · First PrizeGames</title>
+    <meta
+      name="description"
+      content="Essential settings for theme, language, accessibility, security, profile, and context menu behavior."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/settings" />
+    <meta property="og:title" content="Settings · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="Adjust essential site preferences in a focused settings dialog."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/settings" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="683" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Settings · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="Adjust essential site preferences in a focused settings dialog."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <!--@include head-icons-->
+    <script>
+      (() => {
+        const normalizeTheme = (theme) => {
+          if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
+          if (["dim", "dark-mode", "true"].includes(theme)) return "dark";
+          if (["lightsout", "lights-out", "black", "off"].includes(theme)) return "lights-off";
+          return "";
+        };
+        const normalizeBoolean = (value, fallback = false) => {
+          if ([true, "true", "1", "on"].includes(value)) return true;
+          if ([false, "false", "0", "off"].includes(value)) return false;
+          return fallback;
+        };
+        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
+        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
+          .map((language) => String(language || "").toLowerCase())
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en")
+          ? "en"
+          : "ko";
+        document.documentElement.dataset.themePreference = savedTheme;
+        document.documentElement.dataset.theme = savedTheme === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : savedTheme;
+        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
+        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.kidMode = ["strong", "true"].includes(localStorage.getItem("profile-setting-kid-mode")) ? "strong" : "off";
+        document.documentElement.dataset.settingsRedesign = "false";
+        document.documentElement.dataset.navLayout = "sidebar";
+        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(
+          localStorage.getItem("profile-sidebar-collapsed"),
+          false,
+        )
+          ? "true"
+          : "false";
+      })();
+    </script>
+    <!--@include stylesheet-->
+  </head>
+  <body class="settings-body settings-full-body">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <div class="adblock-bait pub_300x250 adsbox text-ad" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+
+    <main class="shell settings-page settings-full" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="설정 메뉴" data-i18n-aria-label="aria.settingsMenu">
+    <!--@include nav-inner active="/settings"-->
+      </nav>
+      <header class="settings-page-header">
+        <p class="eyebrow" data-i18n="nav.settings">설정</p>
+        <h1 data-i18n="nav.settings">설정</h1>
+        <p data-i18n="settings.pageLead">테마, 언어, 접근성, 보안을 한곳에서 관리합니다.</p>
+        <label class="settings-search">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m16 16 5 5" /></svg>
+          <span class="sr-only" data-i18n="settings.searchLabel">설정 검색</span>
+          <input type="search" autocomplete="off" placeholder="설정 검색" data-settings-search data-i18n-placeholder="settings.searchPlaceholder" />
+        </label>
+        <p class="settings-search-empty" data-settings-search-empty hidden data-i18n="settings.searchEmpty">일치하는 설정이 없습니다.</p>
+      </header>
+      <section class="settings-modal" aria-labelledby="settings-modal-title">
+        <aside class="settings-modal-nav" aria-label="Settings sections">
+          <a class="settings-modal-close" href="/" aria-label="Close settings" data-i18n-aria-label="share.close">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </a>
+          <button class="settings-modal-tab is-active" type="button" data-settings-modal-tab="general">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1A2 2 0 1 1 4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1A2 2 0 1 1 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6h.1a1.7 1.7 0 0 0 1.9-.3l.1-.1A2 2 0 1 1 19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1A1.7 1.7 0 0 0 20.9 10h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z" /></svg>
+            <span data-i18n="settings.generalTab">일반</span>
+          </button>
+          <button class="settings-modal-tab" type="button" data-settings-modal-tab="accessibility">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2" /><path d="M4 8h16" /><path d="M12 6v6" /><path d="m8 21 4-9 4 9" /></svg>
+            <span data-i18n="nav.accessibility">Accessibility</span>
+          </button>
+          <button class="settings-modal-tab" type="button" data-settings-modal-tab="keyboard">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" /><path d="M7 10h.01M10 10h.01M13 10h.01M16 10h.01M7 14h10" /></svg>
+            <span data-i18n="settings.keyboardTab">키보드</span>
+          </button>
+          <button class="settings-modal-tab" type="button" data-settings-modal-tab="security">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+            <span data-i18n="nav.security">Security</span>
+          </button>
+          <button class="settings-modal-tab" type="button" data-settings-modal-tab="profile">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></svg>
+            <span data-settings-profile-tab-label data-i18n="settings.loginTab">로그인</span>
+          </button>
+          <button class="settings-modal-tab" type="button" data-settings-modal-tab="context">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h9l5 5v11H5z" /><path d="M14 4v5h5" /><path d="M8 13h8" /><path d="M8 17h5" /></svg>
+            <span data-i18n="settings.contextMenuTab">우클릭 메뉴</span>
+          </button>
+        </aside>
+
+        <div class="settings-modal-content">
+          <section class="settings-modal-panel is-active" data-settings-modal-panel="general" aria-labelledby="settings-modal-title">
+            <h2 id="settings-modal-title" data-i18n="settings.generalTab">일반</h2>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.themeTitle">테마</strong>
+                <span data-i18n="settings.themeBody">다크 또는 라이트 오프 모드 중에서 선택합니다.</span>
+              </div>
+              <div class="setting-select" data-theme-select>
+                <button class="setting-select-trigger" type="button" aria-expanded="false" data-theme-trigger>
+                  <span data-theme-label data-i18n="settings.themeDark">다크</span>
+                  <span class="setting-select-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></span>
+                </button>
+                <div class="setting-select-menu" role="listbox" data-theme-menu hidden>
+                  <button class="is-active" type="button" role="option" aria-selected="true" data-theme-choice="dark" data-i18n="settings.themeDark">다크</button>
+                  <button type="button" role="option" aria-selected="false" data-theme-choice="light" data-i18n="settings.themeLight">라이트</button>
+                  <button type="button" role="option" aria-selected="false" data-theme-choice="lights-off" data-i18n="settings.lightsOff">Lights Off</button>
+                  <button type="button" role="option" aria-selected="false" data-theme-choice="system" data-i18n="settings.themeSystem">시스템 설정</button>
+                </div>
+              </div>
+            </div>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.languageTitle">언어</strong>
+                <span data-i18n="settings.languageBody">사이트 전체에 표시할 언어를 선택합니다.</span>
+              </div>
+              <div class="setting-select" data-language-select>
+                <button class="setting-select-trigger" type="button" aria-expanded="false" data-language-trigger>
+                  <span data-language-label data-i18n="settings.languageAuto">자동 감지</span>
+                  <span class="setting-select-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></span>
+                </button>
+                <div class="setting-select-menu" role="listbox" data-language-menu hidden>
+                  <button class="is-active" type="button" role="option" aria-selected="true" data-language-choice="auto" data-i18n="settings.languageAuto">자동 감지</button>
+                  <button type="button" role="option" aria-selected="false" data-language-choice="ko" data-i18n="settings.languageKorean">한국어</button>
+                  <button type="button" role="option" aria-selected="false" data-language-choice="en" data-i18n="settings.languageEnglish">English</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="settings-modal-panel" data-settings-modal-panel="accessibility" hidden>
+            <h2 data-i18n="nav.accessibility">Accessibility</h2>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.kidModeTitle">화면 표시 보조</strong>
+                <span data-i18n="settings.kidModeBody">글자와 버튼을 키우고 대비를 높이며, 일부 전환 효과를 줄입니다.</span>
+              </div>
+              <button
+                class="toggle"
+                type="button"
+                aria-label="화면 표시 보조 꺼짐"
+                aria-pressed="false"
+                data-i18n-aria-label="settings.kidModeOff"
+                data-toggle-key="kid-mode"
+              ></button>
+            </div>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.accessibilityTitle">접근성</strong>
+                <span data-i18n="settings.accessibilityBody">키보드 이동, 언어, 화면 표시 보조, 모바일 지원 범위를 안내합니다.</span>
+              </div>
+              <a class="settings-modal-link" href="/accessibility" data-i18n="settings.accessibilityOpen">접근성 안내 보기</a>
+            </div>
+          </section>
+
+          <section class="settings-modal-panel" data-settings-modal-panel="keyboard" hidden>
+            <h2 data-i18n="settings.keyboardTab">키보드</h2>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.keyboardShortcutsTitle">사이트 단축키</strong>
+                <span data-i18n="settings.keyboardShortcutsBody">검색, 링크 복사, 공유 같은 사이트 전용 단축키를 사용합니다. 브라우저 기본 단축키는 그대로 유지됩니다.</span>
+              </div>
+              <button
+                class="toggle is-on"
+                type="button"
+                aria-label="사이트 단축키 켜짐"
+                aria-pressed="true"
+                data-i18n-aria-label="settings.keyboardShortcutsOn"
+                data-toggle-key="keyboard-shortcuts"
+              ></button>
+            </div>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="keyboardShortcuts.title">키보드 단축키</strong>
+                <span data-i18n="settings.keyboardShortcutsListBody">지금 사용할 수 있는 단축키를 확인합니다.</span>
+              </div>
+              <button class="settings-modal-button" type="button" data-keyboard-shortcuts-open data-i18n="settings.keyboardShortcutsOpen">단축키 보기</button>
+            </div>
+          </section>
+
+          <section class="settings-modal-panel" data-settings-modal-panel="security" hidden>
+            <h2 data-i18n="nav.security">Security</h2>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.cookieSettingsTitle">쿠키 설정</strong>
+                <span data-i18n="settings.cookieSettingsBody">저장 안내 쿠키를 켜거나 끌 수 있습니다. 필수 항목은 기본 동작을 위해 항상 유지됩니다.</span>
+              </div>
+              <button class="settings-modal-button" type="button" data-cookie-settings-open data-i18n="settings.cookieSettingsButton">Cookie settings</button>
+            </div>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.siteDataTitle">사이트 데이터</strong>
+                <span data-i18n="settings.siteDataBody">테마, 언어, 프로필, 활동 기록, 쿠키 선택 등 이 브라우저에 저장된 데이터를 삭제합니다.</span>
+              </div>
+              <button class="settings-modal-button is-danger" type="button" data-clear-cache data-i18n="settings.siteDataButton">Delete data</button>
+            </div>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="nav.security">Security</strong>
+                <span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계.</span>
+              </div>
+              <a class="settings-modal-link" href="/security" data-i18n="nav.security">Security</a>
+            </div>
+          </section>
+
+          <section class="settings-modal-panel" data-settings-modal-panel="profile" hidden>
+            <h2 data-settings-profile-heading data-i18n="settings.loginTab">로그인</h2>
+            <div class="settings-auth-view" data-settings-auth-signed-out>
+              <div class="settings-auth-intro">
+                <strong data-i18n="settings.loginTitle">Google 계정으로 계속하기</strong>
+                <span data-i18n="settings.loginBody">로그인하면 프로필과 연결된 계정 기능을 사용할 수 있습니다.</span>
+              </div>
+              <div class="settings-modal-row">
+                <div>
+                  <strong data-i18n="auth.sectionTitle">Google 계정</strong>
+                  <span data-profile-auth-status data-i18n="auth.signedOutBody">Google 계정으로 로그인하면 이 기기에서 이름과 프로필 사진이 표시됩니다.</span>
+                </div>
+                <button class="settings-modal-button is-primary" type="button" data-profile-auth-action data-i18n="auth.signIn">Google로 로그인</button>
+              </div>
+            </div>
+            <div class="settings-auth-view" data-settings-auth-signed-in hidden>
+              <div class="settings-modal-profile">
+                <img class="settings-modal-avatar" src="/assets/well-avatar.webp" alt="" width="192" height="192" loading="lazy" decoding="async" data-profile-avatar-preview />
+                <div>
+                  <strong data-profile-name>My name</strong>
+                </div>
+              </div>
+              <div class="settings-modal-row">
+                <div>
+                  <strong data-i18n="settings.profileAccountTitle">로그인된 프로필</strong>
+                  <span data-profile-auth-status data-i18n="settings.profileAccountBody">이름과 사진은 Google 계정에서 가져옵니다.</span>
+                </div>
+                <button class="settings-modal-button" type="button" data-profile-auth-action data-i18n="auth.signOut">로그아웃</button>
+              </div>
+              <div class="settings-modal-row">
+                <div>
+                  <strong data-i18n="profileDialog.visibility">프로필 표시</strong>
+                  <span data-profile-visibility-status data-i18n="profileDialog.visibilityOn">표시 중</span>
+                </div>
+                <button
+                  class="toggle is-on"
+                  type="button"
+                  aria-label="프로필 표시: 표시 중"
+                  aria-pressed="true"
+                  data-i18n-aria-label="profileDialog.visibility"
+                  data-profile-visibility-toggle
+                ></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="settings-modal-panel" data-settings-modal-panel="context" hidden>
+            <h2 data-i18n="settings.contextMenuTab">우클릭 메뉴</h2>
+            <div class="settings-modal-row">
+              <div>
+                <strong data-i18n="settings.contextMenuTitle">커스텀 우클릭 메뉴</strong>
+                <span data-i18n="settings.contextMenuBody">자주 쓰는 작업을 담은 전용 우클릭 메뉴를 사용합니다.</span>
+              </div>
+            </div>
+            <div class="settings-modal-choice-list" role="listbox" aria-label="Context menu mode" data-i18n-aria-label="aria.contextMenuMode">
+              <button class="settings-modal-choice is-active" type="button" role="option" aria-selected="true" data-context-menu-choice="custom">
+                <strong data-i18n="settings.contextMenuCustomTitle">Custom menu</strong>
+                <span data-i18n="settings.contextMenuCustomBody">복사, 공유, QR 코드, 검색, 인쇄를 하나의 메뉴에서 실행합니다.</span>
+              </button>
+              <button class="settings-modal-choice" type="button" role="option" aria-selected="false" data-context-menu-choice="native">
+                <strong data-i18n="settings.contextMenuNativeTitle">Browser default</strong>
+                <span data-i18n="settings.contextMenuNativeBody">브라우저가 제공하는 기본 우클릭 메뉴를 그대로 사용합니다.</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <div class="cache-dialog" data-clear-cache-warning hidden>
+        <div class="cache-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="cache-dialog-title">
+          <p class="eyebrow" data-i18n="settings.siteDataTab">사이트 데이터</p>
+          <h2 id="cache-dialog-title" data-i18n="settings.siteDataDialogTitle">사이트 데이터 삭제</h2>
+          <p data-i18n="settings.clearCacheWarning">
+            이 브라우저에 저장된 사이트 설정, 프로필, 활동 기록, 쿠키 선택이 모두 삭제됩니다. 계속하시겠습니까?
+          </p>
+          <div class="cache-warning-actions">
+            <button class="button cache-cancel-button" type="button" data-clear-cache-cancel data-i18n="settings.clearCacheCancel">취소</button>
+            <button class="button cache-confirm-button site-data-confirm-button" type="button" data-clear-cache-confirm data-i18n="settings.siteDataConfirm">삭제하기</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cache-dialog cookie-settings-dialog" data-cookie-settings-dialog hidden>
+        <div class="cache-dialog-panel cookie-settings-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="cookie-settings-dialog-title">
+          <button class="dialog-close-button" type="button" data-cookie-settings-close aria-label="닫기" data-i18n-aria-label="share.close">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+          <p class="eyebrow" data-i18n="settings.storageTab">저장소</p>
+          <h2 id="cookie-settings-dialog-title" data-i18n="settings.cookieDialogTitle">쿠키 설정</h2>
+          <p data-i18n="settings.cookieDialogBody">
+            이 사이트는 광고·분석 쿠키를 사용하지 않습니다. 필수 기능은 그대로 유지되며, 저장 안내 확인 여부를 기억할지만 선택하시면 됩니다.
+          </p>
+          <p class="cookie-first-visit-note" data-i18n="settings.cookieFirstVisitNote">창을 닫으면 필수 기능만 사용합니다.</p>
+          <div class="cookie-settings-links">
+            <a href="/privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
+            <a href="/privacy#cookies" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
+          </div>
+          <div class="cookie-choice-list" role="group" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
+            <div class="cookie-choice is-required">
+              <span class="cookie-choice-copy">
+                <strong data-i18n="settings.cookieEssentialTitle">필수 기능</strong>
+                <small data-i18n="settings.cookieEssentialBody">보안과 기본 동작에 필요한 스크립트와 저장 기능입니다. 광고 프로필을 만들지 않습니다.</small>
+              </span>
+              <span class="cookie-required-status">
+                <span class="cookie-required-dot" aria-hidden="true"></span>
+                <span data-i18n="settings.cookieEssentialFixed">항상 켜짐</span>
+              </span>
+            </div>
+            <div class="cookie-choice">
+              <span class="cookie-choice-copy">
+                <strong data-i18n="settings.cookiePreferenceTitle">환경설정 쿠키</strong>
+                <small data-i18n="settings.cookiePreferenceBody">저장 안내를 확인했다는 선택을 이 브라우저에 기억합니다.</small>
+              </span>
+              <button
+                class="cookie-switch"
+                type="button"
+                aria-label="설정 저장 쿠키 꺼짐"
+                aria-pressed="false"
+                data-i18n-aria-label="settings.cookiePreferenceOff"
+                data-cookie-preference-toggle
+              ></button>
+            </div>
+          </div>
+          <p class="cookie-settings-status" data-cookie-settings-status role="status" aria-live="polite"></p>
+          <div class="cookie-settings-actions">
+            <button class="button cookie-settings-essential" type="button" data-cookie-settings-essential data-i18n="settings.cookieEssentialOnly">필수 기능만 사용</button>
+            <button class="button cookie-settings-save" type="button" data-cookie-settings-save data-i18n="settings.cookieSave">설정 저장</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="../assets/js/translations.js?v=20261022-img1" defer></script>
+
+
+    <script src="../assets/js/navigation.js?v=20261022-img1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-img1" defer></script>
+    <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
+  </body>
+</html>
