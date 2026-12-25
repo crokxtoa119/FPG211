@@ -91,7 +91,7 @@
           : "false";
       })();
     </script>
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-about1" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-bio1" />
   </head>
   <body class="bio-body">
     <div class="loading-bar" aria-hidden="true"></div>
@@ -129,118 +129,124 @@
         </div>
       </nav>
 
-      <section class="bio-hero">
-        <div class="bio-hero-copy">
-          <p class="eyebrow" data-i18n="bio.eyebrow">프로필</p>
-          <h1 data-i18n="bio.title">Bio</h1>
-          <p data-i18n="bio.lead">
-            위험한 순간일수록 먼저 호흡을 고르고, 현장을 읽고, 필요한 결정을 차분히 이어 갑니다.
-          </p>
-          <div class="bio-hero-actions" aria-label="Bio shortcuts">
-            <a href="#principles" data-i18n="bio.actionPrinciples">원칙 보기</a>
-            <a href="#field-notes" data-i18n="bio.actionNotes">현장 기록 보기</a>
+      <div class="home-editorial bio-editorial">
+        <div class="bio-top">
+          <header class="home-intro">
+            <p class="home-kicker" data-i18n="bio.eyebrow">프로필</p>
+            <h1 data-i18n="bio.title">Bio</h1>
+            <p class="home-lead" data-i18n="bio.lead">
+              위험한 순간일수록 먼저 호흡을 고르고, 현장을 읽고, 필요한 결정을 차분히 이어 갑니다.
+            </p>
+            <div class="home-actions">
+              <a class="button primary" href="#principles" data-i18n="bio.actionPrinciples">원칙 보기</a>
+              <a class="button ghost" href="#field-notes" data-i18n="bio.actionNotes">현장 기록 보기</a>
+            </div>
+          </header>
+          <figure class="home-figure bio-portrait">
+            <img src="../assets/bio-response-hero.webp" alt="" width="1024" height="1792" loading="eager" decoding="async" fetchpriority="high" />
+            <figcaption>
+              <span data-i18n="bio.mediaLabel">현장 프로필</span>
+              <strong data-i18n="bio.mediaValue">Prepared. Composed. Precise.</strong>
+            </figcaption>
+          </figure>
+        </div>
+        <dl class="home-facts" aria-label="자기소개 요약" data-i18n-aria-label="aria.bioSummary">
+          <div>
+            <dt data-i18n="bio.summaryRoleLabel">역할</dt>
+            <dd data-i18n="bio.summaryRoleValue">구급대원</dd>
           </div>
-        </div>
-        <figure class="bio-media-panel">
-          <img src="../assets/bio-response-hero.webp" alt="" width="1024" height="1792" loading="eager" decoding="async" />
-          <figcaption>
-            <span data-i18n="bio.mediaLabel">현장 프로필</span>
-            <strong data-i18n="bio.mediaValue">Prepared. Composed. Precise.</strong>
-          </figcaption>
-        </figure>
-      </section>
-
-      <section class="bio-dossier" aria-label="자기소개 요약" data-i18n-aria-label="aria.bioSummary">
-        <div>
-          <span>01</span>
-          <p data-i18n="bio.summaryRoleLabel">역할</p>
-          <strong data-i18n="bio.summaryRoleValue">구급대원</strong>
-        </div>
-        <div>
-          <span>02</span>
-          <p data-i18n="bio.summaryFocusLabel">현장 초점</p>
-          <strong data-i18n="bio.summaryFocusValue">현장 판단 · 처치 연결</strong>
-        </div>
-        <div>
-          <span>03</span>
-          <p data-i18n="bio.summaryResponseLabel">대응 방식</p>
-          <strong data-i18n="bio.summaryResponseValue">침착함 · 속도 · 팀워크</strong>
-        </div>
-        <div>
-          <span>04</span>
-          <p data-i18n="bio.summaryBuildLabel">창작 분야</p>
-          <strong data-i18n="bio.summaryBuildValue">게임 UI · 도구 · 기록</strong>
-        </div>
-      </section>
-
-      <section class="bio-editorial-grid" aria-label="자기소개" data-i18n-aria-label="aria.bioContent">
-        <article class="bio-principles" id="principles">
-          <p class="eyebrow" data-i18n="bio.principlesEyebrow">원칙</p>
-          <h2 data-i18n="bio.principlesTitle">판단은 차분하게, 움직임은 정확하게.</h2>
-          <ol>
+          <div>
+            <dt data-i18n="bio.summaryFocusLabel">현장 초점</dt>
+            <dd data-i18n="bio.summaryFocusValue">현장 판단 · 처치 연결</dd>
+          </div>
+          <div>
+            <dt data-i18n="bio.summaryResponseLabel">대응 방식</dt>
+            <dd data-i18n="bio.summaryResponseValue">침착함 · 속도 · 팀워크</dd>
+          </div>
+          <div>
+            <dt data-i18n="bio.summaryBuildLabel">창작 분야</dt>
+            <dd data-i18n="bio.summaryBuildValue">게임 UI · 도구 · 기록</dd>
+          </div>
+        </dl>
+        <section class="home-split" id="principles" aria-labelledby="bio-principles-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="bio.principlesEyebrow">원칙</p>
+            <h2 id="bio-principles-title" data-i18n="bio.principlesTitle">판단은 차분하게, 움직임은 정확하게.</h2>
+          </div>
+          <ol class="home-points">
             <li>
-              <strong data-i18n="bio.principleOneTitle">사람이 먼저입니다.</strong>
-              <span data-i18n="bio.principleOneBody">모든 판단은 생명과 안전에서 시작합니다.</span>
+              <span aria-hidden="true">01</span>
+              <div>
+                <strong data-i18n="bio.principleOneTitle">사람이 먼저입니다.</strong>
+                <p data-i18n="bio.principleOneBody">모든 판단은 생명과 안전에서 시작합니다.</p>
+              </div>
             </li>
             <li>
-              <strong data-i18n="bio.principleTwoTitle">현장을 읽고, 순서를 세웁니다.</strong>
-              <span data-i18n="bio.principleTwoBody">정보를 모으고 우선순위를 세워, 팀이 나아갈 방향을 만듭니다.</span>
+              <span aria-hidden="true">02</span>
+              <div>
+                <strong data-i18n="bio.principleTwoTitle">현장을 읽고, 순서를 세웁니다.</strong>
+                <p data-i18n="bio.principleTwoBody">정보를 모으고 우선순위를 세워, 팀이 나아갈 방향을 만듭니다.</p>
+              </div>
             </li>
             <li>
-              <strong data-i18n="bio.principleThreeTitle">기록하고, 개선합니다.</strong>
-              <span data-i18n="bio.principleThreeBody">경험을 기록으로 남겨 다음 대응을 한층 더 안전하게 만듭니다.</span>
+              <span aria-hidden="true">03</span>
+              <div>
+                <strong data-i18n="bio.principleThreeTitle">기록하고, 개선합니다.</strong>
+                <p data-i18n="bio.principleThreeBody">경험을 기록으로 남겨 다음 대응을 한층 더 안전하게 만듭니다.</p>
+              </div>
             </li>
           </ol>
-        </article>
-
-        <article class="bio-field-notes" id="field-notes">
-          <p class="eyebrow" data-i18n="bio.notesEyebrow">현장 기록</p>
-          <h2 data-i18n="bio.notesTitle">현장에서 남긴 짧은 메모</h2>
-          <div class="bio-note-list">
-            <div>
+        </section>
+        <section class="home-split" id="field-notes" aria-labelledby="bio-notes-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="bio.notesEyebrow">현장 기록</p>
+            <h2 id="bio-notes-title" data-i18n="bio.notesTitle">현장에서 남긴 짧은 메모</h2>
+          </div>
+          <ul class="home-dated">
+            <li>
               <time datetime="2026-05-28">2026.05.28</time>
               <strong data-i18n="bio.noteOneTitle">공공 안전 대응 지원</strong>
-              <span data-i18n="bio.noteOneBody">혼잡한 공간에서 동선과 위험 요소부터 정리했습니다.</span>
-            </div>
-            <div>
+              <p data-i18n="bio.noteOneBody">혼잡한 공간에서 동선과 위험 요소부터 정리했습니다.</p>
+            </li>
+            <li>
               <time datetime="2026-04-17">2026.04.17</time>
               <strong data-i18n="bio.noteTwoTitle">교통사고 구조 보조</strong>
-              <span data-i18n="bio.noteTwoBody">2차 사고 예방과 환자 안정을 최우선으로 두었습니다.</span>
-            </div>
-            <div>
+              <p data-i18n="bio.noteTwoBody">2차 사고 예방과 환자 안정을 최우선으로 두었습니다.</p>
+            </li>
+            <li>
               <time datetime="2026-03-03">2026.03.03</time>
               <strong data-i18n="bio.noteThreeTitle">기록 체계 정비</strong>
-              <span data-i18n="bio.noteThreeBody">반복되는 대응 정보를 더 빨리 찾을 수 있도록 정리했습니다.</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="bio-direction">
-          <p class="eyebrow" data-i18n="bio.directionEyebrow">지향점</p>
+              <p data-i18n="bio.noteThreeBody">반복되는 대응 정보를 더 빨리 찾을 수 있도록 정리했습니다.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="bio-statement" aria-labelledby="bio-direction-label">
+          <p class="home-kicker" id="bio-direction-label" data-i18n="bio.directionEyebrow">지향점</p>
           <blockquote data-i18n="bio.directionQuote">
             기술은 장비에서, 판단은 경험에서, 신뢰는 태도에서 나옵니다.
           </blockquote>
           <p data-i18n="bio.directionBody">
             현장에서 검증된 원칙을 바탕으로 사람과 시스템을 잇고, 더 안전한 대응 문화를 만들어 가고 있습니다.
           </p>
-        </article>
-
-        <article class="bio-interests" aria-label="좋아하는 것들" data-i18n-aria-label="aria.likes">
-          <p class="eyebrow" data-i18n="bio.likesEyebrow">관심 분야</p>
-          <h2 data-i18n="bio.likesTitle">집중하는 분야</h2>
-          <div class="likes-list">
-            <span data-i18n="bio.likeOne">게임 UI & UX</span>
-            <span data-i18n="bio.likeTwo">Roblox 시스템</span>
-            <span data-i18n="bio.likeThree">현장 기록</span>
-            <span data-i18n="bio.likeFour">도구 설계</span>
-            <span data-i18n="bio.likeFive">응급 대응</span>
-            <span data-i18n="bio.likeSix">지식 정리</span>
+        </section>
+        <section class="home-split" aria-labelledby="bio-likes-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="bio.likesEyebrow">관심 분야</p>
+            <h2 id="bio-likes-title" data-i18n="bio.likesTitle">집중하는 분야</h2>
           </div>
-        </article>
-      </section>
+          <ul class="bio-tags">
+            <li data-i18n="bio.likeOne">게임 UI & UX</li>
+            <li data-i18n="bio.likeTwo">Roblox 시스템</li>
+            <li data-i18n="bio.likeThree">현장 기록</li>
+            <li data-i18n="bio.likeFour">도구 설계</li>
+            <li data-i18n="bio.likeFive">응급 대응</li>
+            <li data-i18n="bio.likeSix">지식 정리</li>
+          </ul>
+        </section>
+      </div>
     </main>
-    <script src="../assets/js/navigation.js?v=20261022-about1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-about1" defer></script>
+    <script src="../assets/js/navigation.js?v=20261022-bio1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-bio1" defer></script>
     <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
   </body>
 </html>
