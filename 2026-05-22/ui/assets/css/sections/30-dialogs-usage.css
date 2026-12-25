@@ -92,8 +92,6 @@
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
 }
 
-[data-theme] .creator-studio-copy h1,
-[data-theme] .creator-guide > article h2,
 [data-theme] .faq-archive-copy h1,
 [data-theme] .policy-hero h1,
 [data-theme] .license-registry-hero h1,
@@ -101,7 +99,6 @@
   color: var(--ink);
 }
 
-[data-theme] .creator-studio-lead,
 [data-theme] .faq-archive-lead,
 [data-theme] .policy-lead,
 [data-theme] .license-lead,
@@ -109,22 +106,10 @@
   color: var(--muted);
 }
 
-[data-theme] .creator-guide > article {
-  border-color: var(--line);
-  background: var(--card-bg);
-  color: var(--ink);
-}
-
-[data-theme] .creator-ledger strong,
-[data-theme] .creator-stage-rail strong,
 [data-theme] .faq-ledger strong {
   color: var(--ink);
 }
 
-[data-theme] .creator-ledger span,
-[data-theme] .creator-stage-rail p,
-[data-theme] .creator-stage-rail a > span,
-[data-theme] .creator-stage-rail small,
 [data-theme] .faq-ledger span {
   color: var(--muted);
 }

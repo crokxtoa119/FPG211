@@ -91,7 +91,7 @@
           : "false";
       })();
     </script>
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-bio1" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-creator1" />
   </head>
   <body class="creator-body">
     <div class="loading-bar" aria-hidden="true"></div>
@@ -129,250 +129,288 @@
         </div>
       </nav>
 
-      <section class="creator-studio-hero">
-        <div class="creator-studio-copy">
-          <p class="eyebrow" data-i18n="nav.creator">제작자</p>
+      <div class="home-editorial creator-editorial">
+        <header class="home-intro">
+          <p class="home-kicker" data-i18n="nav.creator">제작자</p>
           <h1 data-i18n="creator.title">Creator</h1>
-          <p class="creator-studio-lead" data-i18n="creator.lead">
+          <p class="home-lead" data-i18n="creator.lead">
             아이디어에서 씬 구조, 오브젝트, C# 규칙, 감각 조정, 테스트, 빌드까지. Unity 제작의 흐름을 한 장의 보드로 정리했습니다.
           </p>
-          <div class="creator-studio-actions">
+          <div class="home-actions">
             <a class="button primary" href="#workflow" data-i18n="creator.heroCtaWorkflow">제작 흐름 시작</a>
             <a class="button ghost" href="#resources" data-i18n="creator.heroCtaResources">자료 보기</a>
           </div>
-        </div>
-        <figure class="creator-studio-media">
-          <img src="../assets/creator-studio-hero.webp" alt="" width="1800" height="1000" loading="eager" decoding="async" />
+        </header>
+        <figure class="home-figure">
+          <img src="../assets/creator-studio-hero.webp" alt="" width="1800" height="1000" loading="eager" decoding="async" fetchpriority="high" />
           <figcaption>
             <span data-i18n="creator.mediaLabel">제작 흐름</span>
             <strong data-i18n="creator.mediaValue">기획 · 제작 · 검증</strong>
           </figcaption>
         </figure>
-      </section>
-
-      <section class="creator-ledger" aria-label="Creator 요약" data-i18n-aria-label="aria.creatorSummary">
-        <div>
-          <span data-i18n="creator.ledgerFocusLabel">초점</span>
-          <strong data-i18n="creator.ledgerFocusValue">작은 플레이어블</strong>
-        </div>
-        <div>
-          <span data-i18n="creator.ledgerStepsLabel">단계</span>
-          <strong data-i18n="creator.ledgerStepsValue">7단계 + 요금제</strong>
-        </div>
-        <div>
-          <span data-i18n="creator.ledgerEngineLabel">엔진</span>
-          <strong>Unity</strong>
-        </div>
-        <div>
-          <span data-i18n="creator.ledgerOutputLabel">결과물</span>
-          <strong data-i18n="creator.ledgerOutputValue">플레이 가능한 빌드</strong>
-        </div>
-      </section>
-
-      <section class="creator-project-index" aria-labelledby="creator-projects-title">
-        <div class="creator-project-index-copy">
-          <p class="eyebrow" data-i18n="creator.projectsEyebrow">프로젝트</p>
-          <h2 id="creator-projects-title" data-i18n="creator.projectsTitle">프로젝트별 제작 기록</h2>
-          <p data-i18n="creator.projectsBody">프로젝트마다 진행 상황, 배포 정보, 업데이트 기록을 전용 페이지에서 관리합니다.</p>
-        </div>
-        <div class="creator-project-list">
-          <a class="creator-project-link" href="/Creator/baldimods">
-            <img src="../assets/creator-studio-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
-            <span class="creator-project-link-copy">
-              <span data-i18n="creator.baldiStatus">준비 중</span>
-              <strong data-i18n="creator.baldiTitle">Baldi Mods</strong>
-              <span data-i18n="creator.baldiBody">진행 상황, 배포 계획, 호환성 안내</span>
-            </span>
-            <span data-i18n="creator.baldiCta">프로젝트 보기</span>
-          </a>
-          <a class="creator-project-link creator-project-link-roblox" href="/Creator/newrobloxexperience">
-            <img src="../assets/official-home-operations-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
-            <span class="creator-project-link-copy">
-              <span data-i18n="creator.robloxStatus">준비 중</span>
-              <strong data-i18n="creator.robloxTitle">New Roblox Experience</strong>
-              <span data-i18n="creator.robloxBody">개발 현황, 공개 계획, 지원 기기 안내</span>
-            </span>
-            <span data-i18n="creator.robloxCta">프로젝트 보기</span>
-          </a>
-          <a class="creator-project-link creator-project-link-uiux" href="/Creator/uiux">
-            <img src="../assets/about-system-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
-            <span class="creator-project-link-copy">
-              <span data-i18n="creator.uiuxStatus">지속 개선 중</span>
-              <strong data-i18n="creator.uiuxTitle">UI/UX Design</strong>
-              <span data-i18n="creator.uiuxBody">정보 구조, 반응형 화면, 접근성 검토</span>
-            </span>
-            <span data-i18n="creator.uiuxCta">사례 보기</span>
-          </a>
-        </div>
-      </section>
-
-      <nav class="creator-stage-rail" aria-label="Creator 단계 이동" data-i18n-aria-label="aria.creatorStages">
-        <p data-i18n="creator.stageRailKicker">단계별 보기</p>
-        <a href="#workflow">
-          <span>01</span>
-          <strong data-i18n="creator.stagePlanTitle">기획</strong>
-          <small data-i18n="creator.stagePlanBody">핵심 루프와 목표</small>
-        </a>
-        <a href="#workflow">
-          <span>02</span>
-          <strong data-i18n="creator.stageBuildTitle">제작</strong>
-          <small data-i18n="creator.stageBuildBody">씬, 오브젝트, C#</small>
-        </a>
-        <a href="#workflow">
-          <span>03</span>
-          <strong data-i18n="creator.stageTuneTitle">조정</strong>
-          <small data-i18n="creator.stageTuneBody">감각과 피드백</small>
-        </a>
-        <a href="#pricing">
-          <span>04</span>
-          <strong data-i18n="creator.stageShipTitle">출시</strong>
-          <small data-i18n="creator.stageShipBody">테스트, 빌드, 요금제</small>
-        </a>
-      </nav>
-
-      <section class="creator-guide" id="workflow" aria-label="Unity 제작 가이드" data-i18n-aria-label="aria.creatorGuide">
-        <article>
-          <p class="eyebrow" data-i18n="creator.stepOneEyebrow">01단계</p>
-          <h2 data-i18n="creator.stepOneTitle">작게 시작할 아이디어를 고릅니다.</h2>
-          <p data-i18n="creator.stepOneBody">
-            처음부터 오픈월드, 온라인 멀티플레이, 거대한 스토리 게임을 만들려고 하면 프로젝트가 금방 무거워집니다. 첫 게임은 한 문장으로 설명할 수 있어야 합니다. 예를 들어 “플레이어가 장애물을 피해서 점수를 얻는다”, “작은 맵에서 아이템을 모아 문을 연다”, “적을 피하면서 제한 시간 안에 도착한다”처럼 핵심 행동이 분명해야 합니다. 이 한 문장이 정해지면 필요한 기능도 자연스럽게 줄어듭니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepOnePointA">핵심 조작은 이동, 점프, 상호작용처럼 1~3개로 제한합니다.</li>
-            <li data-i18n="creator.stepOnePointB">첫 목표는 완벽한 게임이 아니라 끝까지 플레이 가능한 작은 버전입니다.</li>
-            <li data-i18n="creator.stepOnePointC">아이디어 문서에는 목표, 조작, 승리 조건, 실패 조건만 먼저 적습니다.</li>
+        <dl class="home-facts" aria-label="Creator 요약" data-i18n-aria-label="aria.creatorSummary">
+          <div>
+            <dt data-i18n="creator.ledgerFocusLabel">초점</dt>
+            <dd data-i18n="creator.ledgerFocusValue">작은 플레이어블</dd>
+          </div>
+          <div>
+            <dt data-i18n="creator.ledgerStepsLabel">단계</dt>
+            <dd data-i18n="creator.ledgerStepsValue">7단계 + 요금제</dd>
+          </div>
+          <div>
+            <dt data-i18n="creator.ledgerEngineLabel">엔진</dt>
+            <dd>Unity</dd>
+          </div>
+          <div>
+            <dt data-i18n="creator.ledgerOutputLabel">결과물</dt>
+            <dd data-i18n="creator.ledgerOutputValue">플레이 가능한 빌드</dd>
+          </div>
+        </dl>
+        <section class="home-split" aria-labelledby="creator-projects-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.projectsEyebrow">프로젝트</p>
+            <h2 id="creator-projects-title" data-i18n="creator.projectsTitle">프로젝트별 제작 기록</h2>
+            <p data-i18n="creator.projectsBody">프로젝트마다 진행 상황, 배포 정보, 업데이트 기록을 전용 페이지에서 관리합니다.</p>
+          </div>
+          <ul class="home-routes creator-projects">
+            <li>
+              <a class="home-route" href="/Creator/baldimods">
+                <img class="home-route-thumb" src="../assets/creator-studio-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
+                <span class="home-route-text">
+                  <span class="home-route-meta" data-i18n="creator.baldiStatus">준비 중</span>
+                  <strong data-i18n="creator.baldiTitle">Baldi Mods</strong>
+                  <span data-i18n="creator.baldiBody">진행 상황, 배포 계획, 호환성 안내</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator/newrobloxexperience">
+                <img class="home-route-thumb" src="../assets/official-home-operations-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
+                <span class="home-route-text">
+                  <span class="home-route-meta" data-i18n="creator.robloxStatus">준비 중</span>
+                  <strong data-i18n="creator.robloxTitle">New Roblox Experience</strong>
+                  <span data-i18n="creator.robloxBody">개발 현황, 공개 계획, 지원 기기 안내</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator/uiux">
+                <img class="home-route-thumb" src="../assets/about-system-hero.webp" alt="" width="1672" height="941" loading="lazy" decoding="async" />
+                <span class="home-route-text">
+                  <span class="home-route-meta" data-i18n="creator.uiuxStatus">지속 개선 중</span>
+                  <strong data-i18n="creator.uiuxTitle">UI/UX Design</strong>
+                  <span data-i18n="creator.uiuxBody">정보 구조, 반응형 화면, 접근성 검토</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
           </ul>
-        </article>
-
-        <article class="creator-pricing-panel" id="pricing">
-          <p class="eyebrow" data-i18n="creator.stepTwoEyebrow">02단계</p>
-          <h2 data-i18n="creator.stepTwoTitle">Unity 프로젝트와 씬 구조를 만듭니다.</h2>
-          <p data-i18n="creator.stepTwoBody">
-            Unity Hub에서 새 프로젝트를 만들 때 2D 게임이면 2D 템플릿, 3D 게임이면 3D 템플릿을 선택합니다. 프로젝트를 열면 Scene, Game, Hierarchy, Inspector, Project 창을 자주 쓰게 됩니다. Scene 창에서는 월드를 배치하고, Game 창에서는 실제 플레이 화면을 확인합니다. Hierarchy는 현재 씬에 있는 오브젝트 목록이고, Inspector는 선택한 오브젝트의 설정을 바꾸는 곳입니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepTwoPointA">Scenes, Scripts, Prefabs, Art, Audio, Materials 폴더를 먼저 만들어 정리합니다.</li>
-            <li data-i18n="creator.stepTwoPointB">MainMenu, Level01, GameOver처럼 씬 이름을 역할 기준으로 정합니다.</li>
-            <li data-i18n="creator.stepTwoPointC">자주 재사용할 오브젝트는 Prefab으로 만들어 관리합니다.</li>
-          </ul>
-        </article>
-
-        <article class="creator-resources-panel" id="resources">
-          <p class="eyebrow" data-i18n="creator.stepThreeEyebrow">03단계</p>
-          <h2 data-i18n="creator.stepThreeTitle">GameObject와 Component를 이해합니다.</h2>
-          <p data-i18n="creator.stepThreeBody">
-            Unity에서 대부분의 대상은 GameObject입니다. 플레이어, 카메라, 적, 바닥, 아이템, 버튼도 모두 GameObject가 될 수 있습니다. GameObject 자체는 빈 그릇에 가깝고, 실제 기능은 Component가 담당합니다. Transform은 위치와 회전, 크기를 담당하고, Sprite Renderer나 Mesh Renderer는 화면에 보이게 만들며, Collider와 Rigidbody는 충돌과 물리를 처리합니다. 스크립트도 Component로 붙습니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepThreePointA">보이는 것, 움직이는 것, 충돌하는 것을 각각 어떤 Component가 담당하는지 나눠서 생각합니다.</li>
-            <li data-i18n="creator.stepThreePointB">플레이어 오브젝트에는 렌더러, 충돌체, 이동 스크립트가 함께 붙는 경우가 많습니다.</li>
-            <li data-i18n="creator.stepThreePointC">Inspector에서 값을 조정하며 느낌을 맞추는 과정이 Unity 제작의 큰 장점입니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.stepFourEyebrow">04단계</p>
-          <h2 data-i18n="creator.stepFourTitle">C# 스크립트로 규칙을 만듭니다.</h2>
-          <p data-i18n="creator.stepFourBody">
-            Unity 게임의 행동 규칙은 보통 C# 스크립트로 작성합니다. 처음에는 문법 전체를 외우기보다 “입력을 받는다”, “위치를 바꾼다”, “충돌을 감지한다”, “점수를 올린다”, “UI를 갱신한다” 같은 작은 목표로 나누면 접근하기 쉽습니다. Start는 처음 한 번 실행되는 초기화에 자주 쓰이고, Update는 매 프레임 확인해야 하는 입력이나 상태 갱신에 자주 쓰입니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepFourPointA">플레이어 이동, 카메라 추적, 점수 관리, 게임 상태 관리를 별도 스크립트로 나눕니다.</li>
-            <li data-i18n="creator.stepFourPointB">숫자 값은 Inspector에서 조절할 수 있게 public 필드나 SerializeField로 노출합니다.</li>
-            <li data-i18n="creator.stepFourPointC">에러가 나면 Console 창의 첫 번째 에러부터 읽고, 파일명과 줄 번호를 확인합니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.stepFiveEyebrow">05단계</p>
-          <h2 data-i18n="creator.stepFiveTitle">레벨과 감각을 거듭 다듬습니다.</h2>
-          <p data-i18n="creator.stepFiveBody">
-            기능이 작동하기 시작하면 그다음은 감각입니다. 이동 속도, 점프 높이, 적의 속도, 카메라 거리, 아이템 배치, 체크포인트 위치처럼 플레이 느낌을 만드는 요소를 반복해서 조정합니다. Unity의 Play Mode는 이런 반복에 강합니다. 값을 바꾸고 직접 플레이하면서 너무 어렵거나 지루한 부분을 줄여 나가면 게임이 조금씩 살아납니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepFivePointA">초반 30초 안에 플레이어가 목표를 이해할 수 있게 배치합니다.</li>
-            <li data-i18n="creator.stepFivePointB">실패해도 바로 다시 시도할 수 있게 재시작 흐름을 짧게 만듭니다.</li>
-            <li data-i18n="creator.stepFivePointC">난이도는 적 수보다 위치, 타이밍, 회복 기회로 조절하는 편이 더 섬세합니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.stepSixEyebrow">06단계</p>
-          <h2 data-i18n="creator.stepSixTitle">UI, 사운드, 피드백을 더합니다.</h2>
-          <p data-i18n="creator.stepSixBody">
-            게임은 규칙만으로 완성되지 않습니다. 플레이어가 지금 무엇을 했고, 무엇이 변했는지 알아차릴 수 있어야 합니다. 점수, 체력, 목표, 남은 시간 같은 UI를 넣고, 버튼 클릭음, 점프 소리, 충돌음, 성공 효과를 추가하면 행동의 결과가 분명해집니다. 화면 흔들림, 짧은 파티클, 색 변화 같은 피드백도 과하지 않게 쓰면 게임이 훨씬 반응성 있게 느껴집니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepSixPointA">UI는 먼저 읽기 쉽고 작은 화면에서도 눌리기 쉬워야 합니다.</li>
-            <li data-i18n="creator.stepSixPointB">사운드는 중요한 행동에만 배치해 피로감을 줄입니다.</li>
-            <li data-i18n="creator.stepSixPointC">피드백 효과는 플레이를 방해하지 않는 짧은 시간 안에 끝나게 만듭니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.stepSevenEyebrow">07단계</p>
-          <h2 data-i18n="creator.stepSevenTitle">테스트하고 빌드합니다.</h2>
-          <p data-i18n="creator.stepSevenBody">
-            완성에 가까워질수록 직접 만든 사람의 눈에는 문제가 잘 보이지 않습니다. 다른 사람에게 짧게 플레이해 달라고 부탁하고, 어디서 막혔는지, 어떤 버튼을 눌러야 할지 헷갈렸는지, 다시 하고 싶은지 확인합니다. 이후 File 또는 Build Settings에서 목표 플랫폼을 정하고 빌드합니다. PC, WebGL, 모바일 등 플랫폼마다 조작, 성능, 화면 비율 문제가 다르기 때문에 빌드 후 실제 환경에서 확인하는 과정이 필요합니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.stepSevenPointA">버그 목록은 재현 방법, 예상 결과, 실제 결과로 나눠 적습니다.</li>
-            <li data-i18n="creator.stepSevenPointB">빌드 전에는 사용하지 않는 테스트 오브젝트와 임시 로그를 정리합니다.</li>
-            <li data-i18n="creator.stepSevenPointC">첫 배포는 작게 하고, 피드백을 받아 다음 버전을 만드는 흐름이 안전합니다.</li>
-          </ul>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.pricingEyebrow">요금제</p>
-          <h2 data-i18n="creator.pricingTitle">시작 전에 Unity 요금제를 이해하세요.</h2>
-          <p data-i18n="creator.pricingBody">
-            Unity는 개인 학습자와 작은 인디 팀을 위한 Personal, 전문 개발자와 팀을 위한 Pro, 큰 조직을 위한 Enterprise, 산업용 실시간 3D 앱을 위한 Industry 같은 요금제를 제공합니다. 처음 배우거나 작은 게임을 만드는 단계라면 보통 무료 Personal로 시작할 수 있지만, 최근 12개월 기준 매출이나 투자금이 일정 기준을 넘는 사업자는 유료 플랜이 필요할 수 있습니다. 요금과 조건은 바뀔 수 있으므로 결제 전에는 반드시 Unity 공식 가격 페이지를 확인해야 합니다.
-          </p>
-          <ul>
-            <li data-i18n="creator.pricingPointA">Personal은 취미 개발자, 학습자, 작은 인디 팀이 시작하기 좋은 무료 플랜입니다.</li>
-            <li data-i18n="creator.pricingPointB">Pro는 더 큰 매출 또는 투자금을 가진 팀과 전문 개발자를 위한 유료 좌석 기반 플랜입니다.</li>
-            <li data-i18n="creator.pricingPointC">Enterprise와 Industry는 대규모 조직, 산업용 3D, 전용 지원이 필요한 경우에 맞는 맞춤형 플랜입니다.</li>
-            <li data-i18n="creator.pricingPointD">2026년부터 Pro와 Enterprise 가격 인상 및 패키징 변경이 적용될 수 있으므로 최신 조건을 확인해야 합니다.</li>
-          </ul>
-          <div class="creator-plan-list" aria-label="Unity 요금제 요약" data-i18n-aria-label="aria.creatorPricing">
-            <div>
-              <strong data-i18n="creator.planPersonalTitle">Personal</strong>
-              <span data-i18n="creator.planPersonalBody">무료로 시작하기 좋으며, 게임과 엔터테인먼트 앱 제작에 적합합니다.</span>
+        </section>
+        <nav class="home-split creator-stages" aria-label="Creator 단계 이동" data-i18n-aria-label="aria.creatorStages">
+          <p class="home-kicker" data-i18n="creator.stageRailKicker">단계별 보기</p>
+          <ol>
+            <li>
+              <a href="#workflow">
+                <span aria-hidden="true">01</span>
+                <strong data-i18n="creator.stagePlanTitle">기획</strong>
+                <small data-i18n="creator.stagePlanBody">핵심 루프와 목표</small>
+              </a>
+            </li>
+            <li>
+              <a href="#workflow">
+                <span aria-hidden="true">02</span>
+                <strong data-i18n="creator.stageBuildTitle">제작</strong>
+                <small data-i18n="creator.stageBuildBody">씬, 오브젝트, C#</small>
+              </a>
+            </li>
+            <li>
+              <a href="#workflow">
+                <span aria-hidden="true">03</span>
+                <strong data-i18n="creator.stageTuneTitle">조정</strong>
+                <small data-i18n="creator.stageTuneBody">감각과 피드백</small>
+              </a>
+            </li>
+            <li>
+              <a href="#pricing">
+                <span aria-hidden="true">04</span>
+                <strong data-i18n="creator.stageShipTitle">출시</strong>
+                <small data-i18n="creator.stageShipBody">테스트, 빌드, 요금제</small>
+              </a>
+            </li>
+          </ol>
+        </nav>
+        <section class="home-split" id="workflow" aria-labelledby="creator-step-1-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepOneEyebrow">01단계</p>
+            <h2 id="creator-step-1-title" data-i18n="creator.stepOneTitle">작게 시작할 아이디어를 고릅니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepOneBody">
+              처음부터 오픈월드, 온라인 멀티플레이, 거대한 스토리 게임을 만들려고 하면 프로젝트가 금방 무거워집니다. 첫 게임은 한 문장으로 설명할 수 있어야 합니다. 예를 들어 “플레이어가 장애물을 피해서 점수를 얻는다”, “작은 맵에서 아이템을 모아 문을 연다”, “적을 피하면서 제한 시간 안에 도착한다”처럼 핵심 행동이 분명해야 합니다. 이 한 문장이 정해지면 필요한 기능도 자연스럽게 줄어듭니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepOnePointA">핵심 조작은 이동, 점프, 상호작용처럼 1~3개로 제한합니다.</li>
+              <li data-i18n="creator.stepOnePointB">첫 목표는 완벽한 게임이 아니라 끝까지 플레이 가능한 작은 버전입니다.</li>
+              <li data-i18n="creator.stepOnePointC">아이디어 문서에는 목표, 조작, 승리 조건, 실패 조건만 먼저 적습니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-2-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepTwoEyebrow">02단계</p>
+            <h2 id="creator-step-2-title" data-i18n="creator.stepTwoTitle">Unity 프로젝트와 씬 구조를 만듭니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepTwoBody">
+              Unity Hub에서 새 프로젝트를 만들 때 2D 게임이면 2D 템플릿, 3D 게임이면 3D 템플릿을 선택합니다. 프로젝트를 열면 Scene, Game, Hierarchy, Inspector, Project 창을 자주 쓰게 됩니다. Scene 창에서는 월드를 배치하고, Game 창에서는 실제 플레이 화면을 확인합니다. Hierarchy는 현재 씬에 있는 오브젝트 목록이고, Inspector는 선택한 오브젝트의 설정을 바꾸는 곳입니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepTwoPointA">Scenes, Scripts, Prefabs, Art, Audio, Materials 폴더를 먼저 만들어 정리합니다.</li>
+              <li data-i18n="creator.stepTwoPointB">MainMenu, Level01, GameOver처럼 씬 이름을 역할 기준으로 정합니다.</li>
+              <li data-i18n="creator.stepTwoPointC">자주 재사용할 오브젝트는 Prefab으로 만들어 관리합니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-3-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepThreeEyebrow">03단계</p>
+            <h2 id="creator-step-3-title" data-i18n="creator.stepThreeTitle">GameObject와 Component를 이해합니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepThreeBody">
+              Unity에서 대부분의 대상은 GameObject입니다. 플레이어, 카메라, 적, 바닥, 아이템, 버튼도 모두 GameObject가 될 수 있습니다. GameObject 자체는 빈 그릇에 가깝고, 실제 기능은 Component가 담당합니다. Transform은 위치와 회전, 크기를 담당하고, Sprite Renderer나 Mesh Renderer는 화면에 보이게 만들며, Collider와 Rigidbody는 충돌과 물리를 처리합니다. 스크립트도 Component로 붙습니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepThreePointA">보이는 것, 움직이는 것, 충돌하는 것을 각각 어떤 Component가 담당하는지 나눠서 생각합니다.</li>
+              <li data-i18n="creator.stepThreePointB">플레이어 오브젝트에는 렌더러, 충돌체, 이동 스크립트가 함께 붙는 경우가 많습니다.</li>
+              <li data-i18n="creator.stepThreePointC">Inspector에서 값을 조정하며 느낌을 맞추는 과정이 Unity 제작의 큰 장점입니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-4-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepFourEyebrow">04단계</p>
+            <h2 id="creator-step-4-title" data-i18n="creator.stepFourTitle">C# 스크립트로 규칙을 만듭니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepFourBody">
+              Unity 게임의 행동 규칙은 보통 C# 스크립트로 작성합니다. 처음에는 문법 전체를 외우기보다 “입력을 받는다”, “위치를 바꾼다”, “충돌을 감지한다”, “점수를 올린다”, “UI를 갱신한다” 같은 작은 목표로 나누면 접근하기 쉽습니다. Start는 처음 한 번 실행되는 초기화에 자주 쓰이고, Update는 매 프레임 확인해야 하는 입력이나 상태 갱신에 자주 쓰입니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepFourPointA">플레이어 이동, 카메라 추적, 점수 관리, 게임 상태 관리를 별도 스크립트로 나눕니다.</li>
+              <li data-i18n="creator.stepFourPointB">숫자 값은 Inspector에서 조절할 수 있게 public 필드나 SerializeField로 노출합니다.</li>
+              <li data-i18n="creator.stepFourPointC">에러가 나면 Console 창의 첫 번째 에러부터 읽고, 파일명과 줄 번호를 확인합니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-5-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepFiveEyebrow">05단계</p>
+            <h2 id="creator-step-5-title" data-i18n="creator.stepFiveTitle">레벨과 감각을 거듭 다듬습니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepFiveBody">
+              기능이 작동하기 시작하면 그다음은 감각입니다. 이동 속도, 점프 높이, 적의 속도, 카메라 거리, 아이템 배치, 체크포인트 위치처럼 플레이 느낌을 만드는 요소를 반복해서 조정합니다. Unity의 Play Mode는 이런 반복에 강합니다. 값을 바꾸고 직접 플레이하면서 너무 어렵거나 지루한 부분을 줄여 나가면 게임이 조금씩 살아납니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepFivePointA">초반 30초 안에 플레이어가 목표를 이해할 수 있게 배치합니다.</li>
+              <li data-i18n="creator.stepFivePointB">실패해도 바로 다시 시도할 수 있게 재시작 흐름을 짧게 만듭니다.</li>
+              <li data-i18n="creator.stepFivePointC">난이도는 적 수보다 위치, 타이밍, 회복 기회로 조절하는 편이 더 섬세합니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-6-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepSixEyebrow">06단계</p>
+            <h2 id="creator-step-6-title" data-i18n="creator.stepSixTitle">UI, 사운드, 피드백을 더합니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepSixBody">
+              게임은 규칙만으로 완성되지 않습니다. 플레이어가 지금 무엇을 했고, 무엇이 변했는지 알아차릴 수 있어야 합니다. 점수, 체력, 목표, 남은 시간 같은 UI를 넣고, 버튼 클릭음, 점프 소리, 충돌음, 성공 효과를 추가하면 행동의 결과가 분명해집니다. 화면 흔들림, 짧은 파티클, 색 변화 같은 피드백도 과하지 않게 쓰면 게임이 훨씬 반응성 있게 느껴집니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepSixPointA">UI는 먼저 읽기 쉽고 작은 화면에서도 눌리기 쉬워야 합니다.</li>
+              <li data-i18n="creator.stepSixPointB">사운드는 중요한 행동에만 배치해 피로감을 줄입니다.</li>
+              <li data-i18n="creator.stepSixPointC">피드백 효과는 플레이를 방해하지 않는 짧은 시간 안에 끝나게 만듭니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" aria-labelledby="creator-step-7-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.stepSevenEyebrow">07단계</p>
+            <h2 id="creator-step-7-title" data-i18n="creator.stepSevenTitle">테스트하고 빌드합니다.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.stepSevenBody">
+              완성에 가까워질수록 직접 만든 사람의 눈에는 문제가 잘 보이지 않습니다. 다른 사람에게 짧게 플레이해 달라고 부탁하고, 어디서 막혔는지, 어떤 버튼을 눌러야 할지 헷갈렸는지, 다시 하고 싶은지 확인합니다. 이후 File 또는 Build Settings에서 목표 플랫폼을 정하고 빌드합니다. PC, WebGL, 모바일 등 플랫폼마다 조작, 성능, 화면 비율 문제가 다르기 때문에 빌드 후 실제 환경에서 확인하는 과정이 필요합니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.stepSevenPointA">버그 목록은 재현 방법, 예상 결과, 실제 결과로 나눠 적습니다.</li>
+              <li data-i18n="creator.stepSevenPointB">빌드 전에는 사용하지 않는 테스트 오브젝트와 임시 로그를 정리합니다.</li>
+              <li data-i18n="creator.stepSevenPointC">첫 배포는 작게 하고, 피드백을 받아 다음 버전을 만드는 흐름이 안전합니다.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="home-split" id="pricing" aria-labelledby="creator-step-8-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.pricingEyebrow">요금제</p>
+            <h2 id="creator-step-8-title" data-i18n="creator.pricingTitle">시작 전에 Unity 요금제를 이해하세요.</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.pricingBody">
+              Unity는 개인 학습자와 작은 인디 팀을 위한 Personal, 전문 개발자와 팀을 위한 Pro, 큰 조직을 위한 Enterprise, 산업용 실시간 3D 앱을 위한 Industry 같은 요금제를 제공합니다. 처음 배우거나 작은 게임을 만드는 단계라면 보통 무료 Personal로 시작할 수 있지만, 최근 12개월 기준 매출이나 투자금이 일정 기준을 넘는 사업자는 유료 플랜이 필요할 수 있습니다. 요금과 조건은 바뀔 수 있으므로 결제 전에는 반드시 Unity 공식 가격 페이지를 확인해야 합니다.
+            </p>
+            <ul>
+              <li data-i18n="creator.pricingPointA">Personal은 취미 개발자, 학습자, 작은 인디 팀이 시작하기 좋은 무료 플랜입니다.</li>
+              <li data-i18n="creator.pricingPointB">Pro는 더 큰 매출 또는 투자금을 가진 팀과 전문 개발자를 위한 유료 좌석 기반 플랜입니다.</li>
+              <li data-i18n="creator.pricingPointC">Enterprise와 Industry는 대규모 조직, 산업용 3D, 전용 지원이 필요한 경우에 맞는 맞춤형 플랜입니다.</li>
+              <li data-i18n="creator.pricingPointD">2026년부터 Pro와 Enterprise 가격 인상 및 패키징 변경이 적용될 수 있으므로 최신 조건을 확인해야 합니다.</li>
+            </ul>
+            <div class="creator-plans" aria-label="Unity 요금제 요약" data-i18n-aria-label="aria.creatorPricing">
+              <div>
+                <strong data-i18n="creator.planPersonalTitle">Personal</strong>
+                <span data-i18n="creator.planPersonalBody">무료로 시작하기 좋으며, 게임과 엔터테인먼트 앱 제작에 적합합니다.</span>
+              </div>
+              <div>
+                <strong data-i18n="creator.planProTitle">Pro</strong>
+                <span data-i18n="creator.planProBody">전문 개발자와 팀용 플랜이며, 콘솔 배포와 추가 클라우드 기능 등이 포함됩니다.</span>
+              </div>
+              <div>
+                <strong data-i18n="creator.planEnterpriseTitle">Enterprise</strong>
+                <span data-i18n="creator.planEnterpriseBody">큰 조직을 위한 맞춤형 플랜이며, 전용 지원과 확장된 운영 기능을 제공합니다.</span>
+              </div>
+              <div>
+                <strong data-i18n="creator.planIndustryTitle">Industry</strong>
+                <span data-i18n="creator.planIndustryBody">게임 외 산업용 실시간 3D, 제품 시각화, 교육 시뮬레이션 등에 맞춘 플랜입니다.</span>
+              </div>
             </div>
-            <div>
-              <strong data-i18n="creator.planProTitle">Pro</strong>
-              <span data-i18n="creator.planProBody">전문 개발자와 팀용 플랜이며, 콘솔 배포와 추가 클라우드 기능 등이 포함됩니다.</span>
-            </div>
-            <div>
-              <strong data-i18n="creator.planEnterpriseTitle">Enterprise</strong>
-              <span data-i18n="creator.planEnterpriseBody">큰 조직을 위한 맞춤형 플랜이며, 전용 지원과 확장된 운영 기능을 제공합니다.</span>
-            </div>
-            <div>
-              <strong data-i18n="creator.planIndustryTitle">Industry</strong>
-              <span data-i18n="creator.planIndustryBody">게임 외 산업용 실시간 3D, 제품 시각화, 교육 시뮬레이션 등에 맞춘 플랜입니다.</span>
+            <p class="creator-footnote" data-i18n="creator.pricingNote">
+              참고: Unity 공식 가격 페이지에는 Personal 무료, Pro 유료 좌석 기반, Enterprise와 Industry 맞춤 가격 구조가 안내되어 있습니다. 실제 금액은 지역, 세금, 갱신일, 계약 조건에 따라 달라질 수 있습니다.
+            </p>
+          </div>
+        </section>
+        <section class="home-split" id="resources" aria-labelledby="creator-step-9-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="creator.resourcesEyebrow">자료</p>
+            <h2 id="creator-step-9-title" data-i18n="creator.resourcesTitle">처음 배울 때 참고하기 좋은 공식 자료</h2>
+          </div>
+          <div class="creator-step">
+            <p data-i18n="creator.resourcesBody">
+              Unity는 공식 문서와 Unity Learn으로 기본 개념, 2D 제작, 에디터 사용법, 스크립팅, 샘플 프로젝트를 제공합니다. 막힐 때는 영상을 오래 찾기보다 지금 만드는 기능과 직접 관련된 문서를 찾아보는 습관이 도움이 됩니다.
+            </p>
+            <div class="home-support-links">
+              <a href="https://docs.unity.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.docsLink">Unity Documentation</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+              <a href="https://learn.unity.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.learnLink">Unity Learn</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+              <a href="https://unity.com/features/2d" target="_blank" rel="noopener noreferrer"><span data-i18n="creator.twoDLink">Unity 2D Tools</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
             </div>
           </div>
-          <p class="creator-note" data-i18n="creator.pricingNote">
-            참고: Unity 공식 가격 페이지에는 Personal 무료, Pro 유료 좌석 기반, Enterprise와 Industry 맞춤 가격 구조가 안내되어 있습니다. 실제 금액은 지역, 세금, 갱신일, 계약 조건에 따라 달라질 수 있습니다.
-          </p>
-        </article>
-
-        <article>
-          <p class="eyebrow" data-i18n="creator.resourcesEyebrow">자료</p>
-          <h2 data-i18n="creator.resourcesTitle">처음 배울 때 참고하기 좋은 공식 자료</h2>
-          <p data-i18n="creator.resourcesBody">
-            Unity는 공식 문서와 Unity Learn으로 기본 개념, 2D 제작, 에디터 사용법, 스크립팅, 샘플 프로젝트를 제공합니다. 막힐 때는 영상을 오래 찾기보다 지금 만드는 기능과 직접 관련된 문서를 찾아보는 습관이 도움이 됩니다.
-          </p>
-          <div class="creator-resource-links">
-            <a href="https://docs.unity.com/" target="_blank" rel="noopener noreferrer" data-i18n="creator.docsLink">Unity Documentation</a>
-            <a href="https://learn.unity.com/" target="_blank" rel="noopener noreferrer" data-i18n="creator.learnLink">Unity Learn</a>
-            <a href="https://unity.com/features/2d" target="_blank" rel="noopener noreferrer" data-i18n="creator.twoDLink">Unity 2D Tools</a>
-          </div>
-        </article>
-      </section>
+        </section>
+      </div>
     </main>
-    <script src="../assets/js/navigation.js?v=20261022-bio1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-bio1" defer></script>
+    <script src="../assets/js/navigation.js?v=20261022-creator1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-creator1" defer></script>
     <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
   </body>
 </html>
