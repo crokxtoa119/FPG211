@@ -1,4 +1,4 @@
-const CACHE_NAME = "profile-offline-20261022-js1";
+const CACHE_NAME = "profile-offline-20261022-i18n1";
 const OFFLINE_URL = "/offline";
 const PRECACHE_URLS = [
   OFFLINE_URL,
@@ -31,7 +31,8 @@ const PRECACHE_URLS = [
   "/feedback",
   "/community",
   "/assets/css/styles.css",
-  "/assets/js/translations.js",
+  "/assets/js/translations.ko.js",
+  "/assets/js/translations.en.js",
   "/assets/js/navigation.js",
   "/assets/js/script.js",
   "/assets/js/page-features.js",

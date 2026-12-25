@@ -72,6 +72,9 @@
           .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
         document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
         document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        // Only this language's text is downloaded. Written as a deferred script so it
+        // runs, in order, before the deferred scripts at the end of the page.
+        document.write('<script defer src="/assets/js/translations.' + document.documentElement.lang + '.js"><\/script>');
         document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
         document.documentElement.dataset.navLayout = "sidebar";
         document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
@@ -79,7 +82,7 @@
           : "false";
       })();
     </script>
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-js1" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-i18n1" />
   </head>
   <body class="security-body">
     <div class="loading-bar" aria-hidden="true"></div>
@@ -129,10 +132,8 @@
         <article><h2 data-i18n="security.reportTitle">문제 신고</h2><p data-i18n="security.reportBody">보안이나 개인정보 관련 문제를 발견하시면 피드백으로 알려 주세요.</p></article>
       </section>
     </main>
-    <script src="../assets/js/translations.js?v=20261022-js1" defer></script>
-
-    <script src="../assets/js/navigation.js?v=20261022-js1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-js1" defer></script>
+    <script src="../assets/js/navigation.js?v=20261022-i18n1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-i18n1" defer></script>
     <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
   </body>
 </html>

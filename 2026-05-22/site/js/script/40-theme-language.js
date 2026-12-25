@@ -42,6 +42,24 @@ const setLanguage = (language) => {
   const languagePreference = normalizeLanguagePreference(language) || "auto";
   const resolvedLanguage = getResolvedLanguage(languagePreference);
 
+  requestedLanguagePreference = languagePreference;
+  if (!translations[resolvedLanguage]) {
+    // Fetch this language's text, then apply it, unless another choice was made meanwhile.
+    loadTranslations(resolvedLanguage).then((loaded) => {
+      if (requestedLanguagePreference !== languagePreference) return;
+      if (loaded) {
+        setLanguage(languagePreference);
+      } else if (translations[currentLanguage]) {
+        // The text could not be fetched: keep the language that is showing, and put the controls back.
+        setLanguage(currentLanguagePreference);
+      } else {
+        // Nothing could be fetched at all: show the page's own text instead of leaving it hidden.
+        document.documentElement.dataset.i18nReady = "true";
+      }
+    });
+    return;
+  }
+
   currentLanguagePreference = languagePreference;
   currentLanguage = resolvedLanguage;
   document.documentElement.lang = resolvedLanguage;

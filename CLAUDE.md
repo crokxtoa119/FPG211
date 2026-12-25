@@ -35,6 +35,12 @@ and `80-init.js` runs the setup functions and attaches the page-wide listeners.
 A new feature gets its own file, numbered to sit before `80-init.js`, and a
 call there. The other files in `ui/assets/js/` are edited directly.
 
+Translated text is in `ui/assets/js/translations.ko.js` and `translations.en.js`,
+which hold the same keys: add a key to both. A page loads only the file for its
+language. The theme script in `site/partials/theme-init.html` picks it and writes
+the `<script defer>` tag, so it runs before `script.js`; `setLanguage` fetches the
+other file when the language is switched.
+
 ## Design tokens
 
 `ui/assets/css/sections/02-tokens.css` names the colours, spacing, type sizes,
