@@ -1,0 +1,174 @@
+/* ---------------------------------------------------------------------------
+   Layers
+   Everything that floats above the page: dialogs, menus and popovers.
+   A layer is a --color-layer panel with one hairline and its shadow; a box
+   inside a layer is a --color-layer-inset fill with no outline. Dialogs take
+   the card radius, menus and inner boxes the smaller one. Actions are the
+   same two buttons as in page content (82-buttons.css gives the shape):
+   one solid, the rest outlined. Blue is left to links and the focus ring.
+--------------------------------------------------------------------------- */
+
+/* Dialog panels */
+html:root[data-theme] body :is(.cache-dialog-panel, .settings-dialog .settings-modal, .user-profile-panel) {
+  background: var(--color-layer);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+}
+
+html:root[data-theme] body .settings-dialog .settings-modal {
+  overflow: hidden;
+}
+
+html:root[data-theme] body .settings-dialog .settings-modal-content {
+  background: transparent;
+}
+
+/* Menus and popovers */
+html:root[data-theme] body :is(
+  .context-menu, .sidebar-account-panel, .sidebar-help-panel, .nav-flyout-panel,
+  .setting-select-menu, .page-summary-popover
+) {
+  background: var(--color-layer);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card-inner);
+}
+
+/* Actions: solid for the one that confirms, outlined for the rest. */
+html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
+  .button, .cache-confirm-button, .share-socials button, .user-profile-mini-button,
+  .user-profile-upload, .user-profile-toggle
+) {
+  background: transparent;
+  border: 1px solid var(--color-line-strong);
+  color: var(--color-ink);
+  box-shadow: none;
+}
+
+html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
+  .button, .share-socials button, .user-profile-mini-button, .user-profile-upload, .user-profile-toggle
+):not(.primary):not(.cache-confirm-button):not(.cookie-settings-save):is(:hover, :focus-visible) {
+  background: var(--color-hover);
+}
+
+html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
+  .cache-confirm-button, .button.primary, .cookie-settings-save
+) {
+  background: var(--color-action);
+  border-color: transparent;
+  color: var(--color-action-ink);
+}
+
+html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
+  .cache-confirm-button, .button.primary, .cookie-settings-save
+):is(:hover, :focus-visible) {
+  background: var(--color-action);
+  color: var(--color-action-ink);
+  opacity: 0.86;
+}
+
+/* Close buttons: a quiet circle. */
+html:root[data-theme] body :is(.dialog-close-button, .user-profile-close) {
+  background: var(--color-layer-inset);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  color: var(--color-ink);
+  box-shadow: none;
+}
+
+html:root[data-theme] body :is(.dialog-close-button, .user-profile-close):is(:hover, :focus-visible) {
+  background: var(--color-surface-hover);
+}
+
+html:root[data-theme] body .settings-modal-close {
+  border-radius: var(--radius-pill);
+}
+
+/* Boxes inside a layer */
+html:root[data-theme] body :is(
+  .welcome-feature-list > article, .keyboard-shortcuts-list > div, .print-options > *,
+  .settings-modal-choice
+) {
+  background: var(--color-layer-inset);
+  border: 1px solid transparent;
+  border-radius: var(--radius-card-inner);
+  box-shadow: none;
+}
+
+html:root[data-theme] body .settings-modal-choice.is-active {
+  border-color: var(--color-ink);
+}
+
+/* Text fields */
+html:root[data-theme] body :is(dialog, [role="dialog"], [aria-modal="true"]) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), textarea, select) {
+  border-radius: var(--radius-card-inner);
+}
+
+/* Settings controls, in the dialog and on the settings page: small pills. */
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
+  min-height: var(--size-control-sm);
+  padding: 0 var(--space-3);
+  background: transparent;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link):not(.is-primary):is(:hover, :focus-visible) {
+  background: var(--color-hover);
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary {
+  background: var(--color-action);
+  border-color: transparent;
+  color: var(--color-action-ink);
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary:is(:hover, :focus-visible) {
+  background: var(--color-action);
+  color: var(--color-action-ink);
+  opacity: 0.86;
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+  min-height: var(--size-control-sm);
+  padding-inline: var(--space-3) var(--space-2);
+  border-radius: var(--radius-pill);
+}
+
+/* The chosen option in a select menu: the same quiet fill as the current
+   page in the sidebar. */
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button {
+  border-radius: var(--radius-md);
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button.is-active {
+  background: var(--color-active);
+  color: var(--color-ink);
+  font-weight: var(--weight-semibold);
+}
+
+/* Switches: on is the action colour, with the knob in its ink. */
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on {
+  background: var(--color-action);
+}
+
+html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on::after {
+  background: var(--color-action-ink);
+}
+
+/* Share targets sit four to a row, so they keep less side padding. */
+html:root[data-theme] body .cache-dialog .share-socials button {
+  padding-inline: var(--space-3);
+}
+
+/* Secondary text inside a layer uses the muted token, which passes contrast
+   on both the layer and its inset boxes. */
+html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog, .settings-dialog) {
+  --popup-muted: var(--color-muted);
+}
+
+/* The "new" marker on an unread news item: ink on the inset fill. */
+html:root[data-theme] body .site-news-item:not(.is-read) .site-news-read-state {
+  background: var(--color-layer-inset);
+  border-color: transparent;
+  color: var(--color-ink);
+}
