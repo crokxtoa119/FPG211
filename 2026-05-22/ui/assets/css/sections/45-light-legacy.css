@@ -145,26 +145,6 @@
 
 /* from 10-layout-navigation.css: 23 rules */
 
-:where(html[data-theme="light"]) .bio-media-panel::after {
-  background: rgba(255, 255, 255, 0.45);
-}
-
-:where(html[data-theme="light"]) .bio-dossier {
-  color: #0b0b0b;
-}
-
-:where(html[data-theme="light"]) .bio-principles li {
-  border-left: 1px solid rgba(0, 0, 0, 0.24);
-}
-
-:where(html[data-theme="light"]) .bio-note-list div {
-  border-top: 1px solid rgba(0, 0, 0, 0.16);
-}
-
-:where(html[data-theme="light"]) .bio-note-list div:last-child {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
-}
-
 :where(html[data-theme="light"]) .creator-studio-media figcaption {
   border: 1px solid rgba(11, 11, 11, 0.18);
 }

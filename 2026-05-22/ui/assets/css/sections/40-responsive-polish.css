@@ -1296,207 +1296,35 @@ html[lang="ko"] .faq-archive-copy h1 {
 
 /* Corporate board treatment for Bio, About, and Sitemap. */
 
-.bio-hero {
-  gap: clamp(24px, 5vw, 54px);
-  overflow: hidden;
-}
-
-.bio-hero::before,
-.bio-hero::after {
-  content: none;
-}
-
-.bio-hero-copy,
 .sitemap-copy {
   gap: 16px;
 }
 
-.bio-hero h1,
-.sitemap-copy h1,
-html[lang="ko"] .bio-hero h1 {
+.sitemap-copy h1 {
   font-family: inherit;
 }
 
-.bio-hero-actions {
-  padding-top: 4px;
-}
-
-.bio-hero-actions a,
 .about-page .button,
 .sitemap-xml-link {
   text-transform: none;
 }
 
-.bio-hero-actions a::after {
-  content: none;
-}
-
-.bio-media-panel {
-  height: auto;
-  min-height: 0;
-}
-
-.bio-media-panel img {
-  display: block;
-  width: 100%;
-  height: clamp(250px, 31vw, 380px);
-  object-fit: cover;
-  filter: saturate(0.74) contrast(0.98);
-}
-
-.bio-media-panel::after {
-  content: none;
-}
-
-.bio-media-panel figcaption {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  left: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 48px;
-  padding: 11px 12px;
-  border-radius: 12px;
-}
-
-.bio-media-panel figcaption span,
-.bio-dossier span,
-.bio-dossier p,
-.bio-note-list time {
-  color: var(--muted);
-}
-
-.bio-media-panel figcaption strong {
-  color: var(--ink);
-  font-size: 14px;
-  text-align: right;
-}
-
-.bio-dossier {
-  margin-top: 14px;
-  overflow: hidden;
-}
-
-.bio-dossier div {
-  border-color: color-mix(in srgb, var(--line) 76%, transparent);
-}
-
-.bio-editorial-grid {
-  margin-top: 14px;
-  padding: clamp(24px, 4vw, 34px);
-}
-
-.bio-editorial-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  overflow: hidden;
-  color: var(--ink);
-}
-
-.bio-editorial-grid article {
-  min-height: 0;
-  padding: clamp(20px, 3vw, 28px);
-  border-color: color-mix(in srgb, var(--line) 76%, transparent);
-  background: transparent;
-}
-
-.bio-editorial-grid h2 {
-  max-width: 720px;
-  color: var(--ink);
-  font-family: inherit;
-  font-size: clamp(24px, 2.8vw, 34px);
-  line-height: 1.18;
-}
-
-.bio-editorial-grid p,
-.bio-editorial-grid span {
-  color: var(--muted);
-  font-size: 15px;
-  line-height: 1.7;
-}
-
-.bio-principles li {
-  min-height: 0;
-  padding-bottom: 18px;
-  border-left-color: color-mix(in srgb, var(--line) 90%, transparent);
-}
-
-.bio-principles li::before {
-  background: color-mix(in srgb, var(--panel-solid) 90%, #000 10%);
-  color: var(--muted);
-}
-
-.bio-principles li::after {
-  background: var(--muted);
-}
-
-.bio-principles strong,
-.bio-note-list strong {
-  color: var(--ink);
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 700;
-}
-
-.bio-note-list div {
-  border-color: color-mix(in srgb, var(--line) 76%, transparent);
-}
-
-.bio-direction blockquote {
-  color: var(--ink);
-  font-size: clamp(22px, 2.7vw, 34px);
-}
-
-.bio-direction blockquote::before {
-  width: 36px;
-  height: 2px;
-  background: var(--muted);
-}
-
-.bio-interests .likes-list span {
-  min-height: 42px;
-  color: var(--ink);
-}
-
 @media (max-width: 900px) {
 
-  .bio-hero,
   .sitemap-hero {
     grid-template-columns: 1fr;
   }
 
-  .bio-hero,
-  .sitemap-hero,
-  .bio-editorial-grid {
+  .sitemap-hero {
     padding: 18px;
-  }
-
-  .bio-media-panel img {
-    height: min(30vh, 210px);
-  }
-
-  .bio-dossier,
-  .bio-editorial-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .bio-media-panel figcaption {
-    position: static;
-    margin: 10px;
   }
 }
 
 @media (max-width: 560px) {
 
   .sitemap-xml-link,
-  .about-page .button,
-  .bio-hero-actions a {
+  .about-page .button {
     justify-content: center;
-  }
-
-  .bio-note-list div {
-    grid-template-columns: 1fr;
   }
 }
 

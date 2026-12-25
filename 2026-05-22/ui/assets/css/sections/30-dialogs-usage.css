@@ -95,7 +95,6 @@
 [data-theme] .creator-studio-copy h1,
 [data-theme] .creator-guide > article h2,
 [data-theme] .faq-archive-copy h1,
-[data-theme] .bio-hero h1,
 [data-theme] .policy-hero h1,
 [data-theme] .license-registry-hero h1,
 [data-theme] .terms-hero h1 {
@@ -104,30 +103,12 @@
 
 [data-theme] .creator-studio-lead,
 [data-theme] .faq-archive-lead,
-[data-theme] .bio-hero-copy > p:not(.eyebrow),
 [data-theme] .policy-lead,
 [data-theme] .license-lead,
 [data-theme] .terms-lead {
   color: var(--muted);
 }
 
-[data-theme] .bio-hero {
-  color: var(--ink);
-}
-
-[data-theme] .bio-hero::before {
-  background: transparent;
-}
-
-[data-theme] .bio-hero::after {
-  background: transparent;
-}
-
-[data-theme] .bio-hero-actions a::after {
-  background: var(--accent);
-}
-
-[data-theme] .bio-media-panel,
 [data-theme] .creator-guide > article {
   border-color: var(--line);
   background: var(--card-bg);
@@ -155,35 +136,6 @@
 
 [data-theme] .about-page .button.ghost {
   background: color-mix(in srgb, var(--accent) 10%, transparent);
-}
-
-@media (max-width: 1180px) {
-
-  .bio-media-panel {
-    width: min(100%, 620px);
-  }
-}
-
-@media (max-width: 900px) {
-
-  .bio-dossier div:nth-child(2n) {
-    border-right: 0;
-  }
-
-  .bio-dossier div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--highlight-strong);
-  }
-
-  .bio-editorial-grid article,
-  .bio-editorial-grid article:nth-child(2n),
-  .bio-editorial-grid article:nth-last-child(-n + 2) {
-    border-right: 0;
-    border-bottom: 1px solid var(--highlight-strong);
-  }
-
-  .bio-editorial-grid article:last-child {
-    border-bottom: 0;
-  }
 }
 
 @media (max-width: 760px) {
@@ -653,25 +605,6 @@
 
   .settings-page {
     overflow-x: clip;
-  }
-
-  .bio-dossier div,
-  .bio-dossier div:nth-child(2n),
-  .bio-dossier div:nth-child(-n + 2) {
-    border-right: 0;
-    border-bottom: 1px solid var(--highlight-strong);
-  }
-
-  .bio-dossier div:last-child {
-    border-bottom: 0;
-  }
-
-  .bio-note-list time {
-    grid-row: auto;
-  }
-
-  .bio-principles li {
-    padding-left: 44px;
   }
 
   .adblock-notice {

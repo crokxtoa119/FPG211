@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About
+   Editorial pages: Home, Portal, About, Bio
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -236,7 +236,7 @@ html:root[data-theme] body main.shell .home-split-copy > p:not(.home-kicker) {
 /* Inside a split the lists need no rule on their first row: the section
    already has one. */
 html:root[data-theme] body main.shell .home-split .home-routes > li:nth-child(-n + 2) .home-route,
-html:root[data-theme] body main.shell .home-split .about-points > li:first-child {
+html:root[data-theme] body main.shell .home-split :is(.home-points, .home-dated) > li:first-child {
   border-top: 0;
   padding-top: 0;
 }
@@ -304,14 +304,14 @@ html:root[data-theme] body main.shell .portal-actions :is(a, button):hover stron
 }
 
 /* Latest news: date, title and a sentence on one ruled row each. */
-html:root[data-theme] body main.shell .portal-latest {
+html:root[data-theme] body main.shell .home-dated {
   display: grid;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-html:root[data-theme] body main.shell .portal-latest li {
+html:root[data-theme] body main.shell .home-dated li {
   display: grid;
   grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1.6fr);
   gap: var(--space-2) var(--space-6);
@@ -320,19 +320,19 @@ html:root[data-theme] body main.shell .portal-latest li {
   border-top: 1px solid var(--color-line);
 }
 
-html:root[data-theme] body main.shell .portal-latest span {
+html:root[data-theme] body main.shell .home-dated :is(span, time) {
   font-size: var(--text-sm);
   white-space: nowrap;
   color: var(--color-muted);
 }
 
-html:root[data-theme] body main.shell .portal-latest strong {
+html:root[data-theme] body main.shell .home-dated strong {
   font-size: var(--text-md);
   font-weight: var(--weight-semibold);
   color: var(--color-ink);
 }
 
-html:root[data-theme] body main.shell .portal-latest p {
+html:root[data-theme] body main.shell .home-dated p {
   margin: 0;
   font-size: var(--text-base);
   line-height: var(--leading-normal);
@@ -464,7 +464,7 @@ html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-t
 /* ---- About ---- */
 
 /* Four facts on one ruled row. */
-html:root[data-theme] body main.shell .about-facts {
+html:root[data-theme] body main.shell .home-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--space-5) var(--space-10);
@@ -473,13 +473,13 @@ html:root[data-theme] body main.shell .about-facts {
   border-top: 1px solid var(--color-line);
 }
 
-html:root[data-theme] body main.shell .about-facts dt {
+html:root[data-theme] body main.shell .home-facts dt {
   font-size: var(--text-sm);
   line-height: var(--leading-normal);
   color: var(--color-muted);
 }
 
-html:root[data-theme] body main.shell .about-facts dd {
+html:root[data-theme] body main.shell .home-facts dd {
   margin: var(--space-1) 0 0;
   font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
@@ -489,14 +489,14 @@ html:root[data-theme] body main.shell .about-facts dd {
 }
 
 /* A list of points, numbered or not: a title and a sentence per row. */
-html:root[data-theme] body main.shell .about-points {
+html:root[data-theme] body main.shell .home-points {
   display: grid;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-html:root[data-theme] body main.shell .about-points > li {
+html:root[data-theme] body main.shell .home-points > li {
   display: flex;
   gap: var(--space-6);
   align-items: baseline;
@@ -504,7 +504,7 @@ html:root[data-theme] body main.shell .about-points > li {
   border-top: 1px solid var(--color-line);
 }
 
-html:root[data-theme] body main.shell .about-points > li > span {
+html:root[data-theme] body main.shell .home-points > li > span {
   flex: none;
   min-width: 20px;
   font-size: var(--text-sm);
@@ -512,14 +512,14 @@ html:root[data-theme] body main.shell .about-points > li > span {
   color: var(--color-muted);
 }
 
-html:root[data-theme] body main.shell .about-points strong {
+html:root[data-theme] body main.shell .home-points strong {
   font-size: var(--text-lg);
   font-weight: var(--weight-semibold);
   letter-spacing: -0.02em;
   color: var(--color-ink);
 }
 
-html:root[data-theme] body main.shell .about-points p {
+html:root[data-theme] body main.shell .home-points p {
   margin: var(--space-1) 0 0;
   font-size: var(--text-base);
   line-height: var(--leading-normal);
@@ -529,6 +529,69 @@ html:root[data-theme] body main.shell .about-points p {
 html:root[data-theme] body main.shell .about-next {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
+}
+
+/* ---- Bio ---- */
+
+/* The picture is a portrait, so it stands beside the title, not under it. */
+html:root[data-theme] body main.shell .bio-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 400px);
+  gap: var(--space-12);
+  align-items: end;
+}
+
+html:root[data-theme] body main.shell .bio-portrait {
+  aspect-ratio: 4 / 5;
+}
+
+html:root[data-theme] body main.shell .bio-portrait img {
+  object-position: 50% 30%;
+}
+
+/* One sentence set large, between rules. */
+html:root[data-theme] body main.shell .bio-statement {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .bio-statement blockquote {
+  max-width: 22em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: clamp(var(--text-2xl), 3.2vw, var(--text-4xl));
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .bio-statement blockquote + p {
+  max-width: 40em;
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .bio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .bio-tags li {
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-snug);
+  color: var(--color-ink);
 }
 
 @media (max-width: 1100px) {
@@ -550,7 +613,7 @@ html:root[data-theme] body main.shell .about-next {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  html:root[data-theme] body main.shell .about-facts {
+  html:root[data-theme] body main.shell .home-facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -589,12 +652,21 @@ html:root[data-theme] body main.shell .about-next {
     column-gap: var(--space-5);
   }
 
-  html:root[data-theme] body main.shell .portal-latest li {
+  html:root[data-theme] body main.shell .home-dated li {
     grid-template-columns: minmax(0, 1fr);
   }
 
   html:root[data-theme] body main.shell .portal-scene {
     aspect-ratio: 16 / 9;
+  }
+
+  html:root[data-theme] body main.shell .bio-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  html:root[data-theme] body main.shell .bio-portrait {
+    aspect-ratio: 4 / 3;
   }
 }
 

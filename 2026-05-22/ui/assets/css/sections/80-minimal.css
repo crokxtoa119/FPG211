@@ -147,14 +147,6 @@ html:root[data-theme] body main.shell :is(
   box-shadow: none;
 }
 
-/* Photo captions sit on the picture, so they stay dark glass in both themes. */
-html:root[data-theme] body main.shell :is(.bento-media figcaption, .about-visual-panel figcaption, .bio-media-panel figcaption) {
-  background: rgba(15, 15, 15, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #ededed;
-  box-shadow: none;
-}
-
 /* Floating scroll buttons: small, flat, quiet. */
 html:root[data-theme] body .scroll-actions button {
   width: 36px;
