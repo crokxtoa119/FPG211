@@ -408,7 +408,6 @@ html:root[data-nav-layout="sidebar"]:not([data-sidebar-collapsed="true"])[data-t
   letter-spacing: 0.02em;
   line-height: 16px;
   color: var(--m-muted);
-  opacity: 0.85;
   visibility: visible;
 }
 
@@ -527,4 +526,32 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
   min-height: 36px;
   padding: 0 12px;
   font-size: 13px;
+}
+
+/* Settings tablist wrapper: keeps role="tablist" in the tree without changing
+   the nav layout. */
+.settings-modal-tablist {
+  display: contents;
+}
+
+/* Light theme, small text: the brand blue and status green sit just under 4.5:1
+   at 12-13px, so those labels use slightly deeper tones. */
+html:root[data-theme="light"] body :is(
+  .license-dossier article > span,
+  .policy-dossier article > span,
+  .terms-dossier article > span,
+  .accessibility-dossier article > span,
+  .brand-section-head > span,
+  .error-route-card span
+) {
+  color: #0062cc;
+}
+
+html:root[data-theme="light"] body :is(.status-overall-card, .status-list article)[data-status-state="operational"] [data-status-label] {
+  color: #1e7a34;
+}
+
+html:root[data-theme="light"] body :is(.nav-search-button, .sidebar-search) kbd,
+html:root[data-nav-layout="sidebar"][data-theme="light"] body .topbar :is(.nav-links .nav-search-button, .sidebar-search) kbd {
+  color: #555555;
 }
