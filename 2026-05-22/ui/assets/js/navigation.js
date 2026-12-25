@@ -351,6 +351,9 @@ const enhanceSidebarBrand = () => {
     copy.className = "workspace-copy";
     copy.innerHTML = '<strong>First PrizeGames</strong><small data-i18n="nav.workspaceTagline">Official site</small>';
     brand.classList.add("workspace-brand");
+    // The visible wordmark names the link; a separate "Home" label would not contain it.
+    brand.removeAttribute("aria-label");
+    brand.removeAttribute("data-i18n-aria-label");
     brand.append(copy);
   });
 };

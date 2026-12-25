@@ -5096,7 +5096,8 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
     height: 68px;
   }
 
-  .creator-project-link > span {
+  /* Keep the project name beside the thumbnail; only the call-to-action drops. */
+  .creator-project-link > span:not(.creator-project-link-copy) {
     display: none;
   }
 }

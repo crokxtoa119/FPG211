@@ -1494,10 +1494,14 @@ const loadingBar = document.querySelector(".loading-bar");
 const scrollProgress = document.querySelector(".scroll-progress");
 const ensureScrollActions = () => {
   const existingControls = document.querySelector("[data-scroll-actions]");
-  if (existingControls) return existingControls;
+  if (existingControls) {
+    existingControls.setAttribute("role", "region");
+    return existingControls;
+  }
 
   const controls = document.createElement("div");
   controls.className = "scroll-actions";
+  controls.setAttribute("role", "region");
   controls.dataset.scrollActions = "";
   controls.setAttribute("aria-label", "Page actions");
   controls.setAttribute("data-i18n-aria-label", "aria.pageActions");
@@ -2340,7 +2344,6 @@ const setLanguage = (language) => {
     languageLabel.textContent = translate(languageLabelKeys[languagePreference] || "settings.languageAuto");
   }
 
-  shareLinkButton?.setAttribute("aria-label", translate("share.copy"));
   document.documentElement.dataset.i18nReady = "true";
   syncNavigationToggleLabel();
 
@@ -4017,8 +4020,7 @@ const copyShareLink = async () => {
   if (shareStatus) shareStatus.hidden = false;
   window.setTimeout(() => {
     shareLinkButton?.classList.remove("is-copied");
-    shareLinkButton?.setAttribute("aria-label", translate("share.copy"));
-  }, 1800);
+    }, 1800);
 };
 
 const shareToExternalTarget = async (target) => {
@@ -5092,10 +5094,60 @@ const setupSettingsModalTabs = () => {
     });
   };
 
+  // The page and the dialog each carry their own copy of the tabs, so wire
+  // them up one copy at a time: own tablist, own ids, own arrow-key ring.
+  const groups = new Map();
   tabs.forEach((tab) => {
-    tab.setAttribute("role", "tab");
-    tab.setAttribute("aria-selected", String(tab.classList.contains("is-active")));
-    tab.addEventListener("click", () => selectPanel(tab.dataset.settingsModalTab));
+    const root = tab.closest(".settings-modal") || tab.parentElement;
+    if (!groups.has(root)) groups.set(root, []);
+    groups.get(root).push(tab);
+  });
+
+  [...groups.entries()].forEach(([root, group], groupIndex) => {
+    // role="tab" needs a tablist parent. The wrapper uses display: contents
+    // (see .settings-modal-tablist) so the existing nav layout is untouched.
+    const tablist = document.createElement("div");
+    tablist.className = "settings-modal-tablist";
+    tablist.setAttribute("role", "tablist");
+    tablist.setAttribute("aria-orientation", "vertical");
+    group[0].before(tablist);
+    group.forEach((tab) => tablist.append(tab));
+
+    const syncRoving = () => group.forEach((tab) => {
+      tab.tabIndex = tab.classList.contains("is-active") ? 0 : -1;
+    });
+
+    group.forEach((tab) => {
+      const name = tab.dataset.settingsModalTab;
+      const panel = [...root.querySelectorAll("[data-settings-modal-panel]")]
+        .find((candidate) => candidate.dataset.settingsModalPanel === name);
+      tab.setAttribute("role", "tab");
+      tab.setAttribute("aria-selected", String(tab.classList.contains("is-active")));
+      if (panel) {
+        tab.id = tab.id || `settings-tab-${groupIndex}-${name}`;
+        panel.id = panel.id || `settings-panel-${groupIndex}-${name}`;
+        tab.setAttribute("aria-controls", panel.id);
+        if (!panel.hasAttribute("aria-labelledby")) panel.setAttribute("aria-labelledby", tab.id);
+      }
+      tab.addEventListener("click", () => {
+        selectPanel(name);
+        tabs.forEach((other) => { other.tabIndex = other.classList.contains("is-active") ? 0 : -1; });
+      });
+      tab.addEventListener("keydown", (event) => {
+        const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+        let next;
+        if (step) next = (group.indexOf(tab) + step + group.length) % group.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = group.length - 1;
+        else return;
+        event.preventDefault();
+        selectPanel(group[next].dataset.settingsModalTab);
+        tabs.forEach((other) => { other.tabIndex = other.classList.contains("is-active") ? 0 : -1; });
+        group[next].focus();
+      });
+    });
+
+    syncRoving();
   });
 
   panels.forEach((panel) => panel.setAttribute("role", "tabpanel"));
