@@ -54,8 +54,8 @@ Shared components have one file each, after the minimal layer: `82-buttons.css`
 `88-layers.css` (dialogs, menus and popovers). A new button, card, heading or
 dialog is added to the selector list there, not styled on its own.
 
-A page's own layout goes in a file between those, as the home page and the
-portal do in `87-home.css`.
+A page's own layout goes in a file between those. The home page, the portal
+and the about page share one, `87-editorial.css`.
 
 Dialogs are created by JavaScript and stay hidden until opened, so a page-level
 check does not see them. Check a dialog change with the dialog open.

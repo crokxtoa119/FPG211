@@ -92,10 +92,6 @@
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
 }
 
-[data-theme] .about-hero h1,
-[data-theme] .about-section-copy h2,
-[data-theme] .about-trust-copy h2,
-[data-theme] .about-next-direction h2,
 [data-theme] .creator-studio-copy h1,
 [data-theme] .creator-guide > article h2,
 [data-theme] .faq-archive-copy h1,
@@ -106,13 +102,6 @@
   color: var(--ink);
 }
 
-[data-theme] .about-lead,
-[data-theme] .about-section-copy p:not(.about-section-kicker),
-[data-theme] .about-principle-list p,
-[data-theme] .about-route-list p,
-[data-theme] .about-trust-copy p,
-[data-theme] .about-trust-list span,
-[data-theme] .about-next-direction p,
 [data-theme] .creator-studio-lead,
 [data-theme] .faq-archive-lead,
 [data-theme] .bio-hero-copy > p:not(.eyebrow),
@@ -139,31 +128,18 @@
 }
 
 [data-theme] .bio-media-panel,
-[data-theme] .about-visual-panel,
-[data-theme] .about-ledger,
-[data-theme] .about-route-list,
-[data-theme] .about-route-list a,
 [data-theme] .creator-guide > article {
   border-color: var(--line);
   background: var(--card-bg);
   color: var(--ink);
 }
 
-[data-theme] .about-ledger strong,
-[data-theme] .about-principle-list strong,
-[data-theme] .about-route-list strong,
-[data-theme] .about-trust-list strong,
 [data-theme] .creator-ledger strong,
 [data-theme] .creator-stage-rail strong,
 [data-theme] .faq-ledger strong {
   color: var(--ink);
 }
 
-[data-theme] .about-visual-panel span,
-[data-theme] .about-ledger span,
-[data-theme] .about-section-kicker,
-[data-theme] .about-principle-list > li > span,
-[data-theme] .about-route-list a > span,
 [data-theme] .creator-ledger span,
 [data-theme] .creator-stage-rail p,
 [data-theme] .creator-stage-rail a > span,
@@ -172,26 +148,17 @@
   color: var(--muted);
 }
 
-[data-theme] .about-page .button,
-[data-theme] .about-outline-link {
+[data-theme] .about-page .button {
   border-color: color-mix(in srgb, var(--accent) 42%, var(--line));
   color: var(--ink);
 }
 
-[data-theme] .about-page .button.ghost,
-[data-theme] .about-outline-link:hover,
-[data-theme] .about-route-list a:hover {
+[data-theme] .about-page .button.ghost {
   background: color-mix(in srgb, var(--accent) 10%, transparent);
-}
-
-[data-theme] .about-trust-mark {
-  border-color: color-mix(in srgb, var(--accent) 54%, var(--line));
-  color: var(--accent);
 }
 
 @media (max-width: 1180px) {
 
-  .about-visual-panel,
   .bio-media-panel {
     width: min(100%, 620px);
   }
@@ -575,8 +542,6 @@
     min-height: 0;
   }
 
-  .about-ledger,
-  .about-route-list,
   .updates-hero,
   .updates-release-meta,
   .updates-release-board,

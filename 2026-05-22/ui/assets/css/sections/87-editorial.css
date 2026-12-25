@@ -1,9 +1,9 @@
 /* ---------------------------------------------------------------------------
-   Home and Portal
-   An editorial layout: the title set large on the page itself, one wide
-   picture, then the places to go as a ruled list. No cards, so the page reads
-   top to bottom. Buttons come from 82-buttons.css. The portal uses the same
-   pieces and adds its own below (quick actions, latest news, subscribe).
+   Editorial pages: Home, Portal, About
+   The title set large on the page itself, one wide picture, then content as
+   ruled lists. No cards, so a page reads top to bottom. The shared pieces are
+   named home-*; a page's own pieces follow under its name. Buttons come from
+   82-buttons.css.
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell .home-editorial {
@@ -202,6 +202,51 @@ html:root[data-theme] body main.shell .home-support-links a:hover {
 html:root[data-theme] body main.shell .home-support-links svg {
   width: 16px;
   height: 16px;
+}
+
+/* A section with its own heading: heading and a sentence on the left,
+   content on the right, a rule above. */
+html:root[data-theme] body main.shell .home-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--space-6) var(--space-12);
+  align-items: start;
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+  scroll-margin-top: var(--space-6);
+}
+
+html:root[data-theme] body main.shell .home-split-copy h2 {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-split-copy > p:not(.home-kicker) {
+  max-width: 30em;
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+/* Inside a split the lists need no rule on their first row: the section
+   already has one. */
+html:root[data-theme] body main.shell .home-split .home-routes > li:nth-child(-n + 2) .home-route,
+html:root[data-theme] body main.shell .home-split .about-points > li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-route-num {
+  flex: none;
+  min-width: 20px;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
 }
 
 /* ---- Portal ---- */
@@ -416,6 +461,76 @@ html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-t
   font-weight: var(--weight-medium);
 }
 
+/* ---- About ---- */
+
+/* Four facts on one ruled row. */
+html:root[data-theme] body main.shell .about-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-10);
+  margin: 0;
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .about-facts dt {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .about-facts dd {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+/* A list of points, numbered or not: a title and a sentence per row. */
+html:root[data-theme] body main.shell .about-points {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .about-points > li {
+  display: flex;
+  gap: var(--space-6);
+  align-items: baseline;
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .about-points > li > span {
+  flex: none;
+  min-width: 20px;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .about-points strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .about-points p {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .about-next {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
 @media (max-width: 1100px) {
   html:root[data-theme] body main.shell .home-block {
     grid-template-columns: minmax(0, 1fr);
@@ -429,6 +544,14 @@ html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-t
   html:root[data-theme] body main.shell .home-support {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
+  }
+
+  html:root[data-theme] body main.shell .home-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .about-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -454,6 +577,11 @@ html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-t
 
   html:root[data-theme] body main.shell .home-routes {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .home-split .home-routes > li:nth-child(2) .home-route {
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-line);
   }
 
   html:root[data-theme] body main.shell .portal-actions {

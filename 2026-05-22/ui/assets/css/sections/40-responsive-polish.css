@@ -1296,8 +1296,7 @@ html[lang="ko"] .faq-archive-copy h1 {
 
 /* Corporate board treatment for Bio, About, and Sitemap. */
 
-.bio-hero,
-.about-hero {
+.bio-hero {
   gap: clamp(24px, 5vw, 54px);
   overflow: hidden;
 }
@@ -1308,16 +1307,13 @@ html[lang="ko"] .faq-archive-copy h1 {
 }
 
 .bio-hero-copy,
-.about-hero-copy,
 .sitemap-copy {
   gap: 16px;
 }
 
 .bio-hero h1,
-.about-hero h1,
 .sitemap-copy h1,
-html[lang="ko"] .bio-hero h1,
-html[lang="ko"] .about-hero h1 {
+html[lang="ko"] .bio-hero h1 {
   font-family: inherit;
 }
 
@@ -1335,14 +1331,12 @@ html[lang="ko"] .about-hero h1 {
   content: none;
 }
 
-.bio-media-panel,
-.about-visual-panel {
+.bio-media-panel {
   height: auto;
   min-height: 0;
 }
 
-.bio-media-panel img,
-.about-visual-panel img {
+.bio-media-panel img {
   display: block;
   width: 100%;
   height: clamp(250px, 31vw, 380px);
@@ -1354,8 +1348,7 @@ html[lang="ko"] .about-hero h1 {
   content: none;
 }
 
-.bio-media-panel figcaption,
-.about-visual-panel figcaption {
+.bio-media-panel figcaption {
   position: absolute;
   right: 12px;
   bottom: 12px;
@@ -1371,37 +1364,26 @@ html[lang="ko"] .about-hero h1 {
 .bio-media-panel figcaption span,
 .bio-dossier span,
 .bio-dossier p,
-.bio-note-list time,
-.about-visual-panel span,
-.about-ledger span,
-.about-principle-list > li > span,
-.about-route-list a > span {
+.bio-note-list time {
   color: var(--muted);
 }
 
-.bio-media-panel figcaption strong,
-.about-visual-panel strong {
+.bio-media-panel figcaption strong {
   color: var(--ink);
   font-size: 14px;
   text-align: right;
 }
 
-.bio-dossier,
-.about-ledger {
+.bio-dossier {
   margin-top: 14px;
   overflow: hidden;
 }
 
-.bio-dossier div,
-.about-ledger div {
+.bio-dossier div {
   border-color: color-mix(in srgb, var(--line) 76%, transparent);
 }
 
-.bio-editorial-grid,
-.about-principles,
-.about-route-index,
-.about-trust-band,
-.about-next-direction {
+.bio-editorial-grid {
   margin-top: 14px;
   padding: clamp(24px, 4vw, 34px);
 }
@@ -1419,13 +1401,7 @@ html[lang="ko"] .about-hero h1 {
   background: transparent;
 }
 
-.bio-editorial-grid h2,
-.about-section-copy h2,
-.about-trust-copy h2,
-.about-next-direction h2,
-html[lang="ko"] .about-section-copy h2,
-html[lang="ko"] .about-trust-copy h2,
-html[lang="ko"] .about-next-direction h2 {
+.bio-editorial-grid h2 {
   max-width: 720px;
   color: var(--ink);
   font-family: inherit;
@@ -1434,13 +1410,7 @@ html[lang="ko"] .about-next-direction h2 {
 }
 
 .bio-editorial-grid p,
-.bio-editorial-grid span,
-.about-section-copy p:not(.about-section-kicker),
-.about-principle-list p,
-.about-route-list p,
-.about-trust-copy p,
-.about-trust-list span,
-.about-next-direction p {
+.bio-editorial-grid span {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.7;
@@ -1462,10 +1432,7 @@ html[lang="ko"] .about-next-direction h2 {
 }
 
 .bio-principles strong,
-.bio-note-list strong,
-.about-principle-list strong,
-.about-route-list strong,
-.about-trust-list strong {
+.bio-note-list strong {
   color: var(--ink);
   font-family: inherit;
   font-size: 16px;
@@ -1492,137 +1459,42 @@ html[lang="ko"] .about-next-direction h2 {
   color: var(--ink);
 }
 
-.about-principles,
-.about-route-index {
-  grid-template-columns: minmax(220px, 0.42fr) minmax(0, 1fr);
-  gap: clamp(22px, 4vw, 44px);
-}
-
-.about-principle-list,
-.about-route-list {
-  overflow: hidden;
-}
-
-.about-principle-list li,
-.about-route-list a {
-  min-height: 0;
-  padding: 16px 18px;
-  border-color: color-mix(in srgb, var(--line) 74%, transparent);
-  background: transparent;
-}
-
-.about-route-list {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.about-route-list a:hover {
-  background: var(--highlight-soft);
-}
-
-.about-trust-band {
-  grid-template-columns: 76px minmax(0, 1fr) minmax(260px, 0.78fr);
-  gap: clamp(18px, 4vw, 42px);
-}
-
-.about-trust-mark {
-  width: 64px;
-  height: 64px;
-}
-
-.about-trust-mark svg {
-  width: 38px;
-  height: 38px;
-}
-
-.about-trust-list {
-  border-left-color: color-mix(in srgb, var(--line) 78%, transparent);
-}
-
-.about-next-direction {
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-}
-
-.about-contact-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 10px;
-}
-
-.about-contact-actions .about-outline-link {
-  min-width: 180px;
-}
-
-.about-outline-link {
-  min-height: 46px;
-}
-
 @media (max-width: 900px) {
 
   .bio-hero,
-  .about-hero,
-  .sitemap-hero,
-  .about-principles,
-  .about-route-index,
-  .about-trust-band,
-  .about-next-direction {
+  .sitemap-hero {
     grid-template-columns: 1fr;
   }
 
   .bio-hero,
-  .about-hero,
   .sitemap-hero,
-  .bio-editorial-grid,
-  .about-principles,
-  .about-route-index,
-  .about-trust-band,
-  .about-next-direction {
+  .bio-editorial-grid {
     padding: 18px;
   }
 
-  .bio-media-panel img,
-  .about-visual-panel img {
+  .bio-media-panel img {
     height: min(30vh, 210px);
   }
 
   .bio-dossier,
-  .about-ledger,
-  .bio-editorial-grid,
-  .about-route-list {
+  .bio-editorial-grid {
     grid-template-columns: 1fr;
   }
 
-  .bio-media-panel figcaption,
-  .about-visual-panel figcaption {
+  .bio-media-panel figcaption {
     position: static;
     margin: 10px;
-  }
-
-  .about-trust-list {
-    padding-left: 0;
-    border-left: 0;
-  }
-
-  .about-contact-actions {
-    justify-content: flex-start;
-  }
-
-  .about-contact-actions .about-outline-link {
-    width: 100%;
   }
 }
 
 @media (max-width: 560px) {
 
   .sitemap-xml-link,
-  .about-outline-link,
   .about-page .button,
   .bio-hero-actions a {
     justify-content: center;
   }
 
-  .about-principle-list li,
   .bio-note-list div {
     grid-template-columns: 1fr;
   }
