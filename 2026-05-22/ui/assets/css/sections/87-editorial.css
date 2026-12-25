@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -247,6 +247,43 @@ html:root[data-theme] body main.shell .home-route-num {
   font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   color: var(--color-muted);
+}
+
+/* One sentence set large, between rules. */
+html:root[data-theme] body main.shell .home-statement {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-statement-text {
+  display: block;
+  max-width: 22em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: clamp(var(--text-2xl), 3.2vw, var(--text-4xl));
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-statement-text + p {
+  max-width: 40em;
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+/* A list of places to go that stands on its own, with a rule above. */
+html:root[data-theme] body main.shell .home-routes-ruled {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(-n + 2) .home-route {
+  border-top: 0;
 }
 
 /* ---- Portal ---- */
@@ -549,32 +586,6 @@ html:root[data-theme] body main.shell .bio-portrait img {
   object-position: 50% 30%;
 }
 
-/* One sentence set large, between rules. */
-html:root[data-theme] body main.shell .bio-statement {
-  padding-top: var(--space-8);
-  border-top: 1px solid var(--color-line);
-}
-
-html:root[data-theme] body main.shell .bio-statement blockquote {
-  max-width: 22em;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: clamp(var(--text-2xl), 3.2vw, var(--text-4xl));
-  font-weight: var(--weight-semibold);
-  line-height: 1.2;
-  letter-spacing: -0.035em;
-  color: var(--color-ink);
-}
-
-html:root[data-theme] body main.shell .bio-statement blockquote + p {
-  max-width: 40em;
-  margin: var(--space-5) 0 0;
-  font-size: var(--text-md);
-  line-height: var(--leading-normal);
-  color: var(--color-muted);
-}
-
 html:root[data-theme] body main.shell .bio-tags {
   display: flex;
   flex-wrap: wrap;
@@ -771,6 +782,10 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
 
   html:root[data-theme] body main.shell .home-split .home-routes > li:nth-child(2) .home-route {
     padding-top: var(--space-5);
+    border-top: 1px solid var(--color-line);
+  }
+
+  html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(2) .home-route {
     border-top: 1px solid var(--color-line);
   }
 

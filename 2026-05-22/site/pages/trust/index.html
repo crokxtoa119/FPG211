@@ -33,51 +33,80 @@
         <!--@include nav-inner-->
       </nav>
 
-      <section class="trust-hero" aria-labelledby="trust-title">
-        <div>
-          <p class="eyebrow" data-i18n="trust.eyebrow">Trust Center</p>
+      <div class="home-editorial trust-editorial">
+        <header class="home-intro">
+          <p class="home-kicker" data-i18n="trust.eyebrow">Trust Center</p>
           <h1 id="trust-title" data-i18n="trust.title">신뢰와 운영에 관한 모든 정보</h1>
-          <p data-i18n="trust.lead">개인정보, 보안, 접근성, 서비스 상태, 법적 고지를 한곳에서 투명하게 안내합니다.</p>
-        </div>
-        <div class="trust-status-card" aria-label="Trust summary">
-          <span data-i18n="trust.summaryLabel">Current posture</span>
-          <strong data-i18n="trust.summaryValue">로컬 우선, 투명한 안내</strong>
+          <p class="home-lead" data-i18n="trust.lead">개인정보, 보안, 접근성, 서비스 상태, 법적 고지를 한곳에서 투명하게 안내합니다.</p>
+        </header>
+        <section class="home-statement" aria-labelledby="trust-posture-title">
+          <p class="home-kicker" data-i18n="trust.summaryLabel">Current posture</p>
+          <h2 class="home-statement-text" id="trust-posture-title" data-i18n="trust.summaryValue">로컬 우선, 투명한 안내</h2>
           <p data-i18n="trust.summaryBody">로그인 추적 쿠키 없이 브라우저 설정을 중심으로 작동합니다. 실시간 가용성 모니터링은 연결되어 있지 않습니다.</p>
-        </div>
-      </section>
-
-      <section class="trust-grid" aria-label="Trust documents">
-        <a href="/security">
-          <span data-i18n="nav.security">Security</span>
-          <strong data-i18n="trust.securityTitle">보안</strong>
-          <p data-i18n="trust.securityBody">브라우저 저장소, 알림 권한, 외부 서비스의 경계를 안내합니다.</p>
-        </a>
-        <a href="/status">
-          <span data-i18n="nav.status">Status</span>
-          <strong data-i18n="trust.statusTitle">운영 상태</strong>
-          <p data-i18n="trust.statusBody">주요 경로, 알림, 오프라인 지원, 공유 메타 정보를 안내합니다.</p>
-        </a>
-        <a href="/privacy">
-          <span data-i18n="nav.privacy">Privacy Policy</span>
-          <strong data-i18n="trust.privacyTitle">개인정보</strong>
-          <p data-i18n="trust.privacyBody">로컬 설정 저장, 쿠키 선택, 피드백 입력 범위를 안내합니다.</p>
-        </a>
-        <a href="/accessibility">
-          <span data-i18n="nav.accessibility">Accessibility</span>
-          <strong data-i18n="trust.accessTitle">접근성</strong>
-          <p data-i18n="trust.accessBody">키보드 이동, 대비, 언어, 모바일 표시 기준을 안내합니다.</p>
-        </a>
-        <a href="/terms">
-          <span data-i18n="nav.terms">Terms</span>
-          <strong data-i18n="trust.termsTitle">이용 기준</strong>
-          <p data-i18n="trust.termsBody">사이트 이용과 피드백 제출 기준을 안내합니다.</p>
-        </a>
-        <a href="/sitemap">
-          <span data-i18n="nav.sitemap">Sitemap</span>
-          <strong data-i18n="trust.sitemapTitle">사이트맵</strong>
-          <p data-i18n="trust.sitemapBody">공개 페이지와 정책 문서로 바로 이동합니다.</p>
-        </a>
-      </section>
+        </section>
+        <ul class="home-routes home-routes-ruled" aria-label="Trust documents">
+          <li>
+            <a class="home-route" href="/security">
+              <span class="home-route-num" aria-hidden="true">01</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.securityTitle">보안</strong>
+                <span data-i18n="trust.securityBody">브라우저 저장소, 알림 권한, 외부 서비스의 경계를 안내합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li>
+            <a class="home-route" href="/status">
+              <span class="home-route-num" aria-hidden="true">02</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.statusTitle">운영 상태</strong>
+                <span data-i18n="trust.statusBody">주요 경로, 알림, 오프라인 지원, 공유 메타 정보를 안내합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li>
+            <a class="home-route" href="/privacy">
+              <span class="home-route-num" aria-hidden="true">03</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.privacyTitle">개인정보</strong>
+                <span data-i18n="trust.privacyBody">로컬 설정 저장, 쿠키 선택, 피드백 입력 범위를 안내합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li>
+            <a class="home-route" href="/accessibility">
+              <span class="home-route-num" aria-hidden="true">04</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.accessTitle">접근성</strong>
+                <span data-i18n="trust.accessBody">키보드 이동, 대비, 언어, 모바일 표시 기준을 안내합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li>
+            <a class="home-route" href="/terms">
+              <span class="home-route-num" aria-hidden="true">05</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.termsTitle">이용 기준</strong>
+                <span data-i18n="trust.termsBody">사이트 이용과 피드백 제출 기준을 안내합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li>
+            <a class="home-route" href="/sitemap">
+              <span class="home-route-num" aria-hidden="true">06</span>
+              <span class="home-route-text">
+                <strong data-i18n="trust.sitemapTitle">사이트맵</strong>
+                <span data-i18n="trust.sitemapBody">공개 페이지와 정책 문서로 바로 이동합니다.</span>
+              </span>
+              <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
     </main>
     <!--@include scripts-->
   </body>

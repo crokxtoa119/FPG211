@@ -332,7 +332,6 @@
 :where(html[data-theme="light"]) .faq-section .eyebrow,
 :where(html[data-theme="light"]) .faq-section-kicker,
 :where(html[data-theme="light"]) .trust-status-card span,
-:where(html[data-theme="light"]) .trust-grid span,
 :where(html[data-theme="light"]) .trust-hero .eyebrow {
   color: rgba(26, 26, 26, 0.64);
 }

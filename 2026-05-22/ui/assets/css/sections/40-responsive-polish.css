@@ -803,7 +803,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .sitemap-copy p:not(.eyebrow),
 .trust-hero p:not(.eyebrow),
 .trust-status-card p,
-.trust-grid p,
 .status-list p,
 .security-checklist p {
   color: var(--muted);
@@ -815,7 +814,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 
 .faq-archive-media figcaption,
 .trust-status-card,
-.trust-grid a,
 .security-checklist article,
 .status-list article,
 .faq-ledger div {
@@ -829,7 +827,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .faq-section .eyebrow,
 .faq-section-kicker,
 .trust-status-card span,
-.trust-grid span,
 .sitemap-copy .eyebrow,
 .trust-hero .eyebrow {
   color: rgba(231, 231, 224, 0.64);
@@ -840,7 +837,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .faq-page .faq-section > .section-heading h2,
 .faq-page .faq-list summary,
 .faq-feedback-strip h2,
-.trust-grid strong,
 .security-checklist h2,
 .status-list strong {
   color: var(--ink);

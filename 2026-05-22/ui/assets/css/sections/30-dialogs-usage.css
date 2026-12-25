@@ -488,7 +488,6 @@
   .activity-release-board,
   .sitemap-hero,
   .trust-hero,
-  .trust-grid,
   .security-checklist,
   .error-page,
   .offline-page,
@@ -514,7 +513,6 @@
     grid-column: 1 / -1;
   }
 
-  .trust-grid,
   .security-checklist {
     grid-template-columns: 1fr;
   }
