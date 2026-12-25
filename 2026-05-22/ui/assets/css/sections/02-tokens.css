@@ -5,7 +5,7 @@
    value changes here and nowhere else.
 
    Colours are the dark theme by default; the light theme overrides them
-   below. Corner radii are set in 80-minimal.css (--radius-sm/md/lg), because
+   below. The corner radii --radius-sm/md/lg are set in 80-minimal.css, because
    an earlier layer also sets those names.
 --------------------------------------------------------------------------- */
 
@@ -58,6 +58,10 @@
   --leading-snug: 1.25;
   --leading-normal: 1.5;
   --leading-relaxed: 1.7;
+
+  /* Shape */
+  --radius-pill: 999px;
+  --size-control: 40px;
 }
 
 :root[data-theme="light"] {

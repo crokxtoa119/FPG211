@@ -91,14 +91,14 @@ html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
 }
 
 html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])),
-html:root[data-theme] body main.shell :is(.updates-action-link, .bio-hero-actions a, .sitemap-xml-link) {
+html:root[data-theme] body main.shell :is(.updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a) {
   background: transparent;
   color: var(--m-ink);
   border: 1px solid var(--m-line-strong);
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a):is(:hover, :focus-visible) {
   background: var(--m-hover);
   transform: none;
 }
