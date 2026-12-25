@@ -33,9 +33,13 @@ weights and line heights. New and rewritten CSS uses those (`var(--space-4)`,
 `--radius-sm/md/lg`, set in `80-minimal.css`.
 
 Shared components have one file each, after the minimal layer: `82-buttons.css`
-(the shape of every action button), `84-surfaces.css` (cards) and
-`86-headings.css` (the three heading sizes below the page title). A new button,
-card or heading is added to the selector list there, not styled on its own.
+(the shape of every action button), `84-surfaces.css` (cards),
+`86-headings.css` (the three heading sizes below the page title) and
+`88-layers.css` (dialogs, menus and popovers). A new button, card, heading or
+dialog is added to the selector list there, not styled on its own.
+
+Dialogs are created by JavaScript and stay hidden until opened, so a page-level
+check does not see them. Check a dialog change with the dialog open.
 
 ## Cache version
 

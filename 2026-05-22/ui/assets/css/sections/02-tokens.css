@@ -16,6 +16,8 @@
   --color-surface: #191919;
   --color-surface-hover: #212121;
   --color-surface-raised: #232323;
+  --color-layer: #191919;
+  --color-layer-inset: #232323;
   --color-line: rgba(255, 255, 255, 0.09);
   --color-line-strong: rgba(255, 255, 255, 0.18);
   --color-hover: rgba(255, 255, 255, 0.05);
@@ -73,6 +75,7 @@
   --radius-card: 18px;
   --radius-card-inner: 12px;
   --size-control: 40px;
+  --size-control-sm: 28px;
 }
 
 :root[data-theme="light"] {
@@ -81,6 +84,8 @@
   --color-surface: #f5f5f5;
   --color-surface-hover: #ededed;
   --color-surface-raised: #ffffff;
+  --color-layer: #ffffff;
+  --color-layer-inset: #f5f5f5;
   --color-line: rgba(0, 0, 0, 0.09);
   --color-line-strong: rgba(0, 0, 0, 0.18);
   --color-hover: rgba(0, 0, 0, 0.04);
