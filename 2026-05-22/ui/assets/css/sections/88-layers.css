@@ -155,9 +155,19 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
   background: var(--color-action-ink);
 }
 
-/* Share targets sit four to a row, so they keep less side padding. */
+/* Share targets: each pill is as wide as its label and the row wraps, so a
+   longer label in another language never breaks onto two lines. */
+html:root[data-theme] body .cache-dialog .share-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
 html:root[data-theme] body .cache-dialog .share-socials button {
-  padding-inline: var(--space-3);
+  flex: 0 1 auto;
+  min-width: 0;
+  padding-inline: var(--space-4);
+  white-space: nowrap;
 }
 
 /* Secondary text inside a layer uses the muted token, which passes contrast
@@ -171,4 +181,17 @@ html:root[data-theme] body .site-news-item:not(.is-read) .site-news-read-state {
   background: var(--color-layer-inset);
   border-color: transparent;
   color: var(--color-ink);
+}
+
+/* Profile photo actions wrap onto a second row on narrow screens instead of
+   squeezing a label onto two lines. */
+html:root[data-theme] body .user-profile-dialog .user-profile-photo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+html:root[data-theme] body .user-profile-dialog .user-profile-photo-actions > * {
+  flex: 1 1 auto;
+  white-space: nowrap;
 }
