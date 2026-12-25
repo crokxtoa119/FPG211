@@ -19,14 +19,6 @@ html:where([data-theme="light"])[data-theme] body .bento-icon {
   background: rgba(0, 0, 0, 0.03);
 }
 
-html:where([data-theme="light"])[data-theme] body .bento-support-links a {
-  background: rgba(0, 0, 0, 0.04);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-support-links a:is(:hover, :focus-visible) {
-  background: rgba(0, 0, 0, 0.08);
-}
-
 html:where([data-theme="light"])[data-theme] body .bento-tiles > :is(a, button):is(:hover, :focus-visible) {
   background: rgba(0, 0, 0, 0.08);
 }

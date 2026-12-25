@@ -15074,10 +15074,6 @@ html[data-theme] body .bento-link:is(:hover, :focus-visible) .bento-arrow {
   color: var(--brand);
 }
 
-html[data-theme] body .bento-portal strong {
-  font-size: clamp(22px, 2vw, 28px);
-}
-
 /* Stats */
 html[data-theme] body .bento-stats {
   display: grid;
@@ -15123,50 +15119,6 @@ html[data-theme] body .bento-support-body {
   font-size: 14px;
   line-height: 1.55;
 }
-
-html[data-theme] body .bento-support-links {
-  display: grid;
-  gap: 6px;
-  margin-top: auto;
-  padding-top: 18px;
-}
-
-html[data-theme] body .bento-support-links a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 40px;
-  padding: 0 14px;
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background 120ms ease;
-}
-
-html[data-theme] body .bento-support-links a:is(:hover, :focus-visible) {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-html[data-theme] body .bento-support-links svg {
-  width: 16px;
-  height: 16px;
-  color: var(--muted);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-/* Home placement: intro 7 | media 5 / portal 6 | bio 3 | creator 3 / stats 4 | trust 4 | support 4 */
-html[data-theme] body .home-bento .bento-intro { grid-column: span 7; }
-html[data-theme] body .home-bento .bento-media { grid-column: span 5; min-height: 360px; }
-html[data-theme] body .home-bento .bento-portal { grid-column: span 6; }
-html[data-theme] body .home-bento .bento-link:not(.bento-portal, .bento-trust) { grid-column: span 3; }
-html[data-theme] body .home-bento :is(.bento-stats, .bento-trust, .bento-support) { grid-column: span 4; }
 
 /* Portal cards */
 html[data-theme] body .bento-card > .home-section-kicker {
@@ -15290,14 +15242,6 @@ html[data-theme] body .portal-bento .bento-feedback { grid-column: span 5; }
 
 @media (max-width: 640px) {
   html[data-theme] body .bento-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media (max-width: 1100px) {
-  html[data-theme] body .home-bento .bento-intro,
-  html[data-theme] body .home-bento .bento-media { grid-column: 1 / -1; }
-  html[data-theme] body .home-bento .bento-media { min-height: 0; aspect-ratio: 16 / 9; }
-  html[data-theme] body .home-bento .bento-intro { min-height: 0; }
-  html[data-theme] body .home-bento :is(.bento-link, .bento-stats, .bento-support) { grid-column: span 6; }
 }
 
 @media (max-width: 640px) {
@@ -16014,14 +15958,6 @@ html:where([data-theme="light"])[data-theme] body .bento-link:is(:hover, :focus-
 
 html:where([data-theme="light"])[data-theme] body .bento-icon {
   background: rgba(0, 0, 0, 0.03);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-support-links a {
-  background: rgba(0, 0, 0, 0.04);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-support-links a:is(:hover, :focus-visible) {
-  background: rgba(0, 0, 0, 0.08);
 }
 
 html:where([data-theme="light"])[data-theme] body .bento-tiles > :is(a, button):is(:hover, :focus-visible) {
@@ -17914,7 +17850,7 @@ html:root[data-nav-layout="sidebar"][data-theme="light"] body .topbar :is(.nav-l
 html:root[data-theme] body main.shell :is(
   .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
   .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
-  .creator-resource-links > a, .terms-related-links > a
+  .creator-resource-links > a, .terms-related-links > a, .home-support-links a
 ),
 html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
   .button, .cache-confirm-button, .share-socials button, .user-profile-mini-button,
@@ -18053,6 +17989,259 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);
   letter-spacing: var(--tracking-heading);
+}
+
+/* ---- 87-home.css ---- */
+/* ---------------------------------------------------------------------------
+   Home
+   An editorial layout: the title set large on the page itself, one wide
+   picture, then the places to go as a ruled list. No cards, so the page reads
+   top to bottom. Buttons come from 82-buttons.css.
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell .home-editorial {
+  display: grid;
+  gap: var(--space-16);
+  padding-block: var(--space-10) var(--space-8);
+}
+
+html:root[data-theme] body main.shell .home-intro h1 {
+  margin: 0;
+  font-size: clamp(40px, 5.4vw, 72px);
+  font-weight: var(--weight-semibold);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-kicker {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-lead {
+  max-width: 34em;
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-8);
+}
+
+/* The picture: wide on a desktop, squarer on a phone. */
+html:root[data-theme] body main.shell .home-figure {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 21 / 9;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+html:root[data-theme] body main.shell .home-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The caption sits on the picture, which is dark in both themes. */
+html:root[data-theme] body main.shell .home-figure figcaption {
+  position: absolute;
+  left: var(--space-5);
+  bottom: var(--space-5);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  max-width: calc(100% - var(--space-10));
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-card);
+  background: rgba(0, 0, 0, 0.72);
+  color: #ffffff;
+  font-size: var(--text-sm);
+}
+
+html:root[data-theme] body main.shell .home-figure figcaption span {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+html:root[data-theme] body main.shell .home-figure figcaption strong {
+  font-weight: var(--weight-semibold);
+}
+
+/* A block: its label in a narrow left column, its content beside it. */
+html:root[data-theme] body main.shell .home-block {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+html:root[data-theme] body main.shell .home-block-title {
+  margin: 0;
+  padding-top: var(--space-5);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-normal);
+  letter-spacing: 0;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-routes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-10);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-route {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: 100%;
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-line);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-editorial svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+html:root[data-theme] body main.shell .home-route-text {
+  display: grid;
+  flex: 1;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .home-route-text strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .home-route-text span {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-arrow {
+  color: var(--color-muted);
+  transition: transform 160ms ease, color 160ms ease;
+}
+
+html:root[data-theme] body main.shell .home-route:hover .home-arrow {
+  transform: translateX(3px);
+  color: var(--color-ink);
+}
+
+/* Support: label, one sentence, three links, on one ruled row. */
+html:root[data-theme] body main.shell .home-support {
+  grid-template-columns: 200px minmax(0, 1fr) auto;
+  align-items: center;
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-support .home-block-title {
+  padding-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-support p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-support-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+html:root[data-theme] body main.shell .home-support-links a {
+  padding-inline: var(--space-4);
+  border: 1px solid var(--color-line-strong);
+  background: transparent;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-support-links a:hover {
+  background: var(--color-hover);
+}
+
+html:root[data-theme] body main.shell .home-support-links svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 1100px) {
+  html:root[data-theme] body main.shell .home-block {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  html:root[data-theme] body main.shell .home-block-title {
+    padding-top: 0;
+  }
+
+  html:root[data-theme] body main.shell .home-support {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+@media (max-width: 760px) {
+  html:root[data-theme] body main.shell .home-editorial {
+    gap: var(--space-10);
+    padding-top: var(--space-6);
+  }
+
+  html:root[data-theme] body main.shell .home-lead {
+    font-size: var(--text-md);
+  }
+
+  html:root[data-theme] body main.shell .home-figure {
+    aspect-ratio: 4 / 3;
+  }
+
+  html:root[data-theme] body main.shell .home-figure figcaption {
+    left: var(--space-3);
+    bottom: var(--space-3);
+    max-width: calc(100% - var(--space-6));
+  }
+
+  html:root[data-theme] body main.shell .home-routes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:root[data-theme] body main.shell .home-arrow {
+    transition: none;
+  }
 }
 
 /* ---- 88-layers.css ---- */

@@ -273,10 +273,6 @@ html[data-theme] body .bento-link:is(:hover, :focus-visible) .bento-arrow {
   color: var(--brand);
 }
 
-html[data-theme] body .bento-portal strong {
-  font-size: clamp(22px, 2vw, 28px);
-}
-
 /* Stats */
 html[data-theme] body .bento-stats {
   display: grid;
@@ -322,50 +318,6 @@ html[data-theme] body .bento-support-body {
   font-size: 14px;
   line-height: 1.55;
 }
-
-html[data-theme] body .bento-support-links {
-  display: grid;
-  gap: 6px;
-  margin-top: auto;
-  padding-top: 18px;
-}
-
-html[data-theme] body .bento-support-links a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 40px;
-  padding: 0 14px;
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background 120ms ease;
-}
-
-html[data-theme] body .bento-support-links a:is(:hover, :focus-visible) {
-  background: rgba(255, 255, 255, 0.08);
-}
-
-html[data-theme] body .bento-support-links svg {
-  width: 16px;
-  height: 16px;
-  color: var(--muted);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-/* Home placement: intro 7 | media 5 / portal 6 | bio 3 | creator 3 / stats 4 | trust 4 | support 4 */
-html[data-theme] body .home-bento .bento-intro { grid-column: span 7; }
-html[data-theme] body .home-bento .bento-media { grid-column: span 5; min-height: 360px; }
-html[data-theme] body .home-bento .bento-portal { grid-column: span 6; }
-html[data-theme] body .home-bento .bento-link:not(.bento-portal, .bento-trust) { grid-column: span 3; }
-html[data-theme] body .home-bento :is(.bento-stats, .bento-trust, .bento-support) { grid-column: span 4; }
 
 /* Portal cards */
 html[data-theme] body .bento-card > .home-section-kicker {
@@ -489,14 +441,6 @@ html[data-theme] body .portal-bento .bento-feedback { grid-column: span 5; }
 
 @media (max-width: 640px) {
   html[data-theme] body .bento-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media (max-width: 1100px) {
-  html[data-theme] body .home-bento .bento-intro,
-  html[data-theme] body .home-bento .bento-media { grid-column: 1 / -1; }
-  html[data-theme] body .home-bento .bento-media { min-height: 0; aspect-ratio: 16 / 9; }
-  html[data-theme] body .home-bento .bento-intro { min-height: 0; }
-  html[data-theme] body .home-bento :is(.bento-link, .bento-stats, .bento-support) { grid-column: span 6; }
 }
 
 @media (max-width: 640px) {
