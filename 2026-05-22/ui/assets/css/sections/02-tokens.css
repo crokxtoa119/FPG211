@@ -13,6 +13,9 @@
   /* Colour */
   --color-page: #0f0f0f;
   --color-sidebar: #141414;
+  --color-surface: #191919;
+  --color-surface-hover: #212121;
+  --color-surface-raised: #232323;
   --color-line: rgba(255, 255, 255, 0.09);
   --color-line-strong: rgba(255, 255, 255, 0.18);
   --color-hover: rgba(255, 255, 255, 0.05);
@@ -61,12 +64,17 @@
 
   /* Shape */
   --radius-pill: 999px;
+  --radius-card: 18px;
+  --radius-card-inner: 12px;
   --size-control: 40px;
 }
 
 :root[data-theme="light"] {
   --color-page: #ffffff;
   --color-sidebar: #fafafa;
+  --color-surface: #f5f5f5;
+  --color-surface-hover: #ededed;
+  --color-surface-raised: #ffffff;
   --color-line: rgba(0, 0, 0, 0.09);
   --color-line-strong: rgba(0, 0, 0, 0.18);
   --color-hover: rgba(0, 0, 0, 0.04);
