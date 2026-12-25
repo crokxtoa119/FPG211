@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>500 · First PrizeGames</title>
+    <meta
+      name="description"
+      content="A temporary server error page for recovery, support, and status navigation."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/500" />
+    <meta property="og:title" content="500 · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="A temporary server error page with recovery links and status guidance."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/500" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="683" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="500 · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="A temporary server error page with recovery links and status guidance."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <!--@include head-icons-->
+    <!--@include theme-init-->
+    <!--@include stylesheet-->
+  </head>
+  <body class="error-body server-error-body">
+    <!--@include body-start-->
+    <main class="shell" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="서버 오류 페이지 메뉴">
+    <!--@include nav-inner-->
+      </nav>
+
+      <section class="error-page error-page-redesign enterprise-page" aria-labelledby="error-title">
+        <div class="error-copy">
+          <p class="error-code" data-i18n="serverError.code">500_SERVER_ERROR</p>
+          <h1 id="error-title" data-i18n="serverError.title">일시적인 서버 오류가 발생했습니다.</h1>
+          <p data-i18n="serverError.body">
+            요청을 처리하지 못했습니다. 잠시 후 다시 시도하시거나 상태 페이지에서 서비스 현황을 확인해 주세요.
+          </p>
+          <div class="actions error-actions">
+            <button class="button primary" type="button" data-go-url="/" data-i18n="serverError.home">홈으로</button>
+            <button class="button ghost" type="button" data-go-url="/status" data-i18n="serverError.status">운영 상태 보기</button>
+            <button class="button ghost" type="button" data-go-url="/feedback" data-i18n="serverError.feedback">문제 알리기</button>
+          </div>
+        </div>
+        <aside class="error-console" aria-label="서버 복구 상태" data-i18n-aria-label="serverError.recoveryLabel">
+          <div class="error-console-top">
+            <span data-i18n="serverError.consoleLabel">서비스 복구</span>
+            <strong>500</strong>
+          </div>
+          <div class="error-console-map" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="error-console-status">
+            <span data-i18n="serverError.lastCheck">마지막 확인</span>
+            <strong data-i18n="serverError.statusValue">일시적인 서비스 문제</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="error-route-section" aria-label="서버 오류 복구 경로" data-i18n-aria-label="serverError.routesLabel">
+        <a href="/" class="error-route-card">
+          <span data-i18n="serverError.routeHomeLabel">돌아가기</span>
+          <strong data-i18n="nav.home">Home</strong>
+          <small data-i18n="serverError.routeHomeBody">문제가 해결될 때까지 기본 화면에서 이어가세요.</small>
+        </a>
+        <a href="/status" class="error-route-card">
+          <span data-i18n="serverError.routeStatusLabel">운영 상태</span>
+          <strong data-i18n="nav.status">Status</strong>
+          <small data-i18n="serverError.routeStatusBody">서비스 상태와 최근 점검 내역을 확인합니다.</small>
+        </a>
+        <a href="/feedback" class="error-route-card">
+          <span data-i18n="serverError.routeFeedbackLabel">신고</span>
+          <strong data-i18n="nav.feedback">Feedback</strong>
+          <small data-i18n="serverError.routeFeedbackBody">같은 문제가 반복되면 상황을 알려 주세요.</small>
+        </a>
+      </section>
+    </main>
+    <!--@include scroll-actions-->
+    <!--@include context-menu-->
+    <!--@include scripts-->
+  </body>
+</html>

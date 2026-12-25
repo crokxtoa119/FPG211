@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Maintenance · First PrizeGames</title>
+    <meta
+      name="description"
+      content="A planned maintenance page for service updates, status guidance, and return paths."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/maintenance" />
+    <meta property="og:title" content="Maintenance · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="The site is temporarily under maintenance. Check status or return shortly."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/maintenance" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="683" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maintenance · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="The site is temporarily under maintenance. Check status or return shortly."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <!--@include head-icons-->
+    <!--@include theme-init-->
+    <!--@include stylesheet-->
+  </head>
+  <body>
+    <!--@include body-start-->
+    <main class="shell" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="점검 페이지 메뉴">
+    <!--@include nav-inner-->
+      </nav>
+
+      <section class="offline-page maintenance-page enterprise-page" aria-labelledby="maintenance-title">
+        <div class="offline-copy">
+          <p class="eyebrow" data-i18n="maintenance.eyebrow">점검</p>
+          <p class="error-code" data-i18n="maintenance.code">SERVICE_MAINTENANCE</p>
+          <h1 id="maintenance-title" data-i18n="maintenance.title">서비스 점검 중입니다.</h1>
+          <p data-i18n="maintenance.body">
+            더 안정적인 서비스를 위해 일부 기능을 점검하고 있습니다. 잠시 후 다시 방문하시거나 상태 페이지를 확인해 주세요.
+          </p>
+          <div class="actions">
+            <button class="button primary" type="button" data-go-url="/status" data-i18n="maintenance.status">운영 상태 보기</button>
+            <button class="button ghost" type="button" data-go-url="/" data-i18n="maintenance.home">홈으로</button>
+          </div>
+        </div>
+        <aside class="offline-panel" aria-label="점검 상태" data-i18n-aria-label="maintenance.panelLabel">
+          <div class="offline-signal" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p data-i18n="maintenance.windowLabel">점검 시간</p>
+          <strong data-i18n="maintenance.windowValue">서비스 업데이트 중</strong>
+          <small data-i18n="maintenance.windowHint">점검이 끝나면 별도 조치 없이 바로 이용하실 수 있습니다.</small>
+        </aside>
+      </section>
+
+      <section class="offline-tips" aria-label="점검 안내" data-i18n-aria-label="maintenance.tipsLabel">
+        <article>
+          <span>01</span>
+          <h2 data-i18n="maintenance.tipOneTitle">잠시 후 다시 시도</h2>
+          <p data-i18n="maintenance.tipOneBody">점검 중에는 일부 페이지나 기능이 느리거나 열리지 않을 수 있습니다.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2 data-i18n="maintenance.tipTwoTitle">운영 상태 확인</h2>
+          <p data-i18n="maintenance.tipTwoBody">상태 페이지에서 현재 점검 및 장애 안내를 확인하실 수 있습니다.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2 data-i18n="maintenance.tipThreeTitle">데이터 보호</h2>
+          <p data-i18n="maintenance.tipThreeBody">점검 페이지는 어떤 입력도 요구하지 않으며, 결제나 개인정보를 요청하지 않습니다.</p>
+        </article>
+      </section>
+    </main>
+    <!--@include scroll-actions-->
+    <!--@include context-menu-->
+    <!--@include scripts-->
+  </body>
+</html>
+
+
+
+

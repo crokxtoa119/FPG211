@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Accessibility · First PrizeGames</title>
+    <meta
+      name="description"
+      content="Review the accessibility features currently implemented by First PrizeGames, along with known limits and reporting options."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/accessibility" />
+    <meta property="og:title" content="Accessibility · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="Review implemented accessibility support, current limitations, and reporting options for First PrizeGames."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/accessibility" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/accessibility-firetruck-hero.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Accessibility · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="Review implemented accessibility support, current limitations, and reporting options for First PrizeGames."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/accessibility-firetruck-hero.jpg" />
+    <!--@include head-icons-->
+    <!--@include theme-init-->
+    <!--@include stylesheet-->
+  </head>
+  <body class="accessibility-body legal-document-body">
+    <!--@include body-start-->
+    <main class="shell legal-document-page accessibility-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="접근성 메뉴" data-i18n-aria-label="aria.accessibilityMenu">
+    <!--@include nav-inner-->
+      </nav>
+
+      <section class="accessibility-hero accessibility-official-hero" aria-labelledby="accessibility-title">
+        <div class="accessibility-hero-copy">
+          <p class="eyebrow" data-i18n="accessibility.eyebrow">접근성</p>
+          <h1 id="accessibility-title" data-i18n="accessibility.title">접근성 안내</h1>
+          <p class="accessibility-lead" data-i18n="accessibility.lead">
+            현재 사이트에 실제로 적용된 키보드 이동, 언어 선택, 화면 표시 보조, 모바일 지원과 그 한계를 있는 그대로 안내합니다.
+          </p>
+          <p class="accessibility-updated" data-i18n="accessibility.updated">마지막 업데이트: 2026년 7월 18일</p>
+        </div>
+        <aside class="accessibility-scope-panel" aria-label="접근성 기준 범위" data-i18n-aria-label="accessibility.scopeLabel">
+          <span data-i18n="accessibility.scopeEyebrow">참고 기준</span>
+          <strong data-i18n="accessibility.scopeValue">WCAG 2.2 AA 참고</strong>
+          <p data-i18n="accessibility.scopeBody">
+            독립적인 접근성 인증이나 전체 적합성 감사를 마쳤다는 의미는 아닙니다.
+          </p>
+        </aside>
+      </section>
+
+      <section class="accessibility-ledger" aria-label="접근성 요약" data-i18n-aria-label="aria.accessibilitySummary">
+        <div>
+          <span data-i18n="accessibility.summaryKeyboard">키보드</span>
+          <strong data-i18n="accessibility.summaryKeyboardValue">Skip link and visible focus</strong>
+        </div>
+        <div>
+          <span data-i18n="accessibility.summaryContrast">화면 표시</span>
+          <strong data-i18n="accessibility.summaryContrastValue">글자·버튼 확대 보조</strong>
+        </div>
+        <div>
+          <span data-i18n="accessibility.summaryLanguage">언어</span>
+          <strong data-i18n="accessibility.summaryLanguageValue">Auto, Korean, English</strong>
+        </div>
+        <div>
+          <span data-i18n="accessibility.summaryControls">모바일</span>
+          <strong data-i18n="accessibility.summaryControlsValue">반응형 메뉴와 빠른 실행</strong>
+        </div>
+      </section>
+
+      <section class="accessibility-dossier" aria-label="접근성 세부 정보" data-i18n-aria-label="aria.accessibilityDetails">
+        <article>
+          <span>01</span>
+          <h2 data-i18n="accessibility.keyboardTitle">키보드와 초점</h2>
+          <p data-i18n="accessibility.keyboardBody">
+            각 문서에는 본문으로 바로 이동하는 링크가 있으며, 주요 링크와 버튼에는 키보드 초점 표시를 적용합니다. 설정 탭과 날짜별 접기·펼치기는 표준 버튼을 사용합니다.
+          </p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2 data-i18n="accessibility.languageTitle">언어와 문서 구조</h2>
+          <p data-i18n="accessibility.languageBody">
+            브라우저 언어에 따라 한국어 또는 영어를 자동 선택하고, 설정에서 직접 변경할 수 있습니다. 페이지 언어와 제목, 버튼 이름도 선택한 언어에 맞춰 갱신합니다.
+          </p>
+        </article>
+        <article>
+          <span>03</span>
+          <h2 data-i18n="accessibility.motionTitle">화면 표시와 움직임</h2>
+          <p data-i18n="accessibility.motionBody">
+            운영체제의 움직임 감소 설정이 켜지면 페이지 로더의 애니메이션을 줄입니다. 설정의 화면 표시 보조를 켜면 글자와 버튼이 커지고 일부 텍스트 대비가 높아지며 일부 효과가 짧아집니다.
+          </p>
+        </article>
+        <article>
+          <span>04</span>
+          <h2 data-i18n="accessibility.mobileTitle">모바일과 반응형 화면</h2>
+          <p data-i18n="accessibility.mobileBody">
+            모바일 메뉴와 하단 빠른 액션을 제공하며, 주요 버튼은 반응형 너비와 최소 높이를 사용합니다. 화면별 점검은 계속 진행되므로 특정 기기에서 문제가 생길 수 있습니다.
+          </p>
+        </article>
+      </section>
+
+      <section class="accessibility-limitations" aria-labelledby="accessibility-limitations-title">
+        <div class="accessibility-section-heading">
+          <p class="eyebrow" data-i18n="accessibility.limitationsEyebrow">현재 한계</p>
+          <h2 id="accessibility-limitations-title" data-i18n="accessibility.limitationsTitle">현재의 한계</h2>
+        </div>
+        <div class="accessibility-limitations-grid">
+          <article>
+            <strong data-i18n="accessibility.limitationAuditTitle">독립 인증 없음</strong>
+            <p data-i18n="accessibility.limitationAuditBody">전체 WCAG 적합성 감사나 외부 기관 인증은 아직 완료하지 않았습니다.</p>
+          </article>
+          <article>
+            <strong data-i18n="accessibility.limitationExternalTitle">외부 서비스</strong>
+            <p data-i18n="accessibility.limitationExternalBody">Google 로그인과 Forms 화면의 접근성은 각 서비스 제공자가 관리합니다.</p>
+          </article>
+          <article>
+            <strong data-i18n="accessibility.limitationTestingTitle">지속적인 점검</strong>
+            <p data-i18n="accessibility.limitationTestingBody">새 기능이나 브라우저 변화로 문제가 다시 생길 수 있어, 실제 이용 환경을 꾸준히 확인합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="accessibility-standard-actions" aria-label="접근성 관련 링크" data-i18n-aria-label="accessibility.actionsLabel">
+        <div>
+          <h2 data-i18n="accessibility.actionsTitle">화면 설정을 조정하거나 문제를 알려 주세요.</h2>
+          <p data-i18n="accessibility.actionsBody">설정에서 언어와 화면 표시 보조를 조정할 수 있습니다. 문제를 알려 주실 때는 페이지, 브라우저, 조작 방법을 함께 적어 주세요.</p>
+        </div>
+        <div class="accessibility-action-links">
+          <a href="/settings" data-i18n="accessibility.settingsLink">접근성 설정 열기</a>
+          <a href="/feedback" data-i18n="accessibility.feedbackLink">접근성 문제 알리기</a>
+        </div>
+      </section>
+    </main>
+    <!--@include scroll-actions-->
+    <!--@include scripts-->
+  </body>
+</html>

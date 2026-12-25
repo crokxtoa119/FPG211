@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Baldi Mods · First PrizeGames</title>
+    <meta
+      name="description"
+      content="Project status, release planning, compatibility notes, and independent fan-project information for Baldi Mods."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/Creator/baldimods" />
+    <meta property="og:title" content="Baldi Mods · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="Project status, release planning, compatibility notes, and independent fan-project information for Baldi Mods."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/Creator/baldimods" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/creator-studio-hero.jpg" />
+    <meta property="og:image:width" content="1672" />
+    <meta property="og:image:height" content="941" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Baldi Mods · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="Project status, release planning, compatibility notes, and independent fan-project information for Baldi Mods."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/creator-studio-hero.jpg" />
+    <!--@include head-icons-->
+    <script>
+      (() => {
+        const normalizeTheme = (theme) => {
+          if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
+          if (["dim", "dark-mode", "true"].includes(theme)) return "dark";
+          if (["lightsout", "lights-out", "black", "off"].includes(theme)) return "lights-off";
+          return "";
+        };
+        const normalizeBoolean = (value, fallback = false) => {
+          if ([true, "true", "1", "on"].includes(value)) return true;
+          if ([false, "false", "0", "off"].includes(value)) return false;
+          return fallback;
+        };
+        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
+        document.documentElement.dataset.themePreference = savedTheme;
+        document.documentElement.dataset.theme = savedTheme === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : savedTheme;
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language"))
+          ? localStorage.getItem("profile-language")
+          : "auto";
+        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
+          .map((language) => String(language || "").toLowerCase())
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en")
+          ? "en"
+          : "ko";
+        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
+        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.navLayout = "sidebar";
+        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(
+          localStorage.getItem("profile-sidebar-collapsed"),
+          false,
+        )
+          ? "true"
+          : "false";
+      })();
+    </script>
+    <!--@include stylesheet-->
+  </head>
+  <body class="creator-body baldi-mods-body">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="adblock-bait pub_300x250 adsbox text-ad" aria-hidden="true"></div>
+    <div class="adblock-notice" data-adblock-notice hidden>
+      <p data-i18n="adblock.message">광고 차단 기능이 일부 기능을 제한할 수 있습니다. 화면이 정상적이지 않다면 이 사이트를 허용해 주세요.</p>
+      <button type="button" data-adblock-dismiss data-i18n="adblock.dismiss">닫기</button>
+    </div>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+
+    <main class="shell baldi-project-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="Creator 메뉴" data-i18n-aria-label="aria.creatorMenu">
+        <a class="brand-logo" href="/" aria-label="Home" data-i18n-aria-label="aria.home">
+          <img src="/assets/logo.png" alt="" width="537" height="532" loading="eager" decoding="async" draggable="false" />
+          <span>FP</span>
+        </a>
+        <button class="mobile-menu-button" type="button" aria-expanded="false" data-mobile-menu-toggle>
+          <span data-i18n="nav.menu">Menu</span>
+          <svg class="mobile-menu-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <div class="nav-links" data-mobile-menu>
+          <a href="/"><span data-i18n="nav.home">Home</span></a>
+          <a class="is-active" href="/Creator"><span data-i18n="nav.creator">Creator</span></a>
+          <a href="/Bio"><span data-i18n="nav.bio">Bio</span></a>
+          <a href="/about"><span data-i18n="nav.aboutUs">About us</span></a>
+        </div>
+      </nav>
+
+      <header class="baldi-project-hero">
+        <nav class="baldi-project-breadcrumb" aria-label="Breadcrumb">
+          <a href="/Creator" data-i18n="nav.creator">Creator</a>
+          <span aria-hidden="true">/</span>
+          <span>Baldi Mods</span>
+        </nav>
+        <p class="eyebrow" data-i18n="baldimods.eyebrow">Creator 프로젝트</p>
+        <h1 data-i18n="baldimods.title">Baldi Mods</h1>
+        <p class="baldi-project-lead" data-i18n="baldimods.lead">
+          모드 프로젝트의 진행 상황, 배포 계획, 호환성, 안전 안내를 한곳에 담은 전용 페이지입니다.
+        </p>
+        <div class="baldi-project-actions">
+          <a class="button primary" href="#project-status" data-i18n="baldimods.statusCta">프로젝트 상태 보기</a>
+          <a class="button ghost" href="/Creator" data-i18n="baldimods.creatorCta">Creator로 돌아가기</a>
+        </div>
+      </header>
+
+      <figure class="baldi-project-media">
+        <img src="../../assets/creator-studio-hero.webp" alt="" width="1800" height="1000" loading="eager" decoding="async" />
+        <figcaption>
+          <span data-i18n="baldimods.mediaLabel">프로젝트 작업 공간</span>
+          <strong data-i18n="baldimods.mediaValue">실제 프로젝트 화면은 준비되는 대로 공개합니다.</strong>
+        </figcaption>
+      </figure>
+
+      <section class="baldi-project-ledger" aria-label="Baldi Mods 프로젝트 요약">
+        <div><span data-i18n="baldimods.statusLabel">상태</span><strong data-i18n="baldimods.statusValue">준비 중</strong></div>
+        <div><span data-i18n="baldimods.releaseLabel">공개</span><strong data-i18n="baldimods.releaseValue">미공개</strong></div>
+        <div><span data-i18n="baldimods.platformLabel">플랫폼</span><strong data-i18n="baldimods.platformValue">미정</strong></div>
+        <div><span data-i18n="baldimods.typeLabel">유형</span><strong data-i18n="baldimods.typeValue">비공식 팬 프로젝트</strong></div>
+      </section>
+
+      <section class="baldi-project-section" id="project-status">
+        <div class="baldi-project-section-heading">
+          <p class="eyebrow" data-i18n="baldimods.progressEyebrow">프로젝트 현황</p>
+          <h2 data-i18n="baldimods.progressTitle">확인된 정보부터 단계적으로 공개합니다.</h2>
+          <p data-i18n="baldimods.progressBody">
+            현재는 프로젝트 안내 경로만 먼저 열었습니다. 확인되지 않은 버전 번호나 다운로드 링크는 게시하지 않습니다.
+          </p>
+        </div>
+        <ol class="baldi-project-status-list">
+          <li>
+            <span>01</span>
+            <div><strong data-i18n="baldimods.pageTitle">프로젝트 페이지</strong><p data-i18n="baldimods.pageBody">전용 주소와 기본 안내를 사용할 수 있습니다.</p></div>
+            <em data-i18n="baldimods.readyState">완료</em>
+          </li>
+          <li>
+            <span>02</span>
+            <div><strong data-i18n="baldimods.buildTitle">플레이 가능한 빌드</strong><p data-i18n="baldimods.buildBody">검증된 배포 파일은 아직 게시되지 않았습니다.</p></div>
+            <em data-i18n="baldimods.pendingState">대기</em>
+          </li>
+          <li>
+            <span>03</span>
+            <div><strong data-i18n="baldimods.captureTitle">실제 화면과 호환성</strong><p data-i18n="baldimods.captureBody">테스트가 끝난 뒤 스크린샷과 지원 환경을 추가합니다.</p></div>
+            <em data-i18n="baldimods.pendingState">대기</em>
+          </li>
+        </ol>
+      </section>
+
+      <section class="baldi-project-section baldi-project-content-section">
+        <div class="baldi-project-section-heading">
+          <p class="eyebrow" data-i18n="baldimods.contentsEyebrow">공개될 내용</p>
+          <h2 data-i18n="baldimods.contentsTitle">배포 전에 필요한 기록을 일관된 형식으로 관리합니다.</h2>
+        </div>
+        <div class="baldi-project-content-grid">
+          <article><strong data-i18n="baldimods.notesTitle">릴리스 노트</strong><p data-i18n="baldimods.notesBody">버전별 변경 사항과 수정된 문제를 기록합니다.</p></article>
+          <article><strong data-i18n="baldimods.installTitle">설치 안내</strong><p data-i18n="baldimods.installBody">필요한 파일, 설치 순서와 되돌리는 방법을 설명합니다.</p></article>
+          <article><strong data-i18n="baldimods.compatTitle">호환성 정보</strong><p data-i18n="baldimods.compatBody">확인된 운영체제와 알려진 충돌을 명확히 표시합니다.</p></article>
+          <article><strong data-i18n="baldimods.safetyTitle">안전한 배포</strong><p data-i18n="baldimods.safetyBody">검증된 공식 링크가 준비된 뒤에만 다운로드를 제공합니다.</p></article>
+        </div>
+      </section>
+
+      <section class="baldi-project-notice">
+        <div>
+          <p class="eyebrow" data-i18n="baldimods.noticeEyebrow">독립 프로젝트 안내</p>
+          <h2 data-i18n="baldimods.noticeTitle">원작과 공식적으로 연결된 페이지가 아닙니다.</h2>
+          <p data-i18n="baldimods.noticeBody">
+            Baldi Mods는 비공식 팬 프로젝트 안내 페이지입니다. 원작의 이름, 상표와 저작물에 대한 권리는 각 권리자에게 있습니다.
+          </p>
+        </div>
+        <div class="baldi-project-notice-actions">
+          <a class="button" href="/feedback" data-i18n="baldimods.feedbackCta">프로젝트 문의</a>
+          <a class="button ghost" href="/community" data-i18n="baldimods.communityCta">커뮤니티 보기</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="../../assets/js/translations.js?v=20261022-img1" defer></script>
+    <script src="../../assets/js/navigation.js?v=20261022-img1" defer></script>
+    <script src="../../assets/js/script.js?v=20261022-img1" defer></script>
+    <script src="../../assets/js/page-features.js?v=20260721-member-news1" defer></script>
+  </body>
+</html>

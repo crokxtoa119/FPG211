@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Security · First PrizeGames</title>
+    <meta name="description" content="Security notes for browser storage, notifications, feedback forms, and local-first controls." />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/security" />
+    <meta property="og:title" content="Security · First PrizeGames" />
+    <meta property="og:description" content="Review browser storage, notifications, feedback forms, and local-first controls." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/security" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <meta property="og:image:width" content="1586" />
+    <meta property="og:image:height" content="992" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Security · First PrizeGames" />
+    <meta name="twitter:description" content="Review browser storage, notifications, feedback forms, and local-first controls." />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <!--@include head-icons-->
+    <script>
+      (() => {
+        const b = (value, fallback = false) => [true, "true", "1", "on"].includes(value) ? true : [false, "false", "0", "off"].includes(value) ? false : fallback;
+        const savedTheme = ["dark", "light", "lights-off", "system"].includes(localStorage.getItem("profile-theme")) ? localStorage.getItem("profile-theme") : "dark";
+        document.documentElement.dataset.themePreference = savedTheme;
+        document.documentElement.dataset.theme = savedTheme === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
+          : savedTheme;
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
+        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
+          .map((language) => String(language || "").toLowerCase())
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
+        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
+        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.kidMode = "off";
+        document.documentElement.dataset.navLayout = "sidebar";
+        document.documentElement.dataset.sidebarCollapsed = b(localStorage.getItem("profile-sidebar-collapsed"), false) ? "true" : "false";
+      })();
+    </script>
+    <!--@include stylesheet-->
+  </head>
+  <body class="security-body">
+    <div class="loading-bar" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <main class="shell trust-page security-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="Security menu">
+        <a class="brand-logo" href="/" aria-label="Home"><img src="/assets/logo.png" alt="" width="537" height="532" /><span>FP</span></a>
+        <button class="mobile-menu-button" type="button" aria-expanded="false" data-mobile-menu-toggle><span data-i18n="nav.menu">Menu</span><svg class="mobile-menu-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></svg></button>
+        <div class="nav-links" data-mobile-menu>
+          <a href="/"><span data-i18n="nav.home">Home</span></a>
+          <a href="/trust"><span data-i18n="nav.trust">Trust Center</span></a>
+          <a href="/status"><span data-i18n="nav.status">Status</span></a>
+          <a href="/privacy"><span data-i18n="nav.privacy">Privacy Policy</span></a>
+        </div>
+      </nav>
+      <section class="trust-hero" aria-labelledby="security-title">
+        <div>
+          <p class="eyebrow" data-i18n="security.eyebrow">보안</p>
+          <h1 id="security-title" data-i18n="security.title">보안의 경계를 분명히 밝힙니다.</h1>
+          <p data-i18n="security.lead">이 사이트가 브라우저에 저장하는 것, 외부 서비스로 연결되는 것, 사용자가 직접 관리하는 것을 구분해 안내합니다.</p>
+        </div>
+        <div class="trust-status-card">
+          <span data-i18n="security.modelLabel">Security model</span>
+          <strong data-i18n="security.modelValue">Local-first control</strong>
+          <p data-i18n="security.modelBody">비밀번호 같은 민감한 정보는 사이트가 직접 저장하지 않으며, 알림과 저장소는 브라우저 권한을 따릅니다.</p>
+        </div>
+      </section>
+      <section class="security-checklist" aria-label="Security checklist">
+        <article><h2 data-i18n="security.storageTitle">브라우저 저장소</h2><p data-i18n="security.storageBody">테마, 언어, 활동 기록, 구독 정보는 이 브라우저의 로컬 저장소에만 보관됩니다.</p></article>
+        <article><h2 data-i18n="security.cookiesTitle">쿠키</h2><p data-i18n="security.cookiesBody">필수 기능과 저장 안내 확인용 쿠키만 사용합니다. 광고·분석 쿠키는 현재 사용하지 않습니다.</p></article>
+        <article><h2 data-i18n="security.notificationsTitle">알림</h2><p data-i18n="security.notificationsBody">회원 전용 새 소식은 사이트 안에서만 표시되며 브라우저 알림 권한을 사용하지 않습니다. Windows·모바일 푸시 알림은 현재 연결되어 있지 않습니다.</p></article>
+        <article><h2 data-i18n="security.feedbackTitle">피드백 양식</h2><p data-i18n="security.feedbackBody">피드백 양식에는 외부 서비스의 정책이 적용되므로, 민감한 개인정보는 입력하지 않는 것을 권장합니다.</p></article>
+        <article><h2 data-i18n="security.reportTitle">문제 신고</h2><p data-i18n="security.reportBody">보안이나 개인정보 관련 문제를 발견하시면 피드백으로 알려 주세요.</p></article>
+      </section>
+    </main>
+    <!--@include scripts-->
+  </body>
+</html>

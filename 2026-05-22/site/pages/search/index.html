@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Search · First PrizeGames</title>
+    <meta
+      name="description"
+      content="Search the First PrizeGames site and open pages such as Home, Settings, Privacy, and FAQ."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/search" />
+    <meta property="og:title" content="Search · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="Search the profile site and jump directly to the right page."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/search" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <meta property="og:image:width" content="1586" />
+    <meta property="og:image:height" content="992" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Search · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="Search the profile site and jump directly to the right page."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
+    <!--@include head-icons-->
+    <!--@include theme-init-->
+    <!--@include stylesheet-->
+  </head>
+  <body class="search-body">
+    <!--@include body-start-->
+    <main class="shell search-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="사이트 검색 메뉴" data-i18n-aria-label="aria.profileMenu">
+    <!--@include nav-inner-->
+      </nav>
+
+      <section class="search-page-hero">
+        <div class="search-page-copy">
+          <p class="eyebrow" data-i18n="nav.search">검색</p>
+          <h1 id="search-page-title" data-i18n="search.title">First PrizeGames 검색</h1>
+          <p data-i18n="search.pageLead">
+            필요한 페이지, 설정, 정책을 빠르게 찾아보세요.
+          </p>
+        </div>
+      </section>
+
+      <section class="search-command-board" aria-label="사이트 검색" data-i18n-aria-label="search.title">
+        <label class="search-page-field">
+          <span class="sr-only" data-i18n="search.label">검색어</span>
+          <input
+            type="search"
+            data-search-page-input
+            data-i18n-placeholder="search.placeholder"
+            placeholder="페이지, 설정, 정책 검색"
+            autocomplete="off"
+          />
+        </label>
+        <div class="search-filter-row" role="listbox" aria-label="검색 범위" data-i18n-aria-label="search.filterLabel">
+          <button class="is-active" type="button" data-search-page-filter="all" aria-selected="true" role="option" data-i18n="search.filterAll">전체</button>
+          <button type="button" data-search-page-filter="pages" aria-selected="false" role="option" data-i18n="search.filterPages">페이지</button>
+          <button type="button" data-search-page-filter="settings" aria-selected="false" role="option" data-i18n="search.filterSettings">설정</button>
+          <button type="button" data-search-page-filter="help" aria-selected="false" role="option" data-i18n="search.filterHelp">도움말</button>
+          <button type="button" data-search-page-filter="legal" aria-selected="false" role="option" data-i18n="search.filterLegal">정책</button>
+        </div>
+        <div class="search-suggestion-block" aria-label="추천 검색어" data-i18n-aria-label="search.recentTitle">
+          <p data-i18n="search.recentTitle">추천 검색어</p>
+          <div class="search-recent-list" data-search-recent-list></div>
+        </div>
+      </section>
+
+      <section class="search-page-layout" aria-label="검색 결과" data-i18n-aria-label="search.resultsLabel">
+        <div class="search-page-results-panel">
+          <div class="search-section-heading">
+            <h2 data-i18n="search.resultsTitle">검색 결과</h2>
+          </div>
+          <div class="search-results search-page-results" data-search-page-results></div>
+        </div>
+      </section>
+    </main>
+    <div class="scroll-actions" data-scroll-actions aria-label="Page scroll controls" data-i18n-aria-label="aria.scrollControls">
+      <button type="button" data-scroll-to="top" aria-label="맨 위로 이동" data-i18n-aria-label="aria.scrollTop">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5 5 12" /><path d="m12 5 7 7" /><path d="M12 6v13" /></svg>
+      </button>
+      <button type="button" data-scroll-to="bottom" aria-label="맨 아래로 이동" data-i18n-aria-label="aria.scrollBottom">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19 5 12" /><path d="m12 19 7-7" /><path d="M12 18V5" /></svg>
+      </button>
+    </div>
+    <!--@include scripts-->
+  </body>
+</html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <!--@include head-base-->
+    <title>Community · First PrizeGames</title>
+    <meta
+      name="description"
+      content="Join public First PrizeGames discussions and comments through Giscus and GitHub Discussions."
+    />
+    <meta name="theme-color" content="#151514" />
+    <link rel="canonical" href="https://firstprizegames.info/community" />
+    <meta property="og:title" content="Community · First PrizeGames" />
+    <meta
+      property="og:description"
+      content="Ask public questions and share ideas with the First PrizeGames community."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="First PrizeGames" />
+    <meta property="og:url" content="https://firstprizegames.info/community" />
+    <meta property="og:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="683" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Community · First PrizeGames" />
+    <meta
+      name="twitter:description"
+      content="Ask public questions and share ideas through GitHub Discussions."
+    />
+    <meta name="twitter:image" content="https://firstprizegames.info/assets/profile-hero.jpg" />
+    <!--@include head-icons-->
+    <!--@include theme-init-->
+    <!--@include stylesheet-->
+  </head>
+  <body>
+    <!--@include body-start-->
+    <main class="shell feedback-page community-page" id="main-content" tabindex="-1">
+      <nav class="topbar" aria-label="커뮤니티 메뉴" data-i18n-aria-label="aria.communityMenu">
+        <a class="brand-logo" href="/" aria-label="Home" data-i18n-aria-label="aria.home">
+          <img src="/assets/logo.png" alt="" width="537" height="532" loading="eager" decoding="async" draggable="false" />
+          <span>FP</span>
+        </a>
+        <button class="mobile-menu-button" type="button" aria-expanded="false" data-mobile-menu-toggle>
+          <span data-i18n="nav.menu">Menu</span>
+          <svg class="mobile-menu-icon" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div class="nav-links" data-mobile-menu>
+          <a href="/"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5" /><path d="M5 10v10h14V10" /><path d="M9 20v-6h6v6" /></svg><span data-i18n="nav.home">Home</span></a>
+          <a href="/Creator"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z" /><path d="m3 14 9 5 9-5" /><path d="m3 11 9 5 9-5" /></svg><span data-i18n="nav.creator">Creator</span></a>
+          <a href="/Bio"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg><span data-i18n="nav.bio">Bio</span></a>
+          <a href="/about"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><span data-i18n="nav.aboutUs">About us</span></a>
+          <a href="/FAQ"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M9.1 9a3 3 0 1 1 5.8 1c-.5.9-1.4 1.3-2.1 1.9-.6.5-.8.9-.8 2.1" /><path d="M12 17h.01" /></svg><span data-i18n="nav.faq">FAQ</span></a>
+          <a href="/settings"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1A2 2 0 1 1 4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1A2 2 0 1 1 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 10 3.1V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6h.1a1.7 1.7 0 0 0 1.9-.3l.1-.1A2 2 0 1 1 19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1A1.7 1.7 0 0 0 20.9 10h.1a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z" /></svg><span data-i18n="nav.settings">Settings</span></a>
+          <a href="/privacy"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8.4 7 10 4.2-1.6 7-5.6 7-10V6l-7-3Z" /><path d="m9 12 2 2 4-5" /></svg><span data-i18n="nav.privacy">Privacy Policy</span></a>
+          <a href="/license"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z" /><path d="M14 3v6h5" /><path d="M9 14h6" /><path d="M9 18h4" /><path d="M5 7v14" /></svg><span data-i18n="nav.license">License</span></a>
+          <a class="nav-feedback-link" href="/feedback" data-i18n="nav.feedback">Feedback</a>
+          <a class="nav-feedback-link is-active" href="/community" data-i18n="nav.community">Community</a>
+        </div>
+      </nav>
+
+      <section class="updates-hero logboard-hero" aria-labelledby="community-title">
+        <div class="updates-hero-copy">
+          <p class="eyebrow" data-i18n="nav.community">커뮤니티</p>
+          <h1 id="community-title" data-i18n="community.title">질문과 아이디어를 함께 나누는 곳</h1>
+          <p data-i18n="community.lead">
+            First PrizeGames에 관한 질문, 사용 경험, 개선 아이디어를 GitHub Discussions 기반 댓글로 나눠 보세요.
+          </p>
+        </div>
+        <div class="updates-hero-actions" aria-label="커뮤니티 액션" data-i18n-aria-label="community.actionsLabel">
+          <a class="updates-action-link" href="#community-comments">
+            <span data-i18n="community.joinAction">댓글로 이동</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" />
+            </svg>
+          </a>
+          <a class="updates-action-link" href="/feedback">
+            <span data-i18n="community.privateAction">비공개 피드백</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="updates-release-meta logboard-meta" aria-label="커뮤니티 요약" data-i18n-aria-label="community.summaryLabel">
+        <article>
+          <span data-i18n="community.metaAccessLabel">참여 방법</span>
+          <strong data-i18n="community.metaAccessValue">GitHub account</strong>
+        </article>
+        <article>
+          <span data-i18n="community.metaChannelLabel">채널</span>
+          <strong data-i18n="community.metaChannelValue">GitHub Discussions</strong>
+        </article>
+        <article>
+          <span data-i18n="community.metaVisibilityLabel">공개 범위</span>
+          <strong data-i18n="community.metaVisibilityValue">Public</strong>
+        </article>
+      </section>
+
+      <section class="updates-release-board logboard-board" aria-label="커뮤니티 안내" data-i18n-aria-label="community.boardLabel">
+        <aside class="updates-release-rail" aria-label="커뮤니티 분류" data-i18n-aria-label="community.categoriesLabel">
+          <strong data-i18n="community.categoriesLabel">커뮤니티 분류</strong>
+          <a href="#community-topics" data-i18n="community.topicsRail">질문과 아이디어</a>
+          <a href="#community-guidelines" data-i18n="community.guidelinesRail">게시 기준</a>
+          <a href="#community-privacy" data-i18n="community.privacyRail">공개 범위</a>
+          <a href="#community-comments" data-i18n="community.commentsRail">댓글</a>
+        </aside>
+
+        <div class="updates-release-list">
+          <article class="release-group" id="community-topics">
+            <header>
+              <time datetime="2026-07-19" data-i18n="community.topicsHeader">Open topics</time>
+              <span data-i18n="updates.releaseLatest">최신</span>
+            </header>
+            <div class="release-entry">
+              <span class="release-badge" data-i18n="community.questionBadge">질문</span>
+              <div>
+                <h2 data-i18n="community.questionTitle">사이트에 관한 질문</h2>
+                <p data-i18n="community.questionBody">기능의 목적, 페이지 이용 방법, 공개된 계획에 대해 다른 방문자와 이야기할 수 있습니다.</p>
+              </div>
+            </div>
+            <div class="release-entry">
+              <span class="release-badge" data-i18n="community.ideaBadge">아이디어</span>
+              <div>
+                <h2 data-i18n="community.ideaTitle">함께 다듬을 개선 아이디어</h2>
+                <p data-i18n="community.ideaBody">배경과 기대하는 결과를 간단히 적어 주시면 다른 분들이 의견과 반응을 더할 수 있습니다.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-group" id="community-guidelines">
+            <header>
+              <time datetime="2026-07-19" data-i18n="community.guidelinesHeader">Posting guide</time>
+            </header>
+            <div class="release-entry">
+              <span class="release-badge" data-i18n="community.contextBadge">맥락</span>
+              <div>
+                <h2 data-i18n="community.contextTitle">제목과 배경은 구체적으로</h2>
+                <p data-i18n="community.contextBody">관련 페이지와 궁금한 점을 함께 적으면 같은 주제의 대화를 더 쉽게 이어 갈 수 있습니다.</p>
+              </div>
+            </div>
+            <div class="release-entry" id="community-privacy">
+              <span class="release-badge" data-i18n="community.publicBadge">공개</span>
+              <div>
+                <h2 data-i18n="community.publicTitle">게시물과 GitHub 프로필은 공개됩니다.</h2>
+                <p data-i18n="community.publicBody">이메일, 전화번호, 결제 정보, 계정 삭제 요청처럼 공개되어서는 안 되는 내용은 피드백 양식으로 보내 주세요.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="release-group" id="community-moderation">
+            <header>
+              <time datetime="2026-07-19" data-i18n="community.moderationHeader">Community care</time>
+            </header>
+            <div class="release-entry">
+              <span class="release-badge" data-i18n="community.respectBadge">존중</span>
+              <div>
+                <h2 data-i18n="community.respectTitle">주제와 사람을 존중해 주세요.</h2>
+                <p data-i18n="community.respectBody">반복 게시, 개인정보 노출, 공격적인 표현은 정리되거나 GitHub에서 조치될 수 있습니다.</p>
+              </div>
+            </div>
+            <div class="release-entry">
+              <span class="release-badge" data-i18n="community.privateBadge">비공개</span>
+              <div>
+                <h2 data-i18n="community.privateTitle">비공개 지원은 피드백으로 받습니다.</h2>
+                <p data-i18n="community.privateBody">개인정보 요청이나 공개하기 어려운 오류 제보는 Google Forms를 이용해 주세요.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="updates-help-band logboard-help-band" aria-label="비공개 피드백 안내" data-i18n-aria-label="community.privateBandLabel">
+        <div>
+          <h2 data-i18n="community.privateBandTitle">공개되면 안 되는 내용인가요?</h2>
+          <p data-i18n="community.privateBandBody">계정, 연락처, 개인정보 관련 요청은 Community 대신 비공개 피드백 양식을 이용해 주세요.</p>
+        </div>
+        <a class="updates-action-link" href="/feedback">
+          <span data-i18n="community.privateAction">비공개 피드백</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
+        </a>
+      </section>
+
+      <section class="feedback-community" id="community-comments" aria-labelledby="community-comments-title" data-giscus-section>
+        <header class="feedback-community-header">
+          <div class="feedback-community-copy">
+            <p class="eyebrow" data-i18n="community.commentsEyebrow">토론</p>
+            <h2 id="community-comments-title" data-i18n="community.commentsTitle">공개 토론</h2>
+            <p data-i18n="community.commentsBody">
+              사이트에 관한 질문과 아이디어를 공개적으로 나눌 수 있습니다. 댓글을 작성하려면 GitHub 계정으로 Giscus에 로그인해 주세요.
+            </p>
+          </div>
+          <a
+            class="updates-action-link"
+            href="https://github.com/crokxtoa119/our-community/discussions"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="community.openGitHub">GitHub에서 열기</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
+          </a>
+        </header>
+
+        <div class="feedback-community-notice" role="note">
+          <strong data-i18n="community.noticeTitle">게시 전 확인</strong>
+          <p data-i18n="community.noticeBody">
+            댓글과 GitHub 프로필은 공개됩니다. 이메일, 전화번호, 결제 정보처럼 공개되어서는 안 되는 내용은 Google Forms로 보내 주세요.
+          </p>
+        </div>
+
+        <div class="giscus-shell">
+          <script src="https://giscus.app/client.js"
+                  data-repo="crokxtoa119/our-community"
+                  data-repo-id="R_kgDOTc4yFw"
+                  data-category="Announcements"
+                  data-category-id="DIC_kwDOTc4yF84DBfp-"
+                  data-mapping="pathname"
+                  data-strict="1"
+                  data-reactions-enabled="1"
+                  data-emit-metadata="0"
+                  data-input-position="top"
+                  data-theme="preferred_color_scheme"
+                  data-lang="en"
+                  data-loading="lazy"
+                  crossorigin="anonymous"
+                  async>
+          </script>
+          <noscript>
+            <p class="giscus-noscript">
+              댓글을 보려면 JavaScript를 켜거나
+              <a href="https://github.com/crokxtoa119/our-community/discussions">GitHub Discussions를 여세요.</a>
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+    </main>
+    <!--@include scroll-actions-->
+    <!--@include context-menu-->
+    <!--@include scripts-->
+  </body>
+</html>
+
+
+
+
