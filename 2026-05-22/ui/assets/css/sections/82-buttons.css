@@ -3,7 +3,8 @@
    Every action button in page content has one shape: a 40px pill with 14px
    semibold text. Colour comes from the minimal layer (solid for the primary
    action, outlined for the rest); this file only sets the shape, so a button
-   looks the same whichever page and class it comes from.
+   looks the same whichever page and class it comes from. Display assistance
+   enlarges buttons through the two --site-button-accessibility-* variables.
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
@@ -15,11 +16,11 @@ html:root[data-theme] body main.shell :is(
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  min-height: var(--size-control);
+  min-height: max(var(--size-control), var(--site-button-accessibility-height, 0px));
   height: auto;
   padding: var(--space-2) var(--space-5);
   border-radius: var(--radius-pill);
-  font-size: var(--text-base);
+  font-size: max(var(--text-base), var(--site-button-accessibility-font-size, 0px));
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);
   letter-spacing: normal;
