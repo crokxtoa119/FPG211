@@ -8,7 +8,6 @@ html[data-theme="dark"],
 html[data-theme] body[class] {
   --nav-bg: rgba(10, 10, 11, 0.72);
   --segment-bg: rgba(255, 255, 255, 0.05);
-  --panel-border: rgba(255, 255, 255, 0.08);
   --action-muted-bg: rgba(255, 255, 255, 0.05);
   --shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
 }
@@ -66,14 +65,6 @@ html[data-theme] body :focus-visible {
 /* ---------- Home ---------- */
 
 /* Navigation: glass bar, sentence-case links */
-html[data-theme] body.official-home-body .official-home-nav {
-  border: 1px solid var(--line) !important;
-  border-radius: var(--radius-md) !important;
-  background: var(--nav-bg) !important;
-  box-shadow: none !important;
-  backdrop-filter: blur(14px) saturate(140%) !important;
-  -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
-}
 
 html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button) {
   border: 0 !important;
@@ -86,8 +77,7 @@ html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu
   text-transform: none !important;
 }
 
-html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button):is(:hover, :focus-visible),
-html[data-theme] body.official-home-body .official-menu-link.is-active {
+html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button):is(:hover, :focus-visible) {
   background: rgba(255, 255, 255, 0.06) !important;
   color: var(--ink) !important;
 }
