@@ -53,15 +53,6 @@ html:root[data-theme] body main.shell :is(
   border-color: transparent;
 }
 
-/* Link cells inside a card are part of the card: no fill of their own. */
-html:root[data-theme] body main.shell .about-route-list a {
-  background: transparent;
-}
-
-html:root[data-theme] body main.shell .about-route-list a:is(:hover, :focus-visible) {
-  background: var(--color-surface-hover);
-}
-
 /* The current page's row in the sitemap list: raised, so its muted text keeps
    its contrast on the filled card. */
 html:root[data-theme] body main.shell .sitemap-route-list a[aria-current="page"] {

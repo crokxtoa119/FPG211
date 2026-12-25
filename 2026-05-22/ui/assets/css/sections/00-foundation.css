@@ -792,10 +792,6 @@ summary {
   [data-nav-layout="sidebar"] .nav-links a.is-active {
     transform: none;
   }
-
-  [data-nav-layout="sidebar"] .about-visual-panel {
-    width: min(100%, 720px);
-  }
 }
 
 @media (min-width: 1024px) {
