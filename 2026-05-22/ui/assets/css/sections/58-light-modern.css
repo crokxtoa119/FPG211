@@ -11,18 +11,6 @@ html:where([data-theme="light"])[data-theme] body.official-home-body :is(.offici
   background: rgba(0, 0, 0, 0.06) !important;
 }
 
-html:where([data-theme="light"])[data-theme] body .bento-link:is(:hover, :focus-visible) {
-  border-color: rgba(0, 0, 0, 0.16);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-icon {
-  background: rgba(0, 0, 0, 0.03);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-tiles > :is(a, button):is(:hover, :focus-visible) {
-  background: rgba(0, 0, 0, 0.08);
-}
-
 /* from 55-sidebar.css: 1 rules */
 @media (min-width: 1024px) {
 html:where([data-theme="light"])[data-nav-layout="sidebar"][data-theme] body .topbar .mobile-menu-button:hover,

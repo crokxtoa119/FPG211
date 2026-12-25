@@ -1,8 +1,9 @@
 /* ---------------------------------------------------------------------------
-   Home
+   Home and Portal
    An editorial layout: the title set large on the page itself, one wide
    picture, then the places to go as a ruled list. No cards, so the page reads
-   top to bottom. Buttons come from 82-buttons.css.
+   top to bottom. Buttons come from 82-buttons.css. The portal uses the same
+   pieces and adds its own below (quick actions, latest news, subscribe).
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell .home-editorial {
@@ -203,6 +204,218 @@ html:root[data-theme] body main.shell .home-support-links svg {
   height: 16px;
 }
 
+/* ---- Portal ---- */
+
+/* Quick actions: a ruled grid of small label + action pairs. */
+html:root[data-theme] body main.shell .portal-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-10);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .portal-actions :is(a, button) {
+  display: grid;
+  gap: var(--space-1);
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+html:root[data-theme] body main.shell .portal-actions span {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-actions strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .portal-actions :is(a, button):hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Three places to go, so three columns where there is room. */
+@media (min-width: 1280px) {
+  html:root[data-theme] body main.shell .portal-routes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Latest news: date, title and a sentence on one ruled row each. */
+html:root[data-theme] body main.shell .portal-latest {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .portal-latest li {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: var(--space-2) var(--space-6);
+  align-items: baseline;
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .portal-latest span {
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-latest strong {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-latest p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+/* The second picture is a thinner band than the first. */
+html:root[data-theme] body main.shell .portal-scene {
+  aspect-ratio: 3 / 1;
+}
+
+/* Subscribe and feedback: a statement, a sentence, then the form or link. */
+html:root[data-theme] body main.shell .portal-subscribe {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe .home-block-title {
+  padding-top: var(--space-1);
+}
+
+html:root[data-theme] body main.shell :is(.portal-subscribe, .portal-feedback) h2 {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-body > p,
+html:root[data-theme] body main.shell .portal-feedback div > p {
+  max-width: 44em;
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-feedback {
+  align-items: start;
+}
+
+html:root[data-theme] body main.shell .portal-feedback .home-block-title {
+  padding-top: var(--space-1);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-form {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 560px;
+  margin-top: var(--space-6);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-field {
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-field input {
+  width: 100%;
+  min-height: var(--size-control);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-page);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--text-md);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics legend {
+  width: 100%;
+  margin-bottom: var(--space-2);
+  padding: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-control-sm);
+  font-size: var(--text-base);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--color-action);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-status {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-type="error"], [data-status-type="success"]) {
+  color: var(--color-ink);
+  font-weight: var(--weight-medium);
+}
+
 @media (max-width: 1100px) {
   html:root[data-theme] body main.shell .home-block {
     grid-template-columns: minmax(0, 1fr);
@@ -241,6 +454,19 @@ html:root[data-theme] body main.shell .home-support-links svg {
 
   html:root[data-theme] body main.shell .home-routes {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .portal-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-5);
+  }
+
+  html:root[data-theme] body main.shell .portal-latest li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .portal-scene {
+    aspect-ratio: 16 / 9;
   }
 }
 

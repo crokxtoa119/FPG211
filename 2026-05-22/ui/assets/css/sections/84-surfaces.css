@@ -53,11 +53,6 @@ html:root[data-theme] body main.shell :is(
   border-color: transparent;
 }
 
-html:root[data-theme] body main.shell .bento-tiles > a:is(:hover, :focus-visible) {
-  background: var(--color-surface-raised);
-  border-color: var(--color-line-strong);
-}
-
 /* Link cells inside a card are part of the card: no fill of their own. */
 html:root[data-theme] body main.shell .about-route-list a {
   background: transparent;
