@@ -4,15 +4,11 @@
    pop-up buttons and switches. Works for /settings and the settings dialog.
 --------------------------------------------------------------------------- */
 html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
-  --settings-group: rgba(255, 255, 255, 0.05);
-  --settings-group-line: rgba(255, 255, 255, 0.08);
   --settings-control-bg: rgba(255, 255, 255, 0.1);
   --settings-switch-off: rgba(120, 120, 128, 0.36);
 }
 
 html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
-  --settings-group: #ffffff;
-  --settings-group-line: rgba(0, 0, 0, 0.08);
   --settings-control-bg: #ffffff;
   --settings-switch-off: rgba(120, 120, 128, 0.22);
 }
@@ -81,13 +77,6 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   stroke: currentColor;
   stroke-width: 2.1;
 }
-
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="general"] { --tint: #8e8e93; }
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="accessibility"] { --tint: #0a84ff; }
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="keyboard"] { --tint: #8e8e93; }
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="security"] { --tint: #5e5ce6; }
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="profile"] { --tint: #30d158; }
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) [data-settings-modal-tab="context"] { --tint: #ff9f0a; }
 
 /* Content pane */
 html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-content {

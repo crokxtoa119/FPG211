@@ -55,7 +55,6 @@
 
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account-trigger:hover,
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account.is-open .sidebar-account-trigger,
-:where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account-summary:hover,
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account-item:hover,
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account .nav-flyout-trigger:hover,
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .sidebar-account .nav-flyout.is-open .nav-flyout-trigger {
@@ -108,153 +107,8 @@
 }
 }
 
-:where(html[data-theme="light"]) .hero {
-  background: #ededed;
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .hero::after {
-  background: rgba(255, 255, 255, 0.45);
-}
-
-:where(html[data-theme="light"]) .profile-panel .eyebrow {
-  color: rgba(0, 0, 0, 0.76);
-}
-
-:where(html[data-theme="light"]) .profile-panel h1 {
-  color: #000000;
-}
-
 :where(html[data-theme="light"]) .lead {
   color: rgba(0, 0, 0, 0.8);
-}
-
-:where(html[data-theme="light"]) .hero .meta-grid div {
-  border-color: rgba(0, 0, 0, 0.22);
-  background: rgba(0, 0, 0, 0.12);
-}
-
-:where(html[data-theme="light"]) .hero .meta-grid span {
-  color: rgba(0, 0, 0, 0.68);
-}
-
-:where(html[data-theme="light"]) .hero .meta-grid strong {
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .profile-panel .button.ghost {
-  border-color: rgba(0, 0, 0, 0.5);
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .profile-panel .button.primary {
-  border-color: #000000;
-  background: #000000;
-  color: #ebebeb;
-}
-
-:where(html[data-theme="light"]) .hero-button-contact {
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
-}
-
-:where(html[data-theme="light"]) .hero-button-contact .hero-button-icon {
-  background: #ebebeb;
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .hero-button-work .hero-button-icon {
-  border: 1px solid rgba(0, 0, 0, 0.22);
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .hero-button-work:hover {
-  border-color: rgba(0, 0, 0, 0.55);
-}
-
-:where(html[data-theme="light"]) .hero-note {
-  border: 1px solid rgba(0, 0, 0, 0.2);
-  background: rgba(255, 255, 255, 0.32);
-  color: #000000;
-}
-
-:where(html[data-theme="light"]) .hero-note span {
-  color: rgba(0, 0, 0, 0.66);
-}
-
-:where(html[data-theme="light"]) .home-hero h1 {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-lead {
-  color: rgba(15, 15, 15, 0.72);
-}
-
-:where(html[data-theme="light"]) .home-hero-media {
-  border: 1px solid rgba(28, 28, 28, 0.14);
-  background: #f3f3f3;
-}
-
-:where(html[data-theme="light"]) .home-hero-media figcaption {
-  border: 1px solid rgba(15, 15, 15, 0.18);
-  background: rgba(249, 249, 249, 0.72);
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-ledger strong {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-field-scene figure {
-  border: 1px solid rgba(28, 28, 28, 0.14);
-  background: #f3f3f3;
-}
-
-:where(html[data-theme="light"]) .home-field-scene figcaption {
-  border: 1px solid rgba(15, 15, 15, 0.18);
-  background: rgba(249, 249, 249, 0.68);
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-section-copy h2,
-:where(html[data-theme="light"]) .home-feedback-strip h2 {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-section-copy p:not(.home-section-kicker),
-:where(html[data-theme="light"]) .home-route-list p,
-:where(html[data-theme="light"]) .home-latest-list p,
-:where(html[data-theme="light"]) .home-feedback-strip p {
-  color: rgba(15, 15, 15, 0.66);
-}
-
-:where(html[data-theme="light"]) .home-route-list a {
-  background: rgba(15, 15, 15, 0.025);
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-route-list strong {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-action-grid a {
-  background: rgba(15, 15, 15, 0.025);
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-latest-list strong {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-feedback-strip {
-  background: rgba(15, 15, 15, 0.025);
-}
-
-:where(html[data-theme="light"]) .home-feedback-link {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-subscribe h2 {
-  color: #070707;
 }
 
 :where(html[data-theme="light"]) .home-subscribe-field span,
@@ -278,10 +132,6 @@
   color: rgba(15, 15, 15, 0.66);
 }
 
-:where(html[data-theme="light"]) .feedback-visual {
-  background: #efefef;
-}
-
 /* from 05-themes.css: 1 rules */
 :root:where([data-theme="light"]) {
   --bg: #eaeaea;
@@ -301,13 +151,8 @@
   --highlight-hover: rgba(0, 0, 0, 0.1);
   --highlight-selected: rgba(0, 0, 0, 0.13);
   --highlight-strong: rgba(0, 0, 0, 0.14);
-  --highlight-stronger: rgba(0, 0, 0, 0.15);
   --highlight-border: rgba(0, 0, 0, 0.18);
   --highlight-focus: rgba(0, 0, 0, 0.28);
-  --toggle-border: #adadad;
-  --toggle-knob-off: #3d3d3d;
-  --toggle-knob-on: #dcdcdc;
-  --switch-ring: rgba(13, 13, 13, 0.18);
   --dark: #0d0d0d;
   --soft: #dcdcdc;
   --accent: #414141;
@@ -317,39 +162,9 @@
   --action-ink: #eaeaea;
   --action-border: rgba(13, 13, 13, 0.32);
   --action-muted-bg: rgba(13, 13, 13, 0.08);
-  --danger-bg: #2c2c2c;
-  --danger-ink: #eaeaea;
-  --danger-action-ink: #070707;
-  --hero-tint: rgba(255, 255, 255, 0.5);
-  --hero-tint-mobile: rgba(255, 255, 255, 0.55);
 }
 
 /* from 10-layout-navigation.css: 23 rules */
-
-:where(html[data-theme="light"]) .policy-hero-media,
-:where(html[data-theme="light"]) .license-hero-media,
-:where(html[data-theme="light"]) .terms-hero-media,
-:where(html[data-theme="light"]) .accessibility-hero-media {
-  background: rgba(0, 0, 0, 0.04);
-}
-
-:where(html[data-theme="light"]) .policy-hero-media::after {
-  background: rgba(255, 255, 255, 0.45);
-}
-
-:where(html[data-theme="light"]) .license-hero-media::after,
-:where(html[data-theme="light"]) .terms-hero-media::after,
-:where(html[data-theme="light"]) .accessibility-hero-media::after {
-  background: rgba(255, 255, 255, 0.45);
-}
-
-:where(html[data-theme="light"]) .accessibility-compliance-board {
-  background: rgba(0, 0, 0, 0.08);
-}
-
-:where(html[data-theme="light"]) .accessibility-compliance-board article {
-  background: #ebebeb;
-}
 
 :where(html[data-theme="light"]) .bio-media-panel::after {
   background: rgba(255, 255, 255, 0.45);
@@ -381,24 +196,8 @@
   border: 1px solid rgba(16, 16, 16, 0.18);
 }
 
-:where(html[data-theme="light"]) .faq-topic-rail a {
-  color: #101010;
-}
-
-:where(html[data-theme="light"]) .faq-topic-rail a:hover {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .faq-topic-rail small {
-  color: rgba(16, 16, 16, 0.6);
-}
-
 :where(html[data-theme="light"]) .faq-page .faq-list p {
   color: rgba(16, 16, 16, 0.68);
-}
-
-:where(html[data-theme="light"]) .settings-overview div {
-  box-shadow: inset 0 1px 0 color-mix(in srgb, #000000 48%, transparent);
 }
 
 :where(html[data-theme="light"]) .user-profile-head {
@@ -432,10 +231,6 @@
 }
 }
 
-:where(html[data-theme="light"]) .settings-body .settings-overview div {
-  box-shadow: inset 0 1px 0 color-mix(in srgb, #000000 22%, transparent);
-}
-
 @media (min-width: 1024px) {
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .settings-body .topbar {
   color: #171717;
@@ -446,22 +241,9 @@
 }
 }
 
-@media (min-width: 1024px) {
-:where(html[data-theme="light"])[data-theme][data-nav-layout="sidebar"] .topbar {
-  --sidebar-rail-start: #eaeaea;
-  --sidebar-rail-mid: #efefef;
-  --sidebar-rail-end: #f6f6f6;
-  --sidebar-button-bg: rgba(225, 225, 225, 0.92);
-  --sidebar-button-line: rgba(37, 37, 37, 0.24);
-}
-}
-
 :where(html[data-theme="light"]) .settings-body {
-  --settings-bg: #e9e9e9;
   --settings-surface: rgba(225, 225, 225, 0.76);
-  --settings-surface-strong: rgba(218, 218, 218, 0.92);
   --settings-rail: rgba(226, 226, 226, 0.9);
-  --settings-grid-line: rgba(13, 13, 13, 0.055);
 }
 
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links a.nav-feedback-link {
@@ -475,24 +257,6 @@
   color: #000000;
 }
 
-:where(html[data-theme="light"]) .home-body,
-:where(html[data-theme="light"]) .about-body,
-:where(html[data-theme="light"]) .bio-body,
-:where(html[data-theme="light"]) .creator-body,
-:where(html[data-theme="light"]) .faq-body,
-:where(html[data-theme="light"]) .privacy-body,
-:where(html[data-theme="light"]) .license-body,
-:where(html[data-theme="light"]) .terms-body,
-:where(html[data-theme="light"]) .accessibility-body,
-:where(html[data-theme="light"]) .updates-body,
-:where(html[data-theme="light"]) .sitemap-body,
-:where(html[data-theme="light"]) .trust-body,
-:where(html[data-theme="light"]) .status-body,
-:where(html[data-theme="light"]) .security-body,
-:where(html[data-theme="light"]) .settings-body {
-  --settings-caution: #2c2c2c;
-}
-
 :where(html[data-theme="light"]) .copy-toast[data-toast-tone="warning"] {
   background: #e0e0e0;
 }
@@ -502,8 +266,6 @@
   color: #141414;
 }
 
-:where(html[data-theme="light"]) .site-data-delete-button:hover,
-:where(html[data-theme="light"]) .site-data-delete-button:focus-visible,
 :where(html[data-theme="light"]) .cache-dialog .cache-warning-actions .site-data-confirm-button:hover,
 :where(html[data-theme="light"]) .cache-dialog .cache-warning-actions .site-data-confirm-button:focus-visible {
   color: #000000;
@@ -521,7 +283,6 @@
 }
 
 :where(html[data-theme="light"]) .settings-modal-row strong,
-:where(html[data-theme="light"]) .settings-modal-field span,
 :where(html[data-theme="light"]) .settings-modal-profile strong {
   color: #0c0c0c;
 }
@@ -564,15 +325,6 @@
   background: #d1d1d1;
 }
 
-:where(html[data-theme="light"]) .settings-modal-field {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-}
-
-:where(html[data-theme="light"]) .settings-modal-field input {
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  color: #0d0d0d;
-}
-
 :where(html[data-theme="light"]) .settings-modal-choice span {
   color: rgba(13, 13, 13, 0.64);
 }
@@ -581,11 +333,8 @@
 @media (min-width: 1024px) {
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .topbar,
 :where(html[data-theme="light"])[data-theme][data-nav-layout="sidebar"] .topbar {
-  --sidebar-rail-line: rgba(37, 37, 37, 0.16);
-  --sidebar-label: rgba(67, 67, 67, 0.62);
   --sidebar-link: rgba(29, 29, 29, 0.76);
   --sidebar-link-muted: rgba(61, 61, 61, 0.7);
-  --sidebar-active-icon: rgba(23, 23, 23, 0.9);
 }
 
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links a:hover,
@@ -596,16 +345,6 @@
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links a:hover .nav-icon,
 :where(html[data-theme="light"])[data-theme][data-nav-layout="sidebar"] .nav-links a:hover .nav-icon {
   color: rgba(23, 23, 23, 0.86);
-}
-
-:where(html[data-theme="light"])[data-theme][data-nav-layout="sidebar"] .nav-links a.nav-support-link:hover,
-:where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links a.nav-support-link:hover {
-  color: rgba(13, 13, 13, 0.9);
-}
-
-:where(html[data-theme="light"])[data-theme][data-nav-layout="sidebar"] .nav-links a.nav-support-link.is-active,
-:where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links a.nav-support-link.is-active {
-  color: rgba(13, 13, 13, 0.92);
 }
 
 :where(html[data-theme="light"])[data-nav-layout="sidebar"] .nav-links .nav-search-button {
@@ -635,20 +374,12 @@
 }
 }
 
-:where(html[data-theme="light"]) .official-home-body .home-route-list,
-:where(html[data-theme="light"]) .portal-body .home-route-list,
-:where(html[data-theme="light"]) .portal-body .home-latest-list {
-  background: rgba(255, 255, 255, 0.08);
-}
-
 :where(html[data-theme="light"]) .creator-page .creator-plan-list div {
   background: rgba(0, 0, 0, 0.018);
 }
 
 :where(html[data-theme="light"]) .faq-archive-media span,
 :where(html[data-theme="light"]) .faq-ledger span,
-:where(html[data-theme="light"]) .faq-topic-rail p,
-:where(html[data-theme="light"]) .faq-topic-rail a > span,
 :where(html[data-theme="light"]) .faq-section .eyebrow,
 :where(html[data-theme="light"]) .faq-section-kicker,
 :where(html[data-theme="light"]) .trust-status-card span,
@@ -657,7 +388,6 @@
   color: rgba(26, 26, 26, 0.64);
 }
 
-:where(html[data-theme="light"]) .faq-topic-rail a:hover,
 :where(html[data-theme="light"]) .faq-page .faq-list details[open] {
   border-color: rgba(0, 0, 0, 0.18);
   background: rgba(0, 0, 0, 0.055);
@@ -667,15 +397,8 @@
   border-color: rgba(0, 0, 0, 0.2);
 }
 
-:where(html[data-theme="light"]) .faq-topic-rail a:focus-visible,
 :where(html[data-theme="light"]) .faq-feedback-link:focus-visible {
   outline-color: rgba(12, 12, 12, 0.68);
-}
-
-@media (max-width: 760px) {
-:where(html[data-theme="light"]) .faq-topic-rail {
-  background: rgba(0, 0, 0, 0.035);
-}
 }
 
 :root:where([data-theme="light"]) {
@@ -697,7 +420,6 @@
 }
 
 :where(html[data-theme="light"]) .keyboard-shortcuts-dialog {
-  --shortcut-surface: #eeeeee;
   --shortcut-row: #e5e5e5;
   --shortcut-key: #d7d7d7;
   --shortcut-line: #c7c7c7;
@@ -748,8 +470,7 @@
 :where(html[data-theme="light"]) .settings-dialog .settings-modal-link:hover,
 :where(html[data-theme="light"]) .settings-dialog .settings-modal-link:focus-visible,
 :where(html[data-theme="light"]) .settings-dialog .settings-modal-choice:hover,
-:where(html[data-theme="light"]) .settings-dialog .settings-modal-choice:focus-visible,
-:where(html[data-theme="light"]) .settings-dialog .settings-modal-field input:focus-visible {
+:where(html[data-theme="light"]) .settings-dialog .settings-modal-choice:focus-visible {
   border-color: #8d8d8d;
   color: #000000;
 }
@@ -780,7 +501,6 @@
 }
 
 :where(html[data-theme="light"]) .cookie-settings-dialog {
-  --cookie-surface: #eeeeee;
   --cookie-control: #e4e4e4;
   --cookie-control-hover: #d7d7d7;
   --cookie-line: #c8c8c8;
@@ -844,17 +564,6 @@
 
 @media print {
 :where(html[data-theme="light"]) body {
-  background: #000000 !important;
-  color: #eeeeee !important;
-}
-
-:where(html[data-theme="light"]) .hero-panel,
-:where(html[data-theme="light"]) .profile-card,
-:where(html[data-theme="light"]) .setting-card,
-:where(html[data-theme="light"]) .faq-card,
-:where(html[data-theme="light"]) .bio-card,
-:where(html[data-theme="light"]) .about-card {
-  border-color: #222222 !important;
   background: #000000 !important;
   color: #eeeeee !important;
 }

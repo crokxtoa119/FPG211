@@ -11,7 +11,6 @@ html[data-theme="dark"],
 html[data-theme] body[class] {
   --bg: #1e1e1e;
   --modern-page-bg: #1e1e1e;
-  --sidebar-bg: #282828;
   --ink: #f5f5f7;
   --muted: #98989d;
   --line: rgba(255, 255, 255, 0.09);
@@ -35,7 +34,6 @@ html[data-theme="lights-off"],
 html[data-theme="lights-off"] body[class] {
   --bg: #000000;
   --modern-page-bg: #000000;
-  --sidebar-bg: #111112;
   --panel-solid: #1c1c1e;
 }
 
@@ -317,13 +315,11 @@ html[data-theme="light"] body[class] {
   --bg: #f5f5f7;
   --modern-page-bg: #f5f5f7;
   --page-bg: #f5f5f7;
-  --sidebar-bg: #e9e9ee;
   --ink: #1d1d1f;
   --muted: #6e6e73;
   --line: rgba(0, 0, 0, 0.1);
   --panel: rgba(0, 0, 0, 0.03);
   --panel-solid: #ffffff;
-  --panel-border: rgba(0, 0, 0, 0.1);
   --card-bg: #ffffff;
   --card-bg-strong: #ffffff;
   --pill-bg: rgba(0, 0, 0, 0.05);
@@ -400,20 +396,15 @@ html[data-theme="light"] body .brand-logo:not(.workspace-brand)::before {
 
 /* Legal pages carried their own tinted palette; in light they follow the site palette */
 html[data-theme="light"] body[class] {
-  --legal-bg: var(--bg);
   --legal-ink: var(--ink);
   --legal-muted: var(--muted);
   --legal-soft: rgba(0, 0, 0, 0.035);
   --legal-line: var(--line);
   --legal-line-strong: rgba(0, 0, 0, 0.16);
-  --legal-accent: var(--brand);
 }
 
 /* Settings window in light: white content pane beside a soft grey sidebar */
 html[data-theme="light"] body .settings-dialog {
-  --settings-modal-shell: #ffffff;
-  --settings-modal-nav: #f0f0f3;
-  --settings-modal-content: #ffffff;
   --settings-modal-control: #ffffff;
   --settings-modal-control-hover: #f2f2f5;
   --settings-modal-active: rgba(0, 0, 0, 0.07);

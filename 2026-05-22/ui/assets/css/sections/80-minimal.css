@@ -24,23 +24,17 @@ html:root[data-theme] body {
   --radius-lg: 10px;
   --page-title-size: clamp(32px, 1.6vw + 22px, 44px);
   --page-lead-size: 17px;
-  --ghost-fill: transparent;
   --ghost-fill-hover: var(--m-hover);
   --ink: var(--m-ink);
   --muted: var(--m-muted);
   --bg: var(--m-page);
   --page-bg: var(--m-page);
   --shadow: none;
-  --tint: var(--m-muted);
 }
 
 html:root[data-theme],
 html:root[data-theme] body {
   background: var(--m-page);
-}
-
-html:root[data-theme] body :is([data-tint]) {
-  --tint: var(--m-muted);
 }
 
 /* Sidebar: same surface family as the page, split by one hairline, icons
@@ -161,13 +155,6 @@ html:root[data-theme] body main.shell :is(.bento-media figcaption, .about-visual
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.bento-badge, .hero-pill, .pill, .eyebrow-pill) {
-  background: transparent;
-  border: 0;
-  padding: 0;
-  color: var(--m-muted);
-}
-
 /* Floating scroll buttons: small, flat, quiet. */
 html:root[data-theme] body .scroll-actions button {
   width: 36px;
@@ -235,10 +222,6 @@ html:root[data-theme] body .site-footer {
 }
 
 /* Settings: monochrome tabs, outlined groups. */
-html:root[data-theme] body {
-  --settings-group: transparent;
-  --settings-group-line: var(--m-line);
-}
 
 html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
   background: transparent;
