@@ -69,92 +69,80 @@
     <!--@include nav-inner active="/"-->
       </nav>
 
-      <section class="bento home-bento" aria-label="Site overview" data-i18n-aria-label="aria.homeRoutes">
-        <div class="bento-card bento-intro" id="intro">
-          <p class="home-section-kicker" data-i18n="homeCorporate.kicker">Official site</p>
+      <div class="home-editorial">
+        <header class="home-intro" id="intro">
+          <p class="home-kicker" data-i18n="homeCorporate.kicker">Official site</p>
           <h1 data-i18n="homeCorporate.title">First PrizeGames</h1>
-          <p class="bento-lead" data-i18n="homeCorporate.lead">
+          <p class="home-lead" data-i18n="homeCorporate.lead">
             응급 대응 프로필과 제작 기록, 지원과 개인정보 안내까지. First PrizeGames의 모든 것을 한곳에서 만나 보세요.
           </p>
-          <div class="bento-actions">
+          <div class="home-actions">
             <a class="button primary" href="/portal" data-i18n="homeCorporate.openPortal">Portal 열기</a>
             <a class="button ghost" href="/about" data-i18n="homeCorporate.openAbout">사이트 소개</a>
           </div>
-        </div>
-
-        <figure class="bento-card bento-media">
-          <img src="assets/official-home-operations-hero.webp" alt="" width="1672" height="941" loading="eager" decoding="async" />
+        </header>
+        <figure class="home-figure">
+          <img src="assets/official-home-operations-hero.webp" alt="" width="1672" height="941" loading="eager" decoding="async" fetchpriority="high" />
           <figcaption>
             <span data-i18n="homeCorporate.mediaLabel">Public profile</span>
             <strong data-i18n="homeCorporate.mediaValue">Emergency response and the work behind it</strong>
           </figcaption>
         </figure>
-
-        <a class="bento-card bento-link bento-portal" href="/portal">
-          <svg class="bento-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10" /><path d="M10 20V6" /><path d="M16 20v-8" /><path d="M22 20H2" /></svg>
-          <div>
-            <strong data-i18n="homeCorporate.routePortalTitle">Portal</strong>
-            <p data-i18n="homeCorporate.routePortalBody">공유, 구독, 빠른 이동을 한데 모은 운영 공간입니다.</p>
-          </div>
-          <svg class="bento-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M8 7h9v9" /></svg>
-        </a>
-
-        <a class="bento-card bento-link" href="/Bio">
-          <svg class="bento-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
-          <div>
-            <strong data-i18n="homeCorporate.routeBioTitle">프로필</strong>
-            <p data-i18n="homeCorporate.routeBioBody">프로필과 관심사, 소개를 담았습니다.</p>
-          </div>
-          <svg class="bento-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M8 7h9v9" /></svg>
-        </a>
-
-        <a class="bento-card bento-link" href="/Creator">
-          <svg class="bento-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z" /><path d="m3 14 9 5 9-5" /><path d="m3 11 9 5 9-5" /></svg>
-          <div>
-            <strong data-i18n="homeCorporate.routeCreatorTitle">Creator</strong>
-            <p data-i18n="homeCorporate.routeCreatorBody">제작 기록과 프로젝트의 방향을 소개합니다.</p>
-          </div>
-          <svg class="bento-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M8 7h9v9" /></svg>
-        </a>
-
-        <dl class="bento-card bento-stats" aria-label="Site summary" data-i18n-aria-label="aria.homeLedger">
-          <div>
-            <dt data-i18n="homeCorporate.ledgerProfileLabel">Profile</dt>
-            <dd data-i18n="homeCorporate.ledgerProfileValue">Public</dd>
-          </div>
-          <div>
-            <dt data-i18n="homeCorporate.ledgerPortalLabel">Portal</dt>
-            <dd data-i18n="homeCorporate.ledgerPortalValue">Ready to use</dd>
-          </div>
-          <div>
-            <dt data-i18n="homeCorporate.ledgerTrustLabel">Trust</dt>
-            <dd data-i18n="homeCorporate.ledgerTrustValue">Policies published</dd>
-          </div>
-          <div>
-            <dt data-i18n="homeCorporate.ledgerStatusLabel">Status</dt>
-            <dd data-i18n="homeCorporate.ledgerStatusValue">실시간 모니터링 없음</dd>
-          </div>
-        </dl>
-
-        <a class="bento-card bento-link bento-trust" href="/trust">
-          <svg class="bento-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8.4 7 10 4.2-1.6 7-5.6 7-10V6l-7-3Z" /><path d="M8.5 12.5 11 15l4.5-5" /></svg>
-          <div>
-            <strong data-i18n="homeCorporate.routeTrustTitle">Trust Center</strong>
-            <p data-i18n="homeCorporate.routeTrustBody">개인정보, 보안, 운영 상태를 한곳에서 확인합니다.</p>
-          </div>
-          <svg class="bento-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M8 7h9v9" /></svg>
-        </a>
-
-        <div class="bento-card bento-support">
-          <p class="home-section-kicker" data-i18n="homeCorporate.stripKicker">Support</p>
-          <p class="bento-support-body" data-i18n="homeCorporate.stripBody">커뮤니티, 피드백, 업데이트를 각각의 페이지에서 더 명확하게 확인하실 수 있습니다.</p>
-          <nav class="bento-support-links" aria-label="Support" data-i18n-aria-label="aria.homeFeedback">
-            <a href="/community"><span data-i18n="homeCorporate.communityButton">Community</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-            <a href="/feedback"><span data-i18n="homeCorporate.feedbackButton">Feedback</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-            <a href="/updates"><span data-i18n="homeCorporate.updatesButton">Updates</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+        <section class="home-block" aria-labelledby="home-routes-title">
+          <h2 class="home-block-title" id="home-routes-title" data-i18n="homeCorporate.routesKicker">Start here</h2>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/portal">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10" /><path d="M10 20V6" /><path d="M16 20v-8" /><path d="M22 20H2" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="homeCorporate.routePortalTitle">Portal</strong>
+                  <span data-i18n="homeCorporate.routePortalBody">공유, 구독, 빠른 이동을 한데 모은 운영 공간입니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Bio">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="homeCorporate.routeBioTitle">프로필</strong>
+                  <span data-i18n="homeCorporate.routeBioBody">프로필과 관심사, 소개를 담았습니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z" /><path d="m3 14 9 5 9-5" /><path d="m3 11 9 5 9-5" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="homeCorporate.routeCreatorTitle">Creator</strong>
+                  <span data-i18n="homeCorporate.routeCreatorBody">제작 기록과 프로젝트의 방향을 소개합니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/trust">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8.4 7 10 4.2-1.6 7-5.6 7-10V6l-7-3Z" /><path d="M8.5 12.5 11 15l4.5-5" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="homeCorporate.routeTrustTitle">Trust Center</strong>
+                  <span data-i18n="homeCorporate.routeTrustBody">개인정보, 보안, 운영 상태를 한곳에서 확인합니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="home-block home-support" aria-labelledby="home-support-title">
+          <h2 class="home-block-title" id="home-support-title" data-i18n="homeCorporate.stripKicker">Support</h2>
+          <p data-i18n="homeCorporate.stripBody">커뮤니티, 피드백, 업데이트를 각각의 페이지에서 더 명확하게 확인하실 수 있습니다.</p>
+          <nav class="home-support-links" aria-label="Support" data-i18n-aria-label="aria.homeFeedback">
+            <a href="/community"><span data-i18n="homeCorporate.communityButton">Community</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+            <a href="/feedback"><span data-i18n="homeCorporate.feedbackButton">Feedback</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+            <a href="/updates"><span data-i18n="homeCorporate.updatesButton">Updates</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
           </nav>
-        </div>
-      </section>
+        </section>
+      </div>
       <div class="cache-dialog share-dialog" data-share-dialog hidden>
         <div class="cache-dialog-panel share-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="share-dialog-title">
           <p class="eyebrow" data-i18n="share.eyebrow">공유</p>

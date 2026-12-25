@@ -11,7 +11,7 @@
 html:root[data-theme] body main.shell :is(
   .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
   .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
-  .creator-resource-links > a, .terms-related-links > a
+  .creator-resource-links > a, .terms-related-links > a, .home-support-links a
 ),
 html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
   .button, .cache-confirm-button, .share-socials button, .user-profile-mini-button,
