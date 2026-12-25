@@ -37,17 +37,19 @@ DOCTYPE = "<!doctype html>\n"
 
 
 def mark_active(html: str, href: str, partial: str) -> str:
-    """Add the is-active class to the one link that points at href."""
-    link = re.compile(r'<a (class="([^"]*)" )?href="%s">' % re.escape(href))
-    found = link.findall(html)
-    if len(found) != 1:
-        raise SystemExit(f'{partial}: active="{href}" matches {len(found)} links, expected 1')
+    """Add the is-active class to the one menu link that points at href."""
+    # Only the menu counts: the logo before it also links to "/".
+    head, marker, menu = html.partition('class="nav-links"')
+    link = re.compile(r'<a (class="([^"]*)" )?href="%s"(?=[ >])' % re.escape(href))
+    found = link.findall(menu)
+    if not marker or len(found) != 1:
+        raise SystemExit(f'{partial}: active="{href}" matches {len(found)} menu links, expected 1')
 
     def fix(m):
         classes = f"{m.group(2)} is-active" if m.group(1) else "is-active"
-        return f'<a class="{classes}" href="{href}">'
+        return f'<a class="{classes}" href="{href}"'
 
-    return link.sub(fix, html)
+    return head + marker + link.sub(fix, menu)
 
 
 def render(rel: Path) -> str:
