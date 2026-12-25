@@ -3487,6 +3487,12 @@ html[lang="ko"] .home-subscribe h2 {
   --leading-normal: 1.5;
   --leading-relaxed: 1.7;
 
+  /* Headings below the page title. Sizes step down on small screens. */
+  --heading-section: var(--text-3xl);
+  --heading-sub: var(--text-2xl);
+  --heading-small: var(--text-lg);
+  --tracking-heading: -0.03em;
+
   /* Shape */
   --radius-pill: 999px;
   --radius-card: 18px;
@@ -3509,6 +3515,14 @@ html[lang="ko"] .home-subscribe h2 {
   --color-action: #111111;
   --color-action-ink: #ffffff;
   --color-link: #0060df;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --heading-section: var(--text-2xl);
+    --heading-sub: var(--text-xl);
+    --heading-small: var(--text-md);
+  }
 }
 
 /* ---- 05-themes.css ---- */
@@ -23501,6 +23515,49 @@ html:root[data-theme] body main.shell .about-route-list a:is(:hover, :focus-visi
    its contrast on the filled card. */
 html:root[data-theme] body main.shell .sitemap-route-list a[aria-current="page"] {
   background: var(--color-surface-raised);
+}
+
+/* ---- 86-headings.css ---- */
+/* ---------------------------------------------------------------------------
+   Headings
+   Below the page title there are three heading sizes, chosen by what the
+   heading does, not by which page it is on:
+     section  the title of a part of the page
+     sub      the title of an item, a document clause or a call-to-action band
+     small    a label-sized title inside a compact card or list
+   The sizes are tokens and step down on small screens (02-tokens.css).
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell :is(
+  .section-heading, .discover-section-heading, .discover-spotlight-copy, .baldi-project-section-heading,
+  .baldi-project-notice, .creator-project-index-copy, .creator-guide, .about-section-copy,
+  .about-trust-copy, .about-next-direction, .bio-editorial-grid, .brand-section-head,
+  .feedback-community-copy, .faq-feedback-strip, .sitemap-directory-group header
+) h2 {
+  font-size: var(--heading-section);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+}
+
+html:root[data-theme] body main.shell :is(
+  .policy-dossier, .terms-dossier, .license-dossier, .accessibility-dossier,
+  .accessibility-section-heading, .accessibility-standard-actions, .terms-standard-actions,
+  .updates-help-band, .activity-help-band, .bento-card, .release-entry, .security-checklist
+) h2,
+html:root[data-theme] body main.shell .discover-noteworthy-grid h3 {
+  font-size: var(--heading-sub);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+}
+
+html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2,
+html:root[data-theme] body main.shell .brand-use-card h3 {
+  font-size: var(--heading-small);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
 }
 
 /* ---- 90-focus.css ---- */
