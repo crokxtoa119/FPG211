@@ -1,0 +1,75 @@
+/* ---------------------------------------------------------------------------
+   Design tokens
+   The one place that names the site's colours, spacing, type and line
+   heights. New and rewritten rules use these instead of raw values, so a
+   value changes here and nowhere else.
+
+   Colours are the dark theme by default; the light theme overrides them
+   below. Corner radii are set in 80-minimal.css (--radius-sm/md/lg), because
+   an earlier layer also sets those names.
+--------------------------------------------------------------------------- */
+
+:root {
+  /* Colour */
+  --color-page: #0f0f0f;
+  --color-sidebar: #141414;
+  --color-line: rgba(255, 255, 255, 0.09);
+  --color-line-strong: rgba(255, 255, 255, 0.18);
+  --color-hover: rgba(255, 255, 255, 0.05);
+  --color-active: rgba(255, 255, 255, 0.09);
+  --color-ink: #ededed;
+  --color-muted: #a1a1a1;
+  --color-action: #ededed;
+  --color-action-ink: #0f0f0f;
+  --color-link: #52a8ff;
+
+  /* Spacing: --space-N is N x 4px */
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Type */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 32px;
+  --text-4xl: 44px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  --leading-none: 1;
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+}
+
+:root[data-theme="light"] {
+  --color-page: #ffffff;
+  --color-sidebar: #fafafa;
+  --color-line: rgba(0, 0, 0, 0.09);
+  --color-line-strong: rgba(0, 0, 0, 0.18);
+  --color-hover: rgba(0, 0, 0, 0.04);
+  --color-active: rgba(0, 0, 0, 0.07);
+  --color-ink: #111111;
+  --color-muted: #666666;
+  --color-action: #111111;
+  --color-action-ink: #ffffff;
+  --color-link: #0060df;
+}

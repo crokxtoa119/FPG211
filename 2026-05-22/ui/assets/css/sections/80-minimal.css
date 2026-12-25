@@ -5,18 +5,20 @@
    so the earlier layers keep their structure and only lose their decoration.
 --------------------------------------------------------------------------- */
 
+/* The --m-* names are the older names for the colour tokens in 02-tokens.css.
+   Rules below still use them; new rules use --color-* directly. */
 html:root[data-theme] body {
-  --m-page: #0f0f0f;
-  --m-side: #141414;
-  --m-line: rgba(255, 255, 255, 0.09);
-  --m-line-strong: rgba(255, 255, 255, 0.18);
-  --m-hover: rgba(255, 255, 255, 0.05);
-  --m-active: rgba(255, 255, 255, 0.09);
-  --m-ink: #ededed;
-  --m-muted: #a1a1a1;
-  --m-action: #ededed;
-  --m-action-ink: #0f0f0f;
-  --m-link: #52a8ff;
+  --m-page: var(--color-page);
+  --m-side: var(--color-sidebar);
+  --m-line: var(--color-line);
+  --m-line-strong: var(--color-line-strong);
+  --m-hover: var(--color-hover);
+  --m-active: var(--color-active);
+  --m-ink: var(--color-ink);
+  --m-muted: var(--color-muted);
+  --m-action: var(--color-action);
+  --m-action-ink: var(--color-action-ink);
+  --m-link: var(--color-link);
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 10px;
@@ -30,20 +32,6 @@ html:root[data-theme] body {
   --page-bg: var(--m-page);
   --shadow: none;
   --tint: var(--m-muted);
-}
-
-html:root[data-theme="light"] body {
-  --m-page: #ffffff;
-  --m-side: #fafafa;
-  --m-line: rgba(0, 0, 0, 0.09);
-  --m-line-strong: rgba(0, 0, 0, 0.18);
-  --m-hover: rgba(0, 0, 0, 0.04);
-  --m-active: rgba(0, 0, 0, 0.07);
-  --m-ink: #111111;
-  --m-muted: #666666;
-  --m-action: #111111;
-  --m-action-ink: #ffffff;
-  --m-link: #0060df;
 }
 
 html:root[data-theme],
@@ -199,7 +187,7 @@ html:root[data-theme] body .scroll-actions button:is(:hover, :focus-visible) {
 
 /* Headings: lighter, tighter. */
 html:root[data-theme] body main.shell :is(h1, h2, h3) {
-  font-weight: 600;
+  font-weight: var(--weight-semibold);
 }
 
 /* Links keep the one accent. */
@@ -255,7 +243,7 @@ html:root[data-theme] body {
 html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
   background: transparent;
   color: var(--m-muted);
-  padding: 2px;
+  padding: var(--space-0-5);
 }
 
 html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab.is-active {
@@ -401,10 +389,10 @@ html:root[data-theme] body :is(dialog, [role="dialog"], [aria-modal="true"]) :is
    collapsed rail keeps its own hairline dividers. */
 html:root[data-nav-layout="sidebar"]:not([data-sidebar-collapsed="true"])[data-theme] body .topbar .nav-section-label {
   height: auto;
-  margin: 16px 0 4px;
-  padding: 0 8px;
+  margin: var(--space-4) 0 var(--space-1);
+  padding: 0 var(--space-2);
   font-size: 11px;
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   letter-spacing: 0.02em;
   line-height: 16px;
   color: var(--m-muted);
@@ -423,7 +411,7 @@ html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a {
 
 html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a.is-active {
   background: var(--m-hover);
-  font-weight: 500;
+  font-weight: var(--weight-medium);
 }
 
 html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a.is-active::before {
@@ -438,7 +426,7 @@ html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a.is-ac
 
 html:root[data-nav-layout="sidebar"][data-theme] body .topbar .sidebar-account-trigger {
   min-height: 40px;
-  padding: 4px 8px;
+  padding: var(--space-1) var(--space-2);
   border: 0;
   border-radius: var(--radius-sm);
   background: transparent;
@@ -449,8 +437,8 @@ html:root[data-nav-layout="sidebar"][data-theme] body .topbar .sidebar-account-t
 }
 
 html:root[data-nav-layout="sidebar"][data-theme] body .topbar .sidebar-account-copy strong {
-  font-size: 13px;
-  font-weight: 500;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
 }
 
 /* First-visit storage notice: a compact card. The two choice rows keep their
@@ -468,21 +456,21 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] h2 {
   margin: 0 28px 6px 0;
-  font-size: 18px;
+  font-size: var(--text-lg);
   line-height: 1.3;
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-settings-dialog-panel > p:not(.cookie-settings-status) {
-  margin: 0 0 6px;
-  font-size: 13px;
-  line-height: 1.5;
+  margin: 0 0 var(--space-1-5);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-settings-links {
   display: flex;
   flex-flow: row wrap;
-  margin-top: 4px;
-  gap: 4px 16px;
+  margin-top: var(--space-1);
+  gap: var(--space-1) var(--space-4);
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-choice-list {
@@ -491,13 +479,13 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-choice {
   min-height: 44px;
-  padding: 6px 0;
-  gap: 12px;
+  padding: var(--space-1-5) 0;
+  gap: var(--space-3);
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-choice-copy strong {
-  font-size: 14px;
-  font-weight: 500;
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-settings-status {
@@ -517,15 +505,15 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
   /* The buttons sit in the same order on screen as in the page, so Tab moves
      left to right: "Essential only" first, then "Save". */
   flex-direction: row;
-  gap: 8px;
-  margin-top: 12px;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
 }
 
 html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true"] .cookie-settings-actions .button {
   flex: 1 1 0;
   min-height: 36px;
-  padding: 0 12px;
-  font-size: 13px;
+  padding: 0 var(--space-3);
+  font-size: var(--text-sm);
 }
 
 /* Settings tablist wrapper: keeps role="tablist" in the tree without changing
