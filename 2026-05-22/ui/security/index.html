@@ -46,8 +46,22 @@
     <meta name="msapplication-TileColor" content="#151514" />
     <script>
       (() => {
-        const b = (value, fallback = false) => [true, "true", "1", "on"].includes(value) ? true : [false, "false", "0", "off"].includes(value) ? false : fallback;
-        const savedTheme = ["dark", "light", "lights-off", "system"].includes(localStorage.getItem("profile-theme")) ? localStorage.getItem("profile-theme") : "dark";
+        const normalizeTheme = (theme) => {
+          if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
+          if (["dim", "dark-mode", "true"].includes(theme)) return "dark";
+          if (["lightsout", "lights-out", "black", "off"].includes(theme)) return "lights-off";
+          return "";
+        };
+        const normalizeBoolean = (value, fallback = false) => {
+          if ([true, "true", "1", "on"].includes(value)) return true;
+          if ([false, "false", "0", "off"].includes(value)) return false;
+          return fallback;
+        };
+        const normalizeKidMode = (mode) => {
+          if (mode === "true") return "strong";
+          return ["soft", "strong"].includes(mode) ? mode : "off";
+        };
+        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
         document.documentElement.dataset.themePreference = savedTheme;
         document.documentElement.dataset.theme = savedTheme === "system"
           ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
@@ -58,9 +72,11 @@
           .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
         document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
         document.documentElement.dataset.initialLanguage = document.documentElement.lang;
-        document.documentElement.dataset.kidMode = "off";
+        document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
         document.documentElement.dataset.navLayout = "sidebar";
-        document.documentElement.dataset.sidebarCollapsed = b(localStorage.getItem("profile-sidebar-collapsed"), false) ? "true" : "false";
+        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
+          ? "true"
+          : "false";
       })();
     </script>
     <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-img1" />

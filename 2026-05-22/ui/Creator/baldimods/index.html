@@ -66,26 +66,24 @@
           if ([false, "false", "0", "off"].includes(value)) return false;
           return fallback;
         };
+        const normalizeKidMode = (mode) => {
+          if (mode === "true") return "strong";
+          return ["soft", "strong"].includes(mode) ? mode : "off";
+        };
         const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
         document.documentElement.dataset.themePreference = savedTheme;
         document.documentElement.dataset.theme = savedTheme === "system"
           ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
           : savedTheme;
-        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language"))
-          ? localStorage.getItem("profile-language")
-          : "auto";
+        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
         const browserLanguage = (((navigator.languages || [navigator.language]) || [])
           .map((language) => String(language || "").toLowerCase())
-          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en")
-          ? "en"
-          : "ko";
+          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
         document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
         document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
         document.documentElement.dataset.navLayout = "sidebar";
-        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(
-          localStorage.getItem("profile-sidebar-collapsed"),
-          false,
-        )
+        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
           ? "true"
           : "false";
       })();
@@ -97,7 +95,9 @@
     <div class="scroll-progress" aria-hidden="true"></div>
     <div class="adblock-bait pub_300x250 adsbox text-ad" aria-hidden="true"></div>
     <div class="adblock-notice" data-adblock-notice hidden>
-      <p data-i18n="adblock.message">광고 차단 기능이 일부 기능을 제한할 수 있습니다. 화면이 정상적이지 않다면 이 사이트를 허용해 주세요.</p>
+      <p data-i18n="adblock.message">
+        광고 차단 기능이 일부 기능을 제한할 수 있습니다. 화면이 정상적이지 않다면 이 사이트를 허용해 주세요.
+      </p>
       <button type="button" data-adblock-dismiss data-i18n="adblock.dismiss">닫기</button>
     </div>
     <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
@@ -208,6 +208,7 @@
     </main>
 
     <script src="../../assets/js/translations.js?v=20261022-img1" defer></script>
+
     <script src="../../assets/js/navigation.js?v=20261022-img1" defer></script>
     <script src="../../assets/js/script.js?v=20261022-img1" defer></script>
     <script src="../../assets/js/page-features.js?v=20260721-member-news1" defer></script>

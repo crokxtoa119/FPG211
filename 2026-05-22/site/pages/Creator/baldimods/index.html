@@ -28,54 +28,13 @@
     />
     <meta name="twitter:image" content="https://firstprizegames.info/assets/creator-studio-hero.jpg" />
     <!--@include head-icons-->
-    <script>
-      (() => {
-        const normalizeTheme = (theme) => {
-          if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
-          if (["dim", "dark-mode", "true"].includes(theme)) return "dark";
-          if (["lightsout", "lights-out", "black", "off"].includes(theme)) return "lights-off";
-          return "";
-        };
-        const normalizeBoolean = (value, fallback = false) => {
-          if ([true, "true", "1", "on"].includes(value)) return true;
-          if ([false, "false", "0", "off"].includes(value)) return false;
-          return fallback;
-        };
-        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
-        document.documentElement.dataset.themePreference = savedTheme;
-        document.documentElement.dataset.theme = savedTheme === "system"
-          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
-          : savedTheme;
-        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language"))
-          ? localStorage.getItem("profile-language")
-          : "auto";
-        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
-          .map((language) => String(language || "").toLowerCase())
-          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en")
-          ? "en"
-          : "ko";
-        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
-        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
-        document.documentElement.dataset.navLayout = "sidebar";
-        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(
-          localStorage.getItem("profile-sidebar-collapsed"),
-          false,
-        )
-          ? "true"
-          : "false";
-      })();
-    </script>
+    <!--@include theme-init-->
     <!--@include stylesheet-->
   </head>
   <body class="creator-body baldi-mods-body">
-    <div class="loading-bar" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <div class="adblock-bait pub_300x250 adsbox text-ad" aria-hidden="true"></div>
-    <div class="adblock-notice" data-adblock-notice hidden>
-      <p data-i18n="adblock.message">광고 차단 기능이 일부 기능을 제한할 수 있습니다. 화면이 정상적이지 않다면 이 사이트를 허용해 주세요.</p>
-      <button type="button" data-adblock-dismiss data-i18n="adblock.dismiss">닫기</button>
-    </div>
-    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <!--@include page-progress-->
+    <!--@include adblock-notice-->
+    <!--@include skip-link-->
 
     <main class="shell baldi-project-page" id="main-content" tabindex="-1">
       <nav class="topbar" aria-label="Creator 메뉴" data-i18n-aria-label="aria.creatorMenu">
@@ -182,9 +141,6 @@
       </section>
     </main>
 
-    <script src="../../assets/js/translations.js?v=20261022-img1" defer></script>
-    <script src="../../assets/js/navigation.js?v=20261022-img1" defer></script>
-    <script src="../../assets/js/script.js?v=20261022-img1" defer></script>
-    <script src="../../assets/js/page-features.js?v=20260721-member-news1" defer></script>
+    <!--@include scripts-->
   </body>
 </html>
