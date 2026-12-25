@@ -143,12 +143,6 @@
   --action-muted-bg: rgba(13, 13, 13, 0.08);
 }
 
-/* from 10-layout-navigation.css: 23 rules */
-
-:where(html[data-theme="light"]) .creator-studio-media figcaption {
-  border: 1px solid rgba(11, 11, 11, 0.18);
-}
-
 /* from 20-pages-components.css: 16 rules */
 
 :where(html[data-theme="light"]) .faq-archive-media figcaption {
@@ -331,10 +325,6 @@
 :where(html[data-theme="light"]) .topbar.is-open::before {
   background: rgba(255, 255, 255, 0.62);
 }
-}
-
-:where(html[data-theme="light"]) .creator-page .creator-plan-list div {
-  background: rgba(0, 0, 0, 0.018);
 }
 
 :where(html[data-theme="light"]) .faq-archive-media span,

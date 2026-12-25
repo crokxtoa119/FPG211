@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio
+   Editorial pages: Home, Portal, About, Bio, Creator
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -594,6 +594,133 @@ html:root[data-theme] body main.shell .bio-tags li {
   color: var(--color-ink);
 }
 
+/* ---- Creator ---- */
+
+/* Projects: one per row, each with a small picture. */
+html:root[data-theme] body main.shell .creator-projects {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+html:root[data-theme] body main.shell .home-split .creator-projects > li:nth-child(2) .home-route {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-route-thumb {
+  flex: none;
+  width: 128px;
+  height: 72px;
+  border-radius: var(--radius-card-inner);
+  object-fit: cover;
+}
+
+html:root[data-theme] body main.shell .home-route-text .home-route-meta {
+  font-size: var(--text-sm);
+}
+
+/* The four stages: a numbered row of links into the page. */
+html:root[data-theme] body main.shell .creator-stages ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .creator-stages a {
+  display: grid;
+  gap: var(--space-1);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .creator-stages a span {
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .creator-stages a strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .creator-stages a small {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .creator-stages a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* A step: a paragraph, then its points as a ruled list. */
+html:root[data-theme] body main.shell .creator-step > p {
+  max-width: 46em;
+  margin: 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .creator-step > ul {
+  display: grid;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .creator-step > ul > li {
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .creator-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6) var(--space-10);
+  margin-top: var(--space-8);
+}
+
+html:root[data-theme] body main.shell .creator-plans > div {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+}
+
+html:root[data-theme] body main.shell .creator-plans strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .creator-plans span {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .creator-step > .creator-footnote {
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .creator-step > .home-support-links {
+  margin-top: var(--space-6);
+}
+
 @media (max-width: 1100px) {
   html:root[data-theme] body main.shell .home-block {
     grid-template-columns: minmax(0, 1fr);
@@ -658,6 +785,17 @@ html:root[data-theme] body main.shell .bio-tags li {
 
   html:root[data-theme] body main.shell .portal-scene {
     aspect-ratio: 16 / 9;
+  }
+
+  html:root[data-theme] body main.shell .creator-stages ol,
+  html:root[data-theme] body main.shell .creator-plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-5);
+  }
+
+  html:root[data-theme] body main.shell .home-route-thumb {
+    width: 88px;
+    height: 56px;
   }
 
   html:root[data-theme] body main.shell .bio-top {
