@@ -2174,7 +2174,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
 
 .trust-hero p:not(.eyebrow),
 .trust-status-card p,
-.trust-grid p,
 .status-list p,
 .security-checklist p {
   font-weight: 650;
@@ -2188,21 +2187,18 @@ html[lang="ko"] .faq-feedback-strip h2 {
   min-height: 240px;
 }
 
-.trust-status-card span,
-.trust-grid span {
+.trust-status-card span {
   font-size: 12px;
   font-weight: 700;
   text-transform: none;
 }
 
-.trust-grid,
 .security-checklist {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 
-.trust-grid a,
 .security-checklist article,
 .status-list article {
   display: grid;
@@ -2213,14 +2209,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   text-decoration: none;
 }
 
-.trust-grid a:hover,
-.trust-grid a:focus-visible {
-  border-color: color-mix(in srgb, var(--ink) 34%, var(--line));
-  background: color-mix(in srgb, var(--ink) 6%, var(--card-bg));
-  outline: none;
-}
-
-.trust-grid strong,
 .security-checklist h2,
 .status-list strong {
   margin: 0;
@@ -2228,7 +2216,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   line-height: 1.15;
 }
 
-.trust-grid p,
 .security-checklist p,
 .status-list p {
   margin: 0;

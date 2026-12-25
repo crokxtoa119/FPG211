@@ -5024,7 +5024,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
 
 .trust-hero p:not(.eyebrow),
 .trust-status-card p,
-.trust-grid p,
 .status-list p,
 .security-checklist p {
   font-weight: 650;
@@ -5038,21 +5037,18 @@ html[lang="ko"] .faq-feedback-strip h2 {
   min-height: 240px;
 }
 
-.trust-status-card span,
-.trust-grid span {
+.trust-status-card span {
   font-size: 12px;
   font-weight: 700;
   text-transform: none;
 }
 
-.trust-grid,
 .security-checklist {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 
-.trust-grid a,
 .security-checklist article,
 .status-list article {
   display: grid;
@@ -5063,14 +5059,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   text-decoration: none;
 }
 
-.trust-grid a:hover,
-.trust-grid a:focus-visible {
-  border-color: color-mix(in srgb, var(--ink) 34%, var(--line));
-  background: color-mix(in srgb, var(--ink) 6%, var(--card-bg));
-  outline: none;
-}
-
-.trust-grid strong,
 .security-checklist h2,
 .status-list strong {
   margin: 0;
@@ -5078,7 +5066,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   line-height: 1.15;
 }
 
-.trust-grid p,
 .security-checklist p,
 .status-list p {
   margin: 0;
@@ -5954,7 +5941,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   .activity-release-board,
   .sitemap-hero,
   .trust-hero,
-  .trust-grid,
   .security-checklist,
   .error-page,
   .offline-page,
@@ -5980,7 +5966,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
     grid-column: 1 / -1;
   }
 
-  .trust-grid,
   .security-checklist {
     grid-template-columns: 1fr;
   }
@@ -8295,7 +8280,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .sitemap-copy p:not(.eyebrow),
 .trust-hero p:not(.eyebrow),
 .trust-status-card p,
-.trust-grid p,
 .status-list p,
 .security-checklist p {
   color: var(--muted);
@@ -8307,7 +8291,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 
 .faq-archive-media figcaption,
 .trust-status-card,
-.trust-grid a,
 .security-checklist article,
 .status-list article,
 .faq-ledger div {
@@ -8321,7 +8304,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .faq-section .eyebrow,
 .faq-section-kicker,
 .trust-status-card span,
-.trust-grid span,
 .sitemap-copy .eyebrow,
 .trust-hero .eyebrow {
   color: rgba(231, 231, 224, 0.64);
@@ -8332,7 +8314,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 .faq-page .faq-section > .section-heading h2,
 .faq-page .faq-list summary,
 .faq-feedback-strip h2,
-.trust-grid strong,
 .security-checklist h2,
 .status-list strong {
   color: var(--ink);
@@ -11924,7 +11905,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
 :where(html[data-theme="light"]) .faq-section .eyebrow,
 :where(html[data-theme="light"]) .faq-section-kicker,
 :where(html[data-theme="light"]) .trust-status-card span,
-:where(html[data-theme="light"]) .trust-grid span,
 :where(html[data-theme="light"]) .trust-hero .eyebrow {
   color: rgba(26, 26, 26, 0.64);
 }
@@ -15825,7 +15805,7 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
 
 /* ---- 87-editorial.css ---- */
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -16073,6 +16053,43 @@ html:root[data-theme] body main.shell .home-route-num {
   font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   color: var(--color-muted);
+}
+
+/* One sentence set large, between rules. */
+html:root[data-theme] body main.shell .home-statement {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-statement-text {
+  display: block;
+  max-width: 22em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: clamp(var(--text-2xl), 3.2vw, var(--text-4xl));
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-statement-text + p {
+  max-width: 40em;
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+/* A list of places to go that stands on its own, with a rule above. */
+html:root[data-theme] body main.shell .home-routes-ruled {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(-n + 2) .home-route {
+  border-top: 0;
 }
 
 /* ---- Portal ---- */
@@ -16375,32 +16392,6 @@ html:root[data-theme] body main.shell .bio-portrait img {
   object-position: 50% 30%;
 }
 
-/* One sentence set large, between rules. */
-html:root[data-theme] body main.shell .bio-statement {
-  padding-top: var(--space-8);
-  border-top: 1px solid var(--color-line);
-}
-
-html:root[data-theme] body main.shell .bio-statement blockquote {
-  max-width: 22em;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: clamp(var(--text-2xl), 3.2vw, var(--text-4xl));
-  font-weight: var(--weight-semibold);
-  line-height: 1.2;
-  letter-spacing: -0.035em;
-  color: var(--color-ink);
-}
-
-html:root[data-theme] body main.shell .bio-statement blockquote + p {
-  max-width: 40em;
-  margin: var(--space-5) 0 0;
-  font-size: var(--text-md);
-  line-height: var(--leading-normal);
-  color: var(--color-muted);
-}
-
 html:root[data-theme] body main.shell .bio-tags {
   display: flex;
   flex-wrap: wrap;
@@ -16597,6 +16588,10 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
 
   html:root[data-theme] body main.shell .home-split .home-routes > li:nth-child(2) .home-route {
     padding-top: var(--space-5);
+    border-top: 1px solid var(--color-line);
+  }
+
+  html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(2) .home-route {
     border-top: 1px solid var(--color-line);
   }
 
