@@ -1,6 +1,8 @@
 // Translations, language and theme preferences.
 
-const translations = window.profileTranslations || { ko: {}, en: {} };
+// The page loads the text of one language (translations.ko.js or translations.en.js),
+// which fills this object in; the other is fetched when the language is switched.
+const translations = (window.profileTranslations = window.profileTranslations || {});
 const normalizeTheme = (theme) => {
   if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
   if (theme === "dim" || theme === "dark-mode" || theme === "true") return "dark";
@@ -58,7 +60,25 @@ const getInitialLanguage = () => getResolvedLanguage(getInitialLanguagePreferenc
 let currentLanguagePreference = getInitialLanguagePreference();
 let currentLanguage = getResolvedLanguage(currentLanguagePreference);
 
-const translate = (key) => translations[currentLanguage][key] || translations.ko[key] || key;
+const translate = (key) => translations[currentLanguage]?.[key] || translations.ko?.[key] || key;
+
+const translationRequests = {};
+const loadTranslations = (language) => {
+  if (translations[language]) return Promise.resolve(true);
+  translationRequests[language] ||= new Promise((resolve) => {
+    const script = document.createElement("script");
+    script.src = `/assets/js/translations.${language}.js`;
+    script.addEventListener("load", () => resolve(Boolean(translations[language])));
+    script.addEventListener("error", () => {
+      script.remove();
+      delete translationRequests[language];
+      resolve(false);
+    });
+    document.head.append(script);
+  });
+  return translationRequests[language];
+};
+let requestedLanguagePreference = currentLanguagePreference;
 window.profileI18n = {
   translate: (key) => translate(key),
   getLanguage: () => currentLanguage,

@@ -26,6 +26,9 @@
           .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
         document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
         document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        // Only this language's text is downloaded. Written as a deferred script so it
+        // runs, in order, before the deferred scripts at the end of the page.
+        document.write('<script defer src="/assets/js/translations.' + document.documentElement.lang + '.js"><\/script>');
         document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
         document.documentElement.dataset.navLayout = "sidebar";
         document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)

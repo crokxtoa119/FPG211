@@ -72,6 +72,9 @@
           .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
         document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
         document.documentElement.dataset.initialLanguage = document.documentElement.lang;
+        // Only this language's text is downloaded. Written as a deferred script so it
+        // runs, in order, before the deferred scripts at the end of the page.
+        document.write('<script defer src="/assets/js/translations.' + document.documentElement.lang + '.js"><\/script>');
         document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
         document.documentElement.dataset.navLayout = "sidebar";
         document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
@@ -79,7 +82,7 @@
           : "false";
       })();
     </script>
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-js1" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-i18n1" />
   </head>
   <body class="status-body">
     <div class="loading-bar" aria-hidden="true"></div>
@@ -173,10 +176,8 @@
       </section>
       <p class="status-monitor-note" data-i18n="status.monitorNote">이 점검은 현재 브라우저에서 실행됩니다. 24시간 장애 기록과 알림에는 별도의 외부 모니터링이 필요합니다.</p>
     </main>
-    <script src="../assets/js/translations.js?v=20261022-js1" defer></script>
-
-    <script src="../assets/js/navigation.js?v=20261022-js1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-js1" defer></script>
+    <script src="../assets/js/navigation.js?v=20261022-i18n1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-i18n1" defer></script>
     <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
     <script src="../assets/js/status.js?v=20260721-member-news1" defer></script>
   </body>
