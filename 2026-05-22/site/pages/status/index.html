@@ -19,31 +19,12 @@
     <meta name="twitter:description" content="Check current First PrizeGames site responses, core routes, shared assets, and browser connectivity." />
     <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
     <!--@include head-icons-->
-    <script>
-      (() => {
-        const b = (value, fallback = false) => [true, "true", "1", "on"].includes(value) ? true : [false, "false", "0", "off"].includes(value) ? false : fallback;
-        const savedTheme = ["dark", "light", "lights-off", "system"].includes(localStorage.getItem("profile-theme")) ? localStorage.getItem("profile-theme") : "dark";
-        document.documentElement.dataset.themePreference = savedTheme;
-        document.documentElement.dataset.theme = savedTheme === "system"
-          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
-          : savedTheme;
-        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
-        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
-          .map((language) => String(language || "").toLowerCase())
-          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
-        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
-        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
-        document.documentElement.dataset.kidMode = "off";
-        document.documentElement.dataset.navLayout = "sidebar";
-        document.documentElement.dataset.sidebarCollapsed = b(localStorage.getItem("profile-sidebar-collapsed"), false) ? "true" : "false";
-      })();
-    </script>
+    <!--@include theme-init-->
     <!--@include stylesheet-->
   </head>
   <body class="status-body">
-    <div class="loading-bar" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <!--@include page-progress-->
+    <!--@include skip-link-->
     <main class="shell trust-page status-page" id="main-content" tabindex="-1">
       <nav class="topbar" aria-label="상태 안내 메뉴">
         <a class="brand-logo" href="/" aria-label="Home"><img src="/assets/logo.png" alt="" width="537" height="532" /><span>FP</span></a>
@@ -119,11 +100,7 @@
       </section>
       <p class="status-monitor-note" data-i18n="status.monitorNote">이 점검은 현재 브라우저에서 실행됩니다. 24시간 장애 기록과 알림에는 별도의 외부 모니터링이 필요합니다.</p>
     </main>
-    <script src="../assets/js/translations.js?v=20261022-img1" defer></script>
-
-    <script src="../assets/js/navigation.js?v=20261022-img1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-img1" defer></script>
-    <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
+    <!--@include scripts-->
     <script src="../assets/js/status.js?v=20260721-member-news1" defer></script>
   </body>
 </html>

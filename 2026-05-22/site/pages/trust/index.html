@@ -22,39 +22,12 @@
     <meta name="twitter:description" content="Review privacy, security, accessibility, status, and legal information from one place." />
     <meta name="twitter:image" content="https://firstprizegames.info/assets/about-system-hero.jpg" />
     <!--@include head-icons-->
-    <script>
-      (() => {
-        const normalizeTheme = (theme) => ["dark", "light", "lights-off", "system"].includes(theme) ? theme : "dark";
-        const normalizeBoolean = (value, fallback = false) => {
-          if ([true, "true", "1", "on"].includes(value)) return true;
-          if ([false, "false", "0", "off"].includes(value)) return false;
-          return fallback;
-        };
-        const normalizeKidMode = (mode) => mode === "true" ? "strong" : ["soft", "strong"].includes(mode) ? mode : "off";
-        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme"));
-        document.documentElement.dataset.themePreference = savedTheme;
-        document.documentElement.dataset.theme = savedTheme === "system"
-          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
-          : savedTheme;
-        const savedLanguagePreference = ["auto", "ko", "en"].includes(localStorage.getItem("profile-language")) ? localStorage.getItem("profile-language") : "auto";
-        const browserLanguage = (((navigator.languages || [navigator.language]) || [])
-          .map((language) => String(language || "").toLowerCase())
-          .find((language) => language.startsWith("ko") || language.startsWith("en")) || "ko").startsWith("en") ? "en" : "ko";
-        document.documentElement.lang = savedLanguagePreference === "auto" ? browserLanguage : savedLanguagePreference;
-        document.documentElement.dataset.initialLanguage = document.documentElement.lang;
-        document.documentElement.dataset.kidMode = normalizeKidMode(localStorage.getItem("profile-setting-kid-mode"));
-        document.documentElement.dataset.navLayout = "sidebar";
-        document.documentElement.dataset.sidebarCollapsed = normalizeBoolean(localStorage.getItem("profile-sidebar-collapsed"), false)
-          ? "true"
-          : "false";
-      })();
-    </script>
+    <!--@include theme-init-->
     <!--@include stylesheet-->
   </head>
   <body class="trust-body">
-    <div class="loading-bar" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+    <!--@include page-progress-->
+    <!--@include skip-link-->
     <main class="shell trust-page" id="main-content" tabindex="-1">
       <nav class="topbar" aria-label="Trust Center menu">
         <a class="brand-logo" href="/" aria-label="Home">

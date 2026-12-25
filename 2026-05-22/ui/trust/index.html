@@ -49,14 +49,22 @@
     <meta name="msapplication-TileColor" content="#151514" />
     <script>
       (() => {
-        const normalizeTheme = (theme) => ["dark", "light", "lights-off", "system"].includes(theme) ? theme : "dark";
+        const normalizeTheme = (theme) => {
+          if (["dark", "light", "lights-off", "system"].includes(theme)) return theme;
+          if (["dim", "dark-mode", "true"].includes(theme)) return "dark";
+          if (["lightsout", "lights-out", "black", "off"].includes(theme)) return "lights-off";
+          return "";
+        };
         const normalizeBoolean = (value, fallback = false) => {
           if ([true, "true", "1", "on"].includes(value)) return true;
           if ([false, "false", "0", "off"].includes(value)) return false;
           return fallback;
         };
-        const normalizeKidMode = (mode) => mode === "true" ? "strong" : ["soft", "strong"].includes(mode) ? mode : "off";
-        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme"));
+        const normalizeKidMode = (mode) => {
+          if (mode === "true") return "strong";
+          return ["soft", "strong"].includes(mode) ? mode : "off";
+        };
+        const savedTheme = normalizeTheme(localStorage.getItem("profile-theme")) || "dark";
         document.documentElement.dataset.themePreference = savedTheme;
         document.documentElement.dataset.theme = savedTheme === "system"
           ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
