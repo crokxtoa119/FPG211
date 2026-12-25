@@ -62,6 +62,12 @@
   --leading-normal: 1.5;
   --leading-relaxed: 1.7;
 
+  /* Headings below the page title. Sizes step down on small screens. */
+  --heading-section: var(--text-3xl);
+  --heading-sub: var(--text-2xl);
+  --heading-small: var(--text-lg);
+  --tracking-heading: -0.03em;
+
   /* Shape */
   --radius-pill: 999px;
   --radius-card: 18px;
@@ -84,4 +90,12 @@
   --color-action: #111111;
   --color-action-ink: #ffffff;
   --color-link: #0060df;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --heading-section: var(--text-2xl);
+    --heading-sub: var(--text-xl);
+    --heading-small: var(--text-md);
+  }
 }

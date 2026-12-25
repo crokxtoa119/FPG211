@@ -1,0 +1,41 @@
+/* ---------------------------------------------------------------------------
+   Headings
+   Below the page title there are three heading sizes, chosen by what the
+   heading does, not by which page it is on:
+     section  the title of a part of the page
+     sub      the title of an item, a document clause or a call-to-action band
+     small    a label-sized title inside a compact card or list
+   The sizes are tokens and step down on small screens (02-tokens.css).
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell :is(
+  .section-heading, .discover-section-heading, .discover-spotlight-copy, .baldi-project-section-heading,
+  .baldi-project-notice, .creator-project-index-copy, .creator-guide, .about-section-copy,
+  .about-trust-copy, .about-next-direction, .bio-editorial-grid, .brand-section-head,
+  .feedback-community-copy, .faq-feedback-strip, .sitemap-directory-group header
+) h2 {
+  font-size: var(--heading-section);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+}
+
+html:root[data-theme] body main.shell :is(
+  .policy-dossier, .terms-dossier, .license-dossier, .accessibility-dossier,
+  .accessibility-section-heading, .accessibility-standard-actions, .terms-standard-actions,
+  .updates-help-band, .activity-help-band, .bento-card, .release-entry, .security-checklist
+) h2,
+html:root[data-theme] body main.shell .discover-noteworthy-grid h3 {
+  font-size: var(--heading-sub);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+}
+
+html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2,
+html:root[data-theme] body main.shell .brand-use-card h3 {
+  font-size: var(--heading-small);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+}

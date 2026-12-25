@@ -33,8 +33,9 @@ weights and line heights. New and rewritten CSS uses those (`var(--space-4)`,
 `--radius-sm/md/lg`, set in `80-minimal.css`.
 
 Shared components have one file each, after the minimal layer: `82-buttons.css`
-(the shape of every action button) and `84-surfaces.css` (cards). A new button
-or card class is added to the selector list there, not styled on its own.
+(the shape of every action button), `84-surfaces.css` (cards) and
+`86-headings.css` (the three heading sizes below the page title). A new button,
+card or heading is added to the selector list there, not styled on its own.
 
 ## Cache version
 
