@@ -18,9 +18,12 @@ A page source pulls in a shared piece with a line like
 `<!--@include nav-inner active="/about"-->`. See the docstring of
 `tools/build_pages.py` for the rules. Source files use LF line endings.
 
-Some pages still carry their own copy of a piece (for example an older
-variant of the navigation or the theme script) instead of the include. Those
-are being moved onto the shared partials one variant at a time.
+The navigation is the same partial on every page. It is what shows without
+JavaScript; with JavaScript, `ui/assets/js/navigation.js` replaces the links
+with its own grouped menu, so a new page must be added to the list there too.
+
+The right-click menu and the floating scroll buttons are not in the HTML.
+`ui/assets/js/script.js` creates them (`ensureContextMenu`, `ensureScrollActions`).
 
 ## Cache version
 
