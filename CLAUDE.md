@@ -32,6 +32,10 @@ weights and line heights. New and rewritten CSS uses those (`var(--space-4)`,
 `var(--text-sm)`, `var(--color-line)`) instead of raw values. Corner radii are
 `--radius-sm/md/lg`, set in `80-minimal.css`.
 
+Shared components have one file each, after the minimal layer: `82-buttons.css`
+(the shape of every action button) and `84-surfaces.css` (cards). A new button
+or card class is added to the selector list there, not styled on its own.
+
 ## Cache version
 
 CSS and JS URLs carry `?v=20261022-<tag>` and `ui/sw.js` has a matching

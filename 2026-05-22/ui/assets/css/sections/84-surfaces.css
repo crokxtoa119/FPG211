@@ -1,0 +1,74 @@
+/* ---------------------------------------------------------------------------
+   Surfaces
+   A card is a soft filled panel with large corners and no outline. A card
+   inside a card is a lighter, raised panel with smaller corners, so the two
+   levels read as layers. Lines inside a card (between cells of a table-like
+   strip) stay.
+--------------------------------------------------------------------------- */
+
+html:root[data-theme] body main.shell :is(
+  .bento-card, .release-group, .error-route-card, .sitemap-route-list, .updates-help-band,
+  .activity-help-band, .brand-logo-card, .brand-use-card, .brand-quote, .updates-release-meta,
+  .activity-release-meta, .updates-release-rail, .activity-release-rail, .creator-project-link,
+  .trust-status-card, .offline-page, .error-page, .giscus-shell, .search-page-results-panel,
+  .creator-ledger, .creator-stage-rail, .creator-pricing-panel, .creator-resources-panel,
+  .bio-dossier, .bio-editorial-grid, .about-ledger, .about-principles, .about-route-index,
+  .about-trust-band, .about-next-direction, .faq-ledger, .policy-ledger, .terms-ledger,
+  .license-ledger, .accessibility-ledger, .sitemap-ledger, .accessibility-limitations-grid,
+  .privacy-cookie-list, .privacy-scope-panel, .terms-scope-panel, .license-scope-panel,
+  .accessibility-scope-panel, .sitemap-scope-panel,
+  .creator-guide > article, .discover-noteworthy-grid > article, .offline-tips > article,
+  .security-checklist > article, .status-list > article, .terms-notice-board > article,
+  .trust-grid > a
+) {
+  background: var(--color-surface);
+  border-color: transparent;
+  border-radius: var(--radius-card);
+}
+
+/* Picture panels keep the picture edge to edge; only the corners change. */
+html:root[data-theme] body main.shell :is(
+  figure.bento-card, .baldi-project-media, .creator-studio-media, .bio-media-panel,
+  .about-visual-panel, .faq-archive-media
+) {
+  border-color: transparent;
+  border-radius: var(--radius-card);
+}
+
+/* A card inside a card. */
+html:root[data-theme] body main.shell :is(
+  .offline-panel, .error-console, .bento-tiles > a, .creator-plan-list, .creator-note,
+  .status-overall-meta, .offline-page .offline-tips > article
+) {
+  background: var(--color-surface-raised);
+  border-color: transparent;
+  border-radius: var(--radius-card-inner);
+}
+
+/* Cards that are links darken a little under the pointer. */
+html:root[data-theme] body main.shell :is(
+  a.bento-card, .creator-project-link, .error-route-card, .trust-grid > a
+):is(:hover, :focus-visible) {
+  background: var(--color-surface-hover);
+  border-color: transparent;
+}
+
+html:root[data-theme] body main.shell .bento-tiles > a:is(:hover, :focus-visible) {
+  background: var(--color-surface-raised);
+  border-color: var(--color-line-strong);
+}
+
+/* Link cells inside a card are part of the card: no fill of their own. */
+html:root[data-theme] body main.shell .about-route-list a {
+  background: transparent;
+}
+
+html:root[data-theme] body main.shell .about-route-list a:is(:hover, :focus-visible) {
+  background: var(--color-surface-hover);
+}
+
+/* The current page's row in the sitemap list: raised, so its muted text keeps
+   its contrast on the filled card. */
+html:root[data-theme] body main.shell .sitemap-route-list a[aria-current="page"] {
+  background: var(--color-surface-raised);
+}
