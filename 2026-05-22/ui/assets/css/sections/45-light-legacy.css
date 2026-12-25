@@ -111,27 +111,6 @@
   color: rgba(0, 0, 0, 0.8);
 }
 
-:where(html[data-theme="light"]) .home-subscribe-field span,
-:where(html[data-theme="light"]) .home-subscribe-topics legend {
-  color: rgba(15, 15, 15, 0.66);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-field input {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-subscribe-field input::placeholder {
-  color: rgba(15, 15, 15, 0.42);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-topics label {
-  color: rgba(15, 15, 15, 0.82);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-status {
-  color: rgba(15, 15, 15, 0.66);
-}
-
 /* from 05-themes.css: 1 rules */
 :root:where([data-theme="light"]) {
   --bg: #eaeaea;

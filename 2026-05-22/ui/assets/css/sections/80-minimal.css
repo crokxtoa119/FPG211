@@ -191,14 +191,6 @@ html:root[data-theme] body :is(.release-badge, .activity-type-badge) {
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.home-section-kicker, .eyebrow-pill) {
-  background: transparent;
-  border: 0;
-  padding: 0;
-  border-radius: 0;
-  color: var(--m-muted);
-}
-
 html:root[data-theme] body main.shell .release-group > header {
   background: transparent;
 }

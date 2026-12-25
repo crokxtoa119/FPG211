@@ -749,14 +749,6 @@
 
 /* Corporate board treatment for the official Home and the legacy Portal. */
 
-@media (max-width: 520px) {
-
-  .portal-body .home-subscribe-actions,
-  .portal-body .home-subscribe-topics {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* Restrained corporate board treatment for Creator. */
 
 .creator-studio-hero {
@@ -2882,14 +2874,6 @@ main.shell .eyebrow {
   --legal-line-strong: var(--highlight-border);
   --settings-accent: var(--accent);
   color: var(--ink);
-}
-
-[data-theme] .home-body .home-subscribe-field input:focus {
-  outline-color: color-mix(in srgb, var(--accent) 72%, transparent);
-}
-
-[data-theme] .home-body .home-subscribe-topics input {
-  accent-color: var(--accent);
 }
 
 /* Unified command buttons across pages and dialogs. */

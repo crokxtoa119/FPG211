@@ -1844,104 +1844,9 @@ h2 {
   outline: none;
 }
 
-.home-subscribe-form {
-  display: grid;
-  gap: 18px;
-  min-width: 0;
-  border-radius: 12px;
-}
-
-.home-subscribe-field {
-  display: grid;
-  gap: 8px;
-}
-
-.home-subscribe-field span,
-.home-subscribe-topics legend {
-  color: rgba(247, 242, 232, 0.66);
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: none;
-}
-
-.home-subscribe-field input {
-  width: 100%;
-  min-height: 52px;
-  padding: 0 16px;
-  color: #fffaf0;
-  font: inherit;
-  font-weight: 600;
-}
-
-.home-subscribe-field input::placeholder {
-  color: rgba(247, 242, 232, 0.42);
-}
-
-.home-subscribe-field input:focus {
-  outline: 2px solid rgba(143, 179, 106, 0.72);
-  outline-offset: 2px;
-}
-
-.home-subscribe-topics {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
-}
-
-.home-subscribe-topics legend {
-  grid-column: 1 / -1;
-  margin-bottom: 2px;
-}
-
-.home-subscribe-topics label {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  min-height: 44px;
-  padding: 10px 12px;
-  color: rgba(247, 242, 232, 0.82);
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.home-subscribe-topics input {
-  width: 16px;
-  height: 16px;
-}
-
-.home-subscribe-actions {
-  grid-template-columns: minmax(180px, auto) minmax(0, 1fr);
-}
-
-.home-subscribe-status {
-  min-height: 20px;
-  color: rgba(247, 242, 232, 0.66);
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.45;
-}
-
-.home-subscribe-status[data-status-type="success"] {
-  color: #b8d98f;
-}
-
-.home-subscribe-status[data-status-type="error"] {
-  color: #ff9b8a;
-}
-
 @media (max-width: 900px) {
   .home-page {
     width: min(760px, calc(100% - 20px));
-  }
-
-  .home-subscribe-topics,
-  .home-subscribe-actions {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -9310,14 +9215,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
 
 /* Corporate board treatment for the official Home and the legacy Portal. */
 
-@media (max-width: 520px) {
-
-  .portal-body .home-subscribe-actions,
-  .portal-body .home-subscribe-topics {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* Restrained corporate board treatment for Creator. */
 
 .creator-studio-hero {
@@ -11445,14 +11342,6 @@ main.shell .eyebrow {
   color: var(--ink);
 }
 
-[data-theme] .home-body .home-subscribe-field input:focus {
-  outline-color: color-mix(in srgb, var(--accent) 72%, transparent);
-}
-
-[data-theme] .home-body .home-subscribe-topics input {
-  accent-color: var(--accent);
-}
-
 /* Unified command buttons across pages and dialogs. */
 :root {
   --site-button-height: 42px;
@@ -13409,27 +13298,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
   color: rgba(0, 0, 0, 0.8);
 }
 
-:where(html[data-theme="light"]) .home-subscribe-field span,
-:where(html[data-theme="light"]) .home-subscribe-topics legend {
-  color: rgba(15, 15, 15, 0.66);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-field input {
-  color: #070707;
-}
-
-:where(html[data-theme="light"]) .home-subscribe-field input::placeholder {
-  color: rgba(15, 15, 15, 0.42);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-topics label {
-  color: rgba(15, 15, 15, 0.82);
-}
-
-:where(html[data-theme="light"]) .home-subscribe-status {
-  color: rgba(15, 15, 15, 0.66);
-}
-
 /* from 05-themes.css: 1 rules */
 :root:where([data-theme="light"]) {
   --bg: #eaeaea;
@@ -14884,28 +14752,6 @@ html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu
 }
 
 
-html[data-theme] body :is(.official-home-body .home-section-kicker, .bento .home-section-kicker) {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  width: fit-content;
-  margin: 0 0 20px;
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-html[data-theme] body :is(.official-home-body .home-section-kicker, .bento .home-section-kicker)::before {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--brand);
-  box-shadow: 0 0 10px var(--brand);
-  content: "";
-}
-
-
 /* Floating scroll controls: quieter */
 html[data-theme] body .scroll-actions button {
   width: 38px;
@@ -14917,338 +14763,7 @@ html[data-theme] body .scroll-actions button {
   -webkit-backdrop-filter: blur(10px);
 }
 
-
-/* ---------- Bento grid (shared by Home and Portal) ---------- */
-
-html[data-theme] body .bento {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: none;
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 12px;
-  margin: clamp(24px, 4vw, 48px) 0 0;
-  padding: 0;
-  border: 0;
-  background: none;
-}
-
-html[data-theme] body .bento-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  margin: 0;
-  padding: clamp(20px, 2.2vw, 28px);
-  color: var(--ink);
-  text-decoration: none;
-}
-
-html[data-theme] body .bento-card :is(h1, h2, h3, p, strong) {
-  margin: 0;
-}
-
-/* Intro */
-html[data-theme] body .bento-intro {
-  justify-content: flex-end;
-  min-height: clamp(360px, 38vw, 480px);
-}
-
-html[data-theme] body .bento-intro h1 {
-  line-height: 1;
-}
-
-html[data-theme] body .bento-lead {
-  max-width: 40ch;
-  margin-top: 18px !important;
-  color: var(--muted);
-  font-size: clamp(16px, 1.3vw, 18px);
-  line-height: 1.6;
-}
-
-html[data-theme] body .bento-actions {
-  display: flex;
-  flex-wrap: wrap;
-  margin-top: 28px;
-}
-
-/* Media */
-html[data-theme] body .bento-media {
-  overflow: hidden;
-  padding: 0;
-}
-
-html[data-theme] body .bento-media img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-html[data-theme] body .bento-media figcaption {
-  position: absolute;
-  left: 14px;
-  bottom: 14px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  max-width: calc(100% - 28px);
-  padding: 8px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 999px;
-  background: rgba(10, 10, 11, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-html[data-theme] body .bento-media figcaption span {
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 500;
-}
-
-html[data-theme] body .bento-media figcaption strong {
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* Link cards */
-html[data-theme] body .bento-link {
-  justify-content: space-between;
-  gap: 32px;
-  min-height: 180px;
-  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
-}
-
-html[data-theme] body .bento-link:is(:hover, :focus-visible) {
-  border-color: rgba(255, 255, 255, 0.16);
-  background: var(--card-bg-strong);
-}
-
-html[data-theme] body .bento-link strong {
-  display: block;
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-html[data-theme] body .bento-link p {
-  margin-top: 6px !important;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.55;
-}
-
-html[data-theme] body .bento-icon {
-  width: 40px;
-  height: 40px;
-  padding: 9px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--ink);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-html[data-theme] body .bento-arrow {
-  position: absolute;
-  top: clamp(20px, 2.2vw, 28px);
-  right: clamp(20px, 2.2vw, 28px);
-  width: 20px;
-  height: 20px;
-  color: var(--muted);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition: color 160ms ease, transform 160ms ease;
-}
-
-html[data-theme] body .bento-link:is(:hover, :focus-visible) .bento-arrow {
-  color: var(--brand);
-}
-
-/* Stats */
-html[data-theme] body .bento-stats {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-  padding: 0;
-  overflow: hidden;
-}
-
-html[data-theme] body .bento-stats > div {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 6px;
-  padding: 20px 22px;
-}
-
-html[data-theme] body .bento-stats > div:nth-child(odd) {
-  border-right: 1px solid var(--line);
-}
-
-html[data-theme] body .bento-stats > div:nth-child(-n + 2) {
-  border-bottom: 1px solid var(--line);
-}
-
-html[data-theme] body .bento-stats dt {
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 500;
-}
-
-html[data-theme] body .bento-stats dd {
-  margin: 0;
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-/* Support */
-
-html[data-theme] body .bento-support-body {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.55;
-}
-
-/* Portal cards */
-html[data-theme] body .bento-card > .home-section-kicker {
-  margin-bottom: 18px;
-}
-
-html[data-theme] body .bento-tiles {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: auto;
-}
-
-html[data-theme] body .bento-tiles > :is(a, button) {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 4px;
-  min-height: 84px;
-  padding: 14px 16px;
-  border: 1px solid transparent;
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--ink);
-  font: inherit;
-  text-align: left;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background 120ms ease, border-color 120ms ease;
-}
-
-html[data-theme] body .bento-tiles > :is(a, button):is(:hover, :focus-visible) {
-  border-color: var(--line);
-  background: rgba(255, 255, 255, 0.08);
-}
-
-html[data-theme] body .bento-tiles span {
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 500;
-}
-
-html[data-theme] body .bento-tiles strong {
-  margin-top: auto;
-  font-size: 15px;
-  font-weight: 600;
-}
-
-html[data-theme] body .bento-latest-list {
-  display: grid;
-  gap: 0;
-}
-
-html[data-theme] body .bento-latest-list article {
-  display: grid;
-  gap: 4px;
-  padding: 14px 0;
-  border-top: 1px solid var(--line);
-}
-
-html[data-theme] body .bento-latest-list article:first-child {
-  padding-top: 0;
-  border-top: 0;
-}
-
-html[data-theme] body .bento-latest-list span {
-  color: var(--muted);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-}
-
-html[data-theme] body .bento-latest-list strong {
-  font-size: 15px;
-  font-weight: 600;
-}
-
-html[data-theme] body .bento-latest-list p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-html[data-theme] body .bento-subscribe h2 {
-  font-size: clamp(22px, 2vw, 28px);
-  line-height: 1.2;
-}
-
-html[data-theme] body .bento-subscribe .bento-support-body {
-  margin-top: 8px !important;
-  max-width: 56ch;
-}
-
-html[data-theme] body .bento-subscribe .home-subscribe-form {
-  margin-top: 20px;
-  padding: 0;
-  border: 0;
-  background: none;
-}
-
-html[data-theme] body .bento-feedback strong {
-  font-size: clamp(20px, 1.8vw, 24px);
-}
-
 /* Portal placement */
-html[data-theme] body .portal-bento .bento-intro { grid-column: span 7; }
-html[data-theme] body .portal-bento .bento-media:not(.bento-scene) { grid-column: span 5; min-height: 360px; }
-html[data-theme] body .portal-bento .bento-link:not(.bento-feedback) { grid-column: span 4; }
-html[data-theme] body .portal-bento .bento-actions-card { grid-column: span 8; }
-html[data-theme] body .portal-bento .bento-latest { grid-column: span 4; }
-html[data-theme] body .portal-bento .bento-stats { grid-column: span 4; }
-html[data-theme] body .portal-bento .bento-subscribe { grid-column: span 8; }
-html[data-theme] body .portal-bento .bento-scene { grid-column: span 7; min-height: 280px; }
-html[data-theme] body .portal-bento .bento-feedback { grid-column: span 5; }
-
-@media (max-width: 1100px) {
-  html[data-theme] body .portal-bento :is(.bento-intro, .bento-media, .bento-actions-card, .bento-subscribe) { grid-column: 1 / -1; }
-  html[data-theme] body .portal-bento .bento-media:is(:not(.bento-scene), .bento-scene) { width: 100%; min-height: 0; aspect-ratio: 16 / 9; }
-  html[data-theme] body .portal-bento .bento-intro { min-height: 0; }
-  html[data-theme] body .portal-bento :is(.bento-link, .bento-latest, .bento-stats, .bento-feedback) { grid-column: span 6; }
-}
-
-@media (max-width: 640px) {
-  html[data-theme] body .bento-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media (max-width: 640px) {
-  html[data-theme] body .bento { grid-template-columns: minmax(0, 1fr); }
-  html[data-theme] body .bento > * { grid-column: 1 / -1 !important; }
-  html[data-theme] body .bento-link { min-height: 0; gap: 20px; }
-}
 
 /* ---------------------------------------------------------------------------
    Document layout: sticky table of contents + reading column
@@ -15952,18 +15467,6 @@ html:where([data-theme="light"])[data-theme] body.official-home-body :is(.offici
   background: rgba(0, 0, 0, 0.06) !important;
 }
 
-html:where([data-theme="light"])[data-theme] body .bento-link:is(:hover, :focus-visible) {
-  border-color: rgba(0, 0, 0, 0.16);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-icon {
-  background: rgba(0, 0, 0, 0.03);
-}
-
-html:where([data-theme="light"])[data-theme] body .bento-tiles > :is(a, button):is(:hover, :focus-visible) {
-  background: rgba(0, 0, 0, 0.08);
-}
-
 /* from 55-sidebar.css: 1 rules */
 @media (min-width: 1024px) {
 html:where([data-theme="light"])[data-nav-layout="sidebar"][data-theme] body .topbar .mobile-menu-button:hover,
@@ -16049,23 +15552,7 @@ html[data-theme] body {
 
 /* Tints for sidebar icon tiles (macOS system colours) */
 
-/* Buttons: filled system blue, secondary is a soft grey fill */
-
-html[data-theme] body .bento-actions .button:is(:hover, :focus-visible) {
-  transform: none;
-  filter: brightness(1.12);
-}
-
 /* Grouped content boxes: no borders, soft fill */
-
-html[data-theme] body .bento-intro h1 {
-  font-size: clamp(36px, 4.2vw, 54px);
-  letter-spacing: -0.025em;
-}
-
-html[data-theme] body .home-section-kicker::before {
-  display: none;
-}
 
 .content-toolbar {
   display: none;
@@ -17500,14 +16987,6 @@ html:root[data-theme] body :is(.release-badge, .activity-type-badge) {
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.home-section-kicker, .eyebrow-pill) {
-  background: transparent;
-  border: 0;
-  padding: 0;
-  border-radius: 0;
-  color: var(--m-muted);
-}
-
 html:root[data-theme] body main.shell .release-group > header {
   background: transparent;
 }
@@ -17927,11 +17406,6 @@ html:root[data-theme] body main.shell :is(
   border-color: transparent;
 }
 
-html:root[data-theme] body main.shell .bento-tiles > a:is(:hover, :focus-visible) {
-  background: var(--color-surface-raised);
-  border-color: var(--color-line-strong);
-}
-
 /* Link cells inside a card are part of the card: no fill of their own. */
 html:root[data-theme] body main.shell .about-route-list a {
   background: transparent;
@@ -17993,10 +17467,11 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
 
 /* ---- 87-home.css ---- */
 /* ---------------------------------------------------------------------------
-   Home
+   Home and Portal
    An editorial layout: the title set large on the page itself, one wide
    picture, then the places to go as a ruled list. No cards, so the page reads
-   top to bottom. Buttons come from 82-buttons.css.
+   top to bottom. Buttons come from 82-buttons.css. The portal uses the same
+   pieces and adds its own below (quick actions, latest news, subscribe).
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell .home-editorial {
@@ -18197,6 +17672,218 @@ html:root[data-theme] body main.shell .home-support-links svg {
   height: 16px;
 }
 
+/* ---- Portal ---- */
+
+/* Quick actions: a ruled grid of small label + action pairs. */
+html:root[data-theme] body main.shell .portal-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-10);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .portal-actions :is(a, button) {
+  display: grid;
+  gap: var(--space-1);
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+html:root[data-theme] body main.shell .portal-actions span {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-actions strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .portal-actions :is(a, button):hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Three places to go, so three columns where there is room. */
+@media (min-width: 1280px) {
+  html:root[data-theme] body main.shell .portal-routes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Latest news: date, title and a sentence on one ruled row each. */
+html:root[data-theme] body main.shell .portal-latest {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .portal-latest li {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: var(--space-2) var(--space-6);
+  align-items: baseline;
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .portal-latest span {
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-latest strong {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-latest p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+/* The second picture is a thinner band than the first. */
+html:root[data-theme] body main.shell .portal-scene {
+  aspect-ratio: 3 / 1;
+}
+
+/* Subscribe and feedback: a statement, a sentence, then the form or link. */
+html:root[data-theme] body main.shell .portal-subscribe {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe .home-block-title {
+  padding-top: var(--space-1);
+}
+
+html:root[data-theme] body main.shell :is(.portal-subscribe, .portal-feedback) h2 {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-body > p,
+html:root[data-theme] body main.shell .portal-feedback div > p {
+  max-width: 44em;
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-feedback {
+  align-items: start;
+}
+
+html:root[data-theme] body main.shell .portal-feedback .home-block-title {
+  padding-top: var(--space-1);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-form {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 560px;
+  margin-top: var(--space-6);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-field {
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-field input {
+  width: 100%;
+  min-height: var(--size-control);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-page);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--text-md);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics legend {
+  width: 100%;
+  margin-bottom: var(--space-2);
+  padding: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-control-sm);
+  font-size: var(--text-base);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-topics input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--color-action);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-status {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .portal-subscribe-status:is([data-status-type="error"], [data-status-type="success"]) {
+  color: var(--color-ink);
+  font-weight: var(--weight-medium);
+}
+
 @media (max-width: 1100px) {
   html:root[data-theme] body main.shell .home-block {
     grid-template-columns: minmax(0, 1fr);
@@ -18235,6 +17922,19 @@ html:root[data-theme] body main.shell .home-support-links svg {
 
   html:root[data-theme] body main.shell .home-routes {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .portal-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-5);
+  }
+
+  html:root[data-theme] body main.shell .portal-latest li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .portal-scene {
+    aspect-ratio: 16 / 9;
   }
 }
 
