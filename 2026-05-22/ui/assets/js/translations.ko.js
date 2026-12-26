@@ -1335,6 +1335,7 @@ window.profileTranslations.ko = {
   "updates.helpBody": "특정 업데이트가 기기에서 이상하게 보인다면, 페이지 이름과 사용한 브라우저를 함께 알려 주세요.",
   "settings.generalTab": "일반",
   "aria.settingsMenu": "설정 메뉴",
+  "settings.kicker": "이 브라우저에 저장",
   "settings.pageLead": "테마, 언어, 접근성, 보안을 한곳에서 관리합니다.",
   "settings.searchLabel": "설정 검색",
   "settings.searchPlaceholder": "설정 검색",

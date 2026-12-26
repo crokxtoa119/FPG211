@@ -1336,6 +1336,7 @@ window.profileTranslations.en = {
   "updates.helpBody": "If an update looks wrong on your device, let us know the page and browser you were using.",
   "settings.generalTab": "General",
   "aria.settingsMenu": "Settings menu",
+  "settings.kicker": "Saved in this browser",
   "settings.pageLead": "Theme, language, accessibility, and security — all in one place.",
   "settings.searchLabel": "Search settings",
   "settings.searchPlaceholder": "Search settings",
