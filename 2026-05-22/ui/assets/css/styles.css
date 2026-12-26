@@ -2108,71 +2108,6 @@ h2 {
   color: var(--legal-ink);
 }
 
-.license-registry-hero {
-  display: grid;
-  gap: clamp(28px, 5vw, 78px);
-}
-
-.license-hero-copy {
-  gap: clamp(16px, 2vw, 24px);
-  align-content: end;
-  min-width: 0;
-}
-
-.license-registry-hero h1 {
-  overflow-wrap: break-word;
-}
-
-.license-updated {
-  width: fit-content;
-  margin: 0;
-  padding: 8px 0 0;
-  border-top: 1px solid var(--legal-line-strong);
-  color: var(--legal-muted);
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.license-ledger span {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-.license-ledger {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.license-ledger div {
-  display: grid;
-  gap: 12px;
-  border-right: 1px solid var(--legal-line);
-}
-
-.license-ledger div:last-child {
-  border-right: 0;
-}
-
-.license-official-hero {
-  grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
-}
-
-.license-official-hero h1 {
-  font-family: inherit;
-}
-
-.license-scope-panel {
-  display: grid;
-  gap: 14px;
-  min-width: 0;
-}
-
-.license-scope-panel p {
-  margin: 0;
-}
-
 .feedback-cta {
   position: relative;
   display: inline-flex;
@@ -4327,18 +4262,8 @@ h2 {
 [data-theme] .license-body,
 [data-theme] .terms-body {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: color-mix(in srgb, var(--accent) 10%, var(--pill-bg));
-  --legal-line: color-mix(in srgb, var(--accent) 12%, var(--line));
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
-}
-
-[data-theme] .license-registry-hero h1 {
-  color: var(--ink);
-}
-
-[data-theme] .license-lead {
-  color: var(--muted);
 }
 
 [data-theme] .about-page .button {
@@ -4848,27 +4773,6 @@ h2 {
 
 }
 
-@media (max-width: 1180px) {
-  .license-registry-hero {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 900px) {
-
-  .license-ledger {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .license-ledger div:nth-child(2n) {
-    border-right: 0;
-  }
-
-  .license-ledger div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--legal-line);
-  }
-}
-
 @media (max-width: 560px) {
   .privacy-body .shell,
   .license-body .shell,
@@ -4884,19 +4788,6 @@ h2 {
   .terms-body .topbar,
   .accessibility-body .topbar {
     margin-top: 12px;
-  }
-
-  .license-ledger {
-    grid-template-columns: 1fr;
-  }
-
-  .license-ledger div {
-    border-right: 0;
-    border-bottom: 1px solid var(--legal-line);
-  }
-
-  .license-ledger div:last-child {
-    border-bottom: 0;
   }
 }
 
@@ -7927,9 +7818,7 @@ main.shell .eyebrow {
 
 [data-theme] body {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: var(--highlight-subtle);
-  --legal-line: var(--line);
   --legal-line-strong: var(--highlight-border);
   --settings-accent: var(--accent);
   color: var(--ink);
@@ -11496,9 +11385,7 @@ html[data-theme="light"] body .brand-logo:not(.workspace-brand)::before {
 /* Legal pages carried their own tinted palette; in light they follow the site palette */
 html[data-theme="light"] body[class] {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: rgba(0, 0, 0, 0.035);
-  --legal-line: var(--line);
   --legal-line-strong: rgba(0, 0, 0, 0.16);
 }
 
@@ -12162,240 +12049,7 @@ html[data-theme] body main.shell :is(
 }
 
 /* ---- 75-brand.css ---- */
-/* ---------------------------------------------------------------------------
-   Brand guidelines (/brand)
-   Document-style sections beside the shared header, logo gallery, colour
-   swatches and a permission checklist. Loaded after the consistency layer.
---------------------------------------------------------------------------- */
-
-html[data-theme] body .brand-sections {
-  display: grid;
-  margin-top: 8px;
-}
-
-html[data-theme] body .brand-section {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: 20px 56px;
-  padding: 44px 0;
-  border-top: 1px solid var(--line);
-}
-
-html[data-theme] body .brand-section-head > span {
-  display: block;
-  color: var(--brand);
-  font-size: 13px;
-  font-weight: 650;
-  letter-spacing: 0;
-}
-
-html[data-theme] body .brand-section-head h2 {
-  margin: 8px 0 0;
-  color: var(--ink);
-  font-size: clamp(22px, 1.4vw + 14px, 30px);
-  line-height: 1.22;
-  letter-spacing: -0.02em;
-}
-
-html[data-theme] body .brand-section-body > p {
-  max-width: 62ch;
-  margin: 0 0 14px;
-  color: var(--muted);
-  font-size: 16px;
-  line-height: 1.7;
-}
-
-html[data-theme] body .brand-section-body > p:last-child {
-  margin-bottom: 0;
-}
-
-html[data-theme] body .brand-section-body a:not(.button) {
-  font-weight: 600;
-  text-decoration: none;
-}
-
-html[data-theme] body .brand-section-body a:not(.button):is(:hover, :focus-visible) {
-  text-decoration: underline;
-}
-
-/* Logo gallery: the artwork has white lettering, so every tile is dark in both themes. */
-html[data-theme] body .brand-logo-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-html[data-theme] body .brand-logo-card {
-  overflow: hidden;
-}
-
-html[data-theme] body .brand-logo-stage {
-  display: grid;
-  place-items: center;
-  height: 176px;
-  padding: 24px;
-  background: #151514;
-}
-
-html[data-theme] body .brand-logo-stage img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  height: auto;
-  max-height: 128px;
-}
-
-html[data-theme] body .brand-logo-meta {
-  padding: 14px 16px 16px;
-}
-
-html[data-theme] body .brand-logo-meta strong {
-  display: block;
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 650;
-}
-
-html[data-theme] body .brand-logo-meta p {
-  margin: 4px 0 8px;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-html[data-theme] body .brand-logo-meta code,
-html[data-theme] body .brand-swatch code {
-  color: var(--muted);
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 12px;
-}
-
-/* Colour swatches */
-html[data-theme] body .brand-swatches {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-html[data-theme] body .brand-swatch {
-  display: grid;
-  gap: 2px;
-  margin: 0;
-}
-
-html[data-theme] body .brand-swatch-chip {
-  display: block;
-  height: 76px;
-  margin-bottom: 8px;
-  border-radius: 10px;
-  box-shadow: inset 0 0 0 1px rgba(128, 128, 128, 0.3);
-}
-
-html[data-theme] body .brand-swatch[data-color="blue"] .brand-swatch-chip { background: #335fff; }
-html[data-theme] body .brand-swatch[data-color="yellow"] .brand-swatch-chip { background: #dddd00; }
-html[data-theme] body .brand-swatch[data-color="red"] .brand-swatch-chip { background: #e50000; }
-html[data-theme] body .brand-swatch[data-color="white"] .brand-swatch-chip { background: #ffffff; }
-
-html[data-theme] body .brand-swatch strong {
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 650;
-}
-
 /* Permission checklist */
-html[data-theme] body .brand-use-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-
-html[data-theme] body .brand-use-card {
-  padding: 20px;
-}
-
-html[data-theme] body .brand-use-card h3 {
-  margin: 0 0 12px;
-  color: var(--ink);
-  font-size: 15px;
-}
-
-html[data-theme] body .brand-use-card ul {
-  display: grid;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-html[data-theme] body .brand-use-card li {
-  position: relative;
-  padding-left: 20px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.55;
-}
-
-html[data-theme] body .brand-use-card li::before {
-  content: "";
-  position: absolute;
-  top: 0.5em;
-  left: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #30d158;
-}
-
-html[data-theme] body .brand-use-card[data-kind="ask"] li::before {
-  background: #ff9f0a;
-}
-
-html[data-theme] body .brand-section-body > .brand-quote-label {
-  margin: 22px 0 8px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 600;
-}
-
-html[data-theme] body .brand-quote {
-  margin: 0;
-  padding: 14px 16px;
-  color: var(--ink);
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 13px;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
-  user-select: all;
-}
-
-html[data-theme] body .brand-section-body > .actions {
-  margin-top: 20px;
-}
-
-@media (max-width: 900px) {
-  html[data-theme] body .brand-section {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-    padding: 32px 0;
-  }
-}
-
-@media (max-width: 600px) {
-  html[data-theme] body .brand-logo-grid,
-  html[data-theme] body .brand-use-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  html[data-theme] body .brand-swatches {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 
 /* ---- 80-minimal.css ---- */
 /* ---------------------------------------------------------------------------
@@ -13008,8 +12662,7 @@ html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   letter-spacing: var(--tracking-heading);
 }
 
-html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2,
-html:root[data-theme] body main.shell .brand-use-card h3 {
+html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2 {
   font-size: var(--heading-small);
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);
@@ -14146,6 +13799,151 @@ html:root[data-theme] body main.shell .doc-topics a strong {
   font-size: var(--text-base);
 }
 
+/* ---- Brand: the marks, their colours, and what may be done with them ---- */
+
+html:root[data-theme] body main.shell .home-prose > :is(.brand-marks, .brand-colors) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8) var(--space-6);
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-prose > .brand-colors {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+html:root[data-theme] body main.shell .home-prose > :is(.brand-marks, .brand-colors) > li {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* The marks are white, so they are always shown on a dark tile. */
+html:root[data-theme] body main.shell .brand-mark-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  min-width: 0;
+  margin-bottom: var(--space-3);
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background: #0a0a0a;
+}
+
+/* Held inside the tile whatever the file's own size. */
+html:root[data-theme] body main.shell .brand-mark-stage img {
+  position: absolute;
+  inset: 18% 20%;
+  width: 60%;
+  height: 64%;
+  max-width: none;
+  object-fit: contain;
+}
+
+html:root[data-theme] body main.shell .brand-color-chip {
+  display: block;
+  aspect-ratio: 3 / 2;
+  margin-bottom: var(--space-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+}
+
+html:root[data-theme] body main.shell [data-color="blue"] > .brand-color-chip {
+  background: #335fff;
+}
+
+html:root[data-theme] body main.shell [data-color="yellow"] > .brand-color-chip {
+  background: #dddd00;
+}
+
+html:root[data-theme] body main.shell [data-color="red"] > .brand-color-chip {
+  background: #e50000;
+}
+
+html:root[data-theme] body main.shell [data-color="white"] > .brand-color-chip {
+  background: #ffffff;
+}
+
+html:root[data-theme] body main.shell .home-prose :is(.brand-marks, .brand-colors) strong {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-prose .brand-marks p {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-prose :is(.brand-marks, .brand-colors) code {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+/* Two lists side by side: what needs no asking, and what does. */
+html:root[data-theme] body main.shell .brand-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8) var(--space-10);
+}
+
+html:root[data-theme] body main.shell .brand-rules h3 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .brand-rules ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .brand-rules li {
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-prose > .brand-cite-label {
+  margin-top: var(--space-8);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-prose > .brand-cite {
+  margin: var(--space-3) 0 0;
+  padding: 0 0 0 var(--space-5);
+  border: 0;
+  border-left: 2px solid var(--color-line-strong);
+  border-radius: 0;
+  background: none;
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+
+html:root[data-theme] body main.shell .home-prose > .home-actions {
+  margin-top: var(--space-6);
+}
+
 /* ---- Status ---- */
 
 /* The overall state: the large sentence, with the two readings under it. */
@@ -14332,6 +14130,15 @@ html:root[data-theme] body main.shell .status-editorial .status-monitor-note {
   html:root[data-theme] body main.shell .log-link {
     max-width: 100%;
     margin-left: 0;
+  }
+
+  html:root[data-theme] body main.shell .home-prose > .brand-marks,
+  html:root[data-theme] body main.shell .brand-rules {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .home-prose > .brand-colors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   html:root[data-theme] body main.shell .home-editorial {

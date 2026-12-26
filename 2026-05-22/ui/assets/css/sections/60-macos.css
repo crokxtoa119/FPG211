@@ -372,9 +372,7 @@ html[data-theme="light"] body .brand-logo:not(.workspace-brand)::before {
 /* Legal pages carried their own tinted palette; in light they follow the site palette */
 html[data-theme="light"] body[class] {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: rgba(0, 0, 0, 0.035);
-  --legal-line: var(--line);
   --legal-line-strong: rgba(0, 0, 0, 0.16);
 }
 
