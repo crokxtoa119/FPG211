@@ -24,7 +24,7 @@ html[data-theme] body :is(
 }
 
 /* The primary button keeps its own label colour on hover and focus. */
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a):is(:hover, :focus-visible),
+html:root[data-theme] body main.shell :is(.button.primary):is(:hover, :focus-visible),
 html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
   color: var(--m-action-ink, var(--action-ink));
 }

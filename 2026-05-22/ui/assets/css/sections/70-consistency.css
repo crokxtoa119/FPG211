@@ -14,9 +14,7 @@ html[data-theme] body {
 /* Page header: eyebrow, title, lead ------------------------------------- */
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) h1 {
   margin: 0;
@@ -26,9 +24,7 @@ html[data-theme] body main.shell :is(
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) .eyebrow {
   margin: 0 0 10px;
@@ -49,9 +45,7 @@ html[data-theme] body main.shell :is(.offline-page, .error-page) .error-code {
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) h1 + p {
   max-width: 640px;
@@ -66,9 +60,7 @@ html[data-theme] body main.shell :is(
 /* Every header starts at the same distance below the toolbar, and its copy
    sits at the top of the row instead of floating to the middle of a photo. */
 html[data-theme] body main.shell > :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero
+  .creator-studio-hero, .baldi-project-hero
 ) {
   margin-top: 0;
   padding-top: var(--page-hero-top);
@@ -84,8 +76,7 @@ html[data-theme] body main.shell > :is(.offline-page, .error-page) {
 /* Header actions: one button size, and link-style actions look like the
    secondary button everywhere else. */
 html[data-theme] body main.shell :is(
-  .bento-actions, .discover-hero-actions, .creator-studio-actions, .baldi-project-actions,
-  .about-hero-actions, .faq-archive-actions, .trust-hero, .actions
+  .baldi-project-actions, .actions
 ) .button {
   min-height: max(var(--control-height), var(--site-button-accessibility-height, 0px));
   padding: 0 16px;
@@ -95,8 +86,7 @@ html[data-theme] body main.shell :is(
 }
 
 html[data-theme] body main.shell :is(
-  .bento-actions, .discover-hero-actions, .creator-studio-actions, .baldi-project-actions,
-  .about-hero-actions, .faq-archive-actions, .bio-hero-actions, .updates-hero-actions, .actions
+  .baldi-project-actions, .actions
 ) {
   gap: 8px;
 }
@@ -118,18 +108,14 @@ html[data-theme] body main.shell:is(.updates-page, .activity-page, .feedback-pag
 /* Header copy uses one vertical rhythm: eyebrow, 10px, title, 14px, lead,
    24px, then actions or metadata. Page-specific grid gaps no longer apply. */
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) :where(:has(> h1)) {
   display: block;
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) :is(h1 + p) ~ :not(.sr-only, [hidden]) {
   margin-top: 24px;

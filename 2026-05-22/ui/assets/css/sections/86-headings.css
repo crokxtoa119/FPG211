@@ -9,10 +9,8 @@
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
-  .section-heading, .discover-section-heading, .discover-spotlight-copy, .baldi-project-section-heading,
-  .baldi-project-notice, .creator-project-index-copy, .creator-guide, .about-section-copy,
-  .about-trust-copy, .about-next-direction, .bio-editorial-grid, .brand-section-head,
-  .feedback-community-copy, .faq-feedback-strip, .sitemap-directory-group header
+  .baldi-project-section-heading,
+  .baldi-project-notice
 ) h2 {
   font-size: var(--heading-section);
   font-weight: var(--weight-semibold);
@@ -27,7 +25,7 @@ html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   letter-spacing: var(--tracking-heading);
 }
 
-html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2 {
+html:root[data-theme] body main.shell :is(.offline-tips) h2 {
   font-size: var(--heading-small);
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);

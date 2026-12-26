@@ -326,7 +326,6 @@
 :where(html[data-theme="light"])[data-theme] body :is(
   main .activity-action-link[data-activity-clear],
   .cache-dialog .site-data-confirm-button,
-  .site-data-delete-button,
   .settings-modal-button.is-danger
 ):is(:hover, :focus-visible) {
   color: #000000;

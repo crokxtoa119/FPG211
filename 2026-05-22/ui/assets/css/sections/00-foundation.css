@@ -1704,23 +1704,6 @@ h2 {
   padding-left: 0 !important;
 }
 
-.official-home-body .official-home-menu,
-[data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-[data-theme][data-nav-layout="sidebar"] .official-home-body .official-home-menu {
-  position: static;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 100%;
-  height: auto;
-  max-height: none;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: visible;
-}
-
 .official-home-body .official-menu-item > button {
   display: inline-flex;
   align-items: center;

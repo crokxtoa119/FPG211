@@ -115,7 +115,7 @@ html:root[data-theme] body :is(dialog, [role="dialog"], [aria-modal="true"]) :is
 }
 
 /* Settings controls, in the dialog and on the settings page: small pills. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
   min-height: var(--size-control-sm);
   padding: 0 var(--space-3);
   background: transparent;
@@ -123,23 +123,23 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
   border-radius: var(--radius-pill);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link):not(.is-primary):is(:hover, :focus-visible) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link):not(.is-primary):is(:hover, :focus-visible) {
   background: var(--color-hover);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-primary {
   background: var(--color-action);
   border-color: transparent;
   color: var(--color-action-ink);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary:is(:hover, :focus-visible) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-primary:is(:hover, :focus-visible) {
   background: var(--color-action);
   color: var(--color-action-ink);
   opacity: 0.86;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   min-height: var(--size-control-sm);
   padding-inline: var(--space-3) var(--space-2);
   border-radius: var(--radius-pill);
@@ -147,22 +147,22 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
 
 /* The chosen option in a select menu: the same quiet fill as the current
    page in the sidebar. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button {
   border-radius: var(--radius-md);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button.is-active {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button.is-active {
   background: var(--color-active);
   color: var(--color-ink);
   font-weight: var(--weight-semibold);
 }
 
 /* Switches: on is the action colour, with the knob in its ink. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on {
   background: var(--color-action);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on::after {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on::after {
   background: var(--color-action-ink);
 }
 

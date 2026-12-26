@@ -3,18 +3,18 @@
    tinted sidebar tabs, a large pane title, grouped inset rows,
    pop-up buttons and switches. Works for /settings and the settings dialog.
 --------------------------------------------------------------------------- */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
+html[data-theme] body :is(.settings-dialog, .settings-full) {
   --settings-control-bg: rgba(255, 255, 255, 0.1);
   --settings-switch-off: rgba(120, 120, 128, 0.36);
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) {
   --settings-control-bg: #ffffff;
   --settings-switch-off: rgba(120, 120, 128, 0.22);
 }
 
 /* Window */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 12px;
@@ -22,17 +22,17 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) .settings-modal {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
 }
 
 /* Sidebar */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-nav {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-nav {
   gap: 2px;
   padding: 12px 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-close {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-close {
   display: grid;
   place-items: center;
   width: 28px;
@@ -44,12 +44,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   color: var(--muted);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-close:hover {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-close:hover {
   background: color-mix(in srgb, var(--ink) 8%, transparent);
   color: var(--ink);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -64,11 +64,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab:hover {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab:hover {
   background: color-mix(in srgb, var(--ink) 7%, transparent);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab svg {
   box-sizing: border-box;
   flex: none;
   width: 20px;
@@ -79,12 +79,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
 }
 
 /* Content pane */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-content {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-content {
   padding: 22px 28px 28px;
   background: var(--bg);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-panel > :is(h1, h2) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-panel > :is(h1, h2) {
   margin: 0 0 18px;
   padding: 0;
   border: 0;
@@ -95,7 +95,7 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
 }
 
 /* Grouped inset rows */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -107,47 +107,47 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   border-radius: 0;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row:first-of-type {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row:first-of-type {
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row:last-of-type {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row:last-of-type {
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > :last-child:not(:first-child) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > :last-child:not(:first-child) {
   flex: none;
   width: auto;
   margin-left: auto;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > div:first-child {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > div:first-child {
   display: grid;
   gap: 2px;
   min-width: 0;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row strong {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row strong {
   color: var(--ink);
   font-size: 13px;
   font-weight: 500;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > div:first-child > span {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > div:first-child > span {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.45;
 }
 
 /* Pop-up buttons */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select {
   display: flex;
   justify-content: flex-end;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -160,12 +160,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-chevron svg {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-chevron svg {
   width: 12px;
   height: 12px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu {
   padding: 5px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -173,7 +173,7 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button {
   min-height: 26px;
   padding: 0 10px;
   border: 0;
@@ -184,13 +184,13 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button:is(:hover, .is-active) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button:is(:hover, .is-active) {
   background: var(--brand);
   color: #ffffff;
 }
 
 /* Buttons and links inside rows */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
+html[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
   display: inline-flex;
   align-items: center;
   min-height: 26px;
@@ -206,16 +206,16 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   white-space: nowrap;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-danger {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-danger {
   color: #ff453a;
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-danger {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-danger {
   color: #d70015;
 }
 
 /* Switches */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle {
   position: relative;
   flex: none;
   width: 38px;
@@ -230,11 +230,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   transition: background 0.2s ease;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle::before {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle::before {
   display: none;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle::after {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle::after {
   content: "";
   position: absolute;
   top: 2px;
@@ -248,20 +248,20 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   transition: transform 0.2s ease;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on {
   background: var(--brand);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on::after {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on::after {
   transform: translateX(16px);
 }
 
 @media (max-width: 760px) {
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-nav {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-nav {
     gap: 4px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab {
     flex: none;
     width: auto;
     min-width: 0;
@@ -269,11 +269,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
     padding: 0 10px 0 6px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-content {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-content {
     padding: 18px 16px 24px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
     width: auto;
     min-width: 0;
     justify-content: flex-start;
