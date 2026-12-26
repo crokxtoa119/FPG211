@@ -43,13 +43,16 @@
   --space-16: 64px;
   --space-20: 80px;
 
-  /* Type */
-  --text-xs: 12px;
-  --text-sm: 13px;
-  --text-base: 14px;
-  --text-md: 16px;
-  --text-lg: 18px;
-  --text-xl: 20px;
+  /* Type. --assist-step is what display assistance adds to body-size text
+     (Settings > Accessibility): 0, 1px or 2px. Text of 10px to 20px carries
+     it, here and in the older rules; larger headings keep their size. */
+  --assist-step: 0px;
+  --text-xs: calc(12px + var(--assist-step));
+  --text-sm: calc(13px + var(--assist-step));
+  --text-base: calc(14px + var(--assist-step));
+  --text-md: calc(16px + var(--assist-step));
+  --text-lg: calc(18px + var(--assist-step));
+  --text-xl: calc(20px + var(--assist-step));
   --text-2xl: 24px;
   --text-3xl: 32px;
   --text-4xl: 44px;
@@ -97,28 +100,17 @@
   --color-link: #0060df;
 }
 
-/* Display assistance (Settings > Accessibility). Two levels: body text and
-   controls grow, and secondary text gets closer to the main text colour.
-   Headings keep their size. */
+/* Display assistance (Settings > Accessibility). Two levels: body-size text
+   and controls grow, and secondary text gets closer to the main text colour. */
 :root[data-kid-mode="soft"] {
-  --text-xs: 13px;
-  --text-sm: 14px;
-  --text-base: 15px;
-  --text-md: 17px;
-  --text-lg: 19px;
-  --text-xl: 21px;
+  --assist-step: 1px;
   --size-control: 44px;
   --color-muted: #b8b8b8;
   --color-line: rgba(255, 255, 255, 0.14);
 }
 
 :root[data-kid-mode="strong"] {
-  --text-xs: 14px;
-  --text-sm: 15px;
-  --text-base: 16px;
-  --text-md: 18px;
-  --text-lg: 20px;
-  --text-xl: 22px;
+  --assist-step: 2px;
   --size-control: 48px;
   --color-muted: #cfcfcf;
   --color-line: rgba(255, 255, 255, 0.2);

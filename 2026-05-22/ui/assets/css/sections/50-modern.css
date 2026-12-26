@@ -47,7 +47,7 @@ html[data-theme] body :is(h1, h2, h3) {
 
 html[data-theme] body .eyebrow {
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 500;
 }
 
@@ -71,7 +71,7 @@ html[data-theme] body.official-home-body :is(.official-menu-item > button) {
   border-radius: var(--radius-sm) !important;
   background: transparent !important;
   color: var(--muted) !important;
-  font-size: 14px !important;
+  font-size: calc(14px + var(--assist-step)) !important;
   font-weight: 500 !important;
   letter-spacing: 0 !important;
   text-transform: none !important;

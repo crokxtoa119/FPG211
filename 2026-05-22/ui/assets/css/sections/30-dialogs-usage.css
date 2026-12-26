@@ -252,7 +252,7 @@
     color: var(--ink);
     cursor: pointer;
     font: inherit;
-    font-size: 13px;
+    font-size: calc(13px + var(--assist-step));
     font-weight: 700;
     line-height: 1.2;
     text-align: left;
@@ -274,7 +274,7 @@
     padding: 0 14px 0 10px;
     border-radius: 14px;
     color: var(--muted);
-    font-size: 13px;
+    font-size: calc(13px + var(--assist-step));
     line-height: 1.2;
     text-align: left;
     white-space: normal;
@@ -339,7 +339,7 @@
     background: var(--pill-bg);
     color: var(--muted);
     font-family: inherit;
-    font-size: 10px;
+    font-size: calc(10px + var(--assist-step));
     font-weight: 700;
     line-height: 1;
   }
@@ -502,7 +502,7 @@
     max-height: 46vh;
     min-height: 240px;
     padding: 12px;
-    font-size: 11px;
+    font-size: calc(11px + var(--assist-step));
     line-height: 1.55;
   }
 
@@ -861,7 +861,7 @@
 .page-summary-label {
   display: block;
   color: var(--muted);
-  font-size: 11px;
+  font-size: calc(11px + var(--assist-step));
   font-weight: 650;
   line-height: 1.3;
   text-transform: none;
@@ -880,7 +880,7 @@
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
-  font-size: 11px;
+  font-size: calc(11px + var(--assist-step));
   font-weight: 650;
 }
 
@@ -926,7 +926,7 @@
 .page-summary-content strong {
   display: block;
   margin-top: 7px;
-  font-size: 17px;
+  font-size: calc(17px + var(--assist-step));
   line-height: 1.3;
 }
 
@@ -938,7 +938,7 @@
 .page-summary-note {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   line-height: 1.6;
 }
 
@@ -959,7 +959,7 @@
   position: relative;
   padding: 8px 0 8px 18px;
   color: var(--ink);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 600;
   line-height: 1.4;
 }
@@ -999,7 +999,7 @@
   border-radius: 12px;
   background: var(--soft);
   color: var(--ink);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 650;
 }
 
@@ -1157,7 +1157,7 @@
 
 .welcome-feature-list strong {
   color: var(--ink);
-  font-size: 15px;
+  font-size: calc(15px + var(--assist-step));
   font-weight: 700;
   line-height: 1.25;
 }
@@ -1178,7 +1178,7 @@
   }
 
   .welcome-feature-list strong {
-    font-size: 14px;
+    font-size: calc(14px + var(--assist-step));
   }
 
   .welcome-feature-copy {
@@ -1284,7 +1284,7 @@
   color: var(--ink);
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 650;
   line-height: 1;
 }
@@ -1331,7 +1331,7 @@
   box-shadow: none;
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 650;
   line-height: 1;
   text-decoration: none;

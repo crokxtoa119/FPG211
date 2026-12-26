@@ -54,7 +54,7 @@
 .settings-modal-close,
 .settings-modal-tab {
   font: inherit;
-  font-size: 14px;
+  font-size: calc(14px + var(--assist-step));
   font-weight: 600;
   text-decoration: none;
 }
@@ -117,7 +117,7 @@
 .settings-modal-profile strong {
   display: block;
   color: #f6f5ef;
-  font-size: 14px;
+  font-size: calc(14px + var(--assist-step));
   font-weight: 600;
   line-height: 1.35;
 }
@@ -128,7 +128,7 @@
   max-width: 36rem;
   margin-top: 4px;
   color: rgba(244, 243, 238, 0.62);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 620;
   line-height: 1.45;
 }
@@ -144,7 +144,7 @@
 .settings-modal-choice {
   border: 1px solid rgba(255, 255, 255, 0.11);
   color: #f5f4ee;
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 600;
 }
 
@@ -237,7 +237,7 @@
 .settings-auth-intro strong {
   display: block;
   color: #f6f5ef;
-  font-size: 16px;
+  font-size: calc(16px + var(--assist-step));
   font-weight: 650;
   line-height: 1.35;
 }
@@ -247,7 +247,7 @@
   max-width: 36rem;
   margin-top: 6px;
   color: rgba(244, 243, 238, 0.62);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 620;
   line-height: 1.5;
 }
@@ -283,7 +283,7 @@
 
 .settings-modal-choice span {
   color: rgba(244, 243, 238, 0.64);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 620;
   line-height: 1.45;
 }

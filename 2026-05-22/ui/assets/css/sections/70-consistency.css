@@ -29,7 +29,7 @@ html[data-theme] body main.shell :is(
 ) .eyebrow {
   margin: 0 0 10px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 600;
   letter-spacing: 0;
   text-transform: none;
@@ -39,7 +39,7 @@ html[data-theme] body main.shell :is(.offline-page, .error-page) .error-code {
   margin: 0 0 10px;
   color: var(--muted);
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 600;
   letter-spacing: 0.02em;
 }

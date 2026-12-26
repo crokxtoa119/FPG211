@@ -66,7 +66,7 @@
   box-shadow: 0 18px 40px color-mix(in srgb, var(--ink) 18%, transparent);
   cursor: pointer;
   font: inherit;
-  font-size: 16px;
+  font-size: calc(16px + var(--assist-step));
   font-weight: 700;
 }
 
@@ -126,7 +126,7 @@
   color: var(--muted);
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 700;
 }
 
@@ -147,7 +147,7 @@
   background: color-mix(in srgb, var(--panel-solid) 96%, var(--ink) 4%);
   color: var(--ink);
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.24);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 600;
   line-height: 1.25;
   text-align: center;
@@ -242,7 +242,7 @@
 .error-console-top span,
 .error-console-status span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 700;
   text-transform: none;
 }
@@ -341,7 +341,7 @@
 
 .error-route-card span {
   color: var(--accent);
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 700;
   text-transform: none;
 }
@@ -354,7 +354,7 @@
 
 .error-route-card small {
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   line-height: 1.55;
 }
 
@@ -404,7 +404,7 @@
 
 .offline-topbar .brand-logo span {
   color: var(--ink);
-  font-size: 14px;
+  font-size: calc(14px + var(--assist-step));
   letter-spacing: 0;
   text-transform: none;
 }
@@ -417,7 +417,7 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--card-bg-strong) 84%, transparent);
   color: var(--muted);
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 700;
 }
 
@@ -475,7 +475,7 @@
 .offline-panel p {
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 700;
   text-transform: none;
 }
@@ -489,7 +489,7 @@
 .offline-panel small {
   max-width: 280px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: calc(14px + var(--assist-step));
   line-height: 1.5;
 }
 
@@ -511,7 +511,7 @@
 
 .offline-tips span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: calc(12px + var(--assist-step));
   font-weight: 700;
 }
 
@@ -523,7 +523,7 @@
 .offline-tips p {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   line-height: 1.55;
 }
 

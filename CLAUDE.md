@@ -48,6 +48,10 @@ weights and line heights. New and rewritten CSS uses those (`var(--space-4)`,
 `var(--text-sm)`, `var(--color-line)`) instead of raw values. Corner radii are
 `--radius-sm/md/lg`, set in `80-minimal.css`.
 
+Display assistance (Settings, Accessibility) makes body-size text larger through
+`--assist-step` (0, 1px or 2px). The `--text-xs` to `--text-xl` tokens include it.
+A fixed size from 10px to 17px is written `calc(13px + var(--assist-step))`.
+
 Shared components have one file each, after the minimal layer: `82-buttons.css`
 (the shape of every action button), `84-surfaces.css` (cards),
 `86-headings.css` (the three heading sizes below the page title) and
