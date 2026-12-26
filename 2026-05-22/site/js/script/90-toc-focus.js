@@ -66,8 +66,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-clean1").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-clean1").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-comments1").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-comments1").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

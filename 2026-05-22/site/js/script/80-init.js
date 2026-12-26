@@ -29,6 +29,7 @@ createWelcomeDialog();
 createMobileQuickActions();
 setupCookieNotice();
 setLanguage(currentLanguagePreference);
+setupComments();
 setupWelcomeDialog();
 if (homeTabs.length) {
   const activeHomeTab =
