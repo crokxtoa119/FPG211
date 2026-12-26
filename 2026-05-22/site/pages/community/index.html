@@ -40,181 +40,141 @@
         <!--@include nav-inner-->
       </nav>
 
-      <section class="updates-hero logboard-hero" aria-labelledby="community-title">
-        <div class="updates-hero-copy">
-          <p class="eyebrow" data-i18n="nav.community">커뮤니티</p>
+      <div class="home-editorial community-editorial">
+        <header class="home-intro">
+          <p class="home-kicker" data-i18n="nav.community">커뮤니티</p>
           <h1 id="community-title" data-i18n="community.title">질문과 아이디어를 함께 나누는 곳</h1>
-          <p data-i18n="community.lead">
-            First PrizeGames에 관한 질문, 사용 경험, 개선 아이디어를 GitHub Discussions 기반 댓글로 나눠 보세요.
-          </p>
-        </div>
-        <div class="updates-hero-actions" aria-label="커뮤니티 액션" data-i18n-aria-label="community.actionsLabel">
-          <a class="updates-action-link" href="#community-comments">
-            <span data-i18n="community.joinAction">댓글로 이동</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M12 5v14" />
-              <path d="m19 12-7 7-7-7" />
-            </svg>
-          </a>
-          <a class="updates-action-link" href="/feedback">
-            <span data-i18n="community.privateAction">비공개 피드백</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
-          </a>
-        </div>
-      </section>
-
-      <section class="updates-release-meta logboard-meta" aria-label="커뮤니티 요약" data-i18n-aria-label="community.summaryLabel">
-        <article>
-          <span data-i18n="community.metaAccessLabel">참여 방법</span>
-          <strong data-i18n="community.metaAccessValue">GitHub account</strong>
-        </article>
-        <article>
-          <span data-i18n="community.metaChannelLabel">채널</span>
-          <strong data-i18n="community.metaChannelValue">GitHub Discussions</strong>
-        </article>
-        <article>
-          <span data-i18n="community.metaVisibilityLabel">공개 범위</span>
-          <strong data-i18n="community.metaVisibilityValue">Public</strong>
-        </article>
-      </section>
-
-      <section class="updates-release-board logboard-board" aria-label="커뮤니티 안내" data-i18n-aria-label="community.boardLabel">
-        <aside class="updates-release-rail" aria-label="커뮤니티 분류" data-i18n-aria-label="community.categoriesLabel">
-          <strong data-i18n="community.categoriesLabel">커뮤니티 분류</strong>
-          <a href="#community-topics" data-i18n="community.topicsRail">질문과 아이디어</a>
-          <a href="#community-guidelines" data-i18n="community.guidelinesRail">게시 기준</a>
-          <a href="#community-privacy" data-i18n="community.privacyRail">공개 범위</a>
-          <a href="#community-comments" data-i18n="community.commentsRail">댓글</a>
-        </aside>
-
-        <div class="updates-release-list">
-          <article class="release-group" id="community-topics">
-            <header>
-              <time datetime="2026-07-19" data-i18n="community.topicsHeader">Open topics</time>
-              <span data-i18n="updates.releaseLatest">최신</span>
-            </header>
-            <div class="release-entry">
-              <span class="release-badge" data-i18n="community.questionBadge">질문</span>
+          <p class="home-lead" data-i18n="community.lead">First PrizeGames에 관한 질문, 사용 경험, 개선 아이디어를 GitHub Discussions 기반 댓글로 나눠 보세요.</p>
+          <div class="home-actions" aria-label="커뮤니티 액션" data-i18n-aria-label="community.actionsLabel">
+            <a class="button primary" href="#community-comments" data-i18n="community.joinAction">댓글로 이동</a>
+            <a class="button ghost" href="/feedback" data-i18n="community.privateAction">비공개 피드백</a>
+          </div>
+        </header>
+        <dl class="home-facts home-facts-three" aria-label="커뮤니티 요약" data-i18n-aria-label="community.summaryLabel">
+          <div>
+            <dt data-i18n="community.metaAccessLabel">참여 방법</dt>
+            <dd data-i18n="community.metaAccessValue">GitHub account</dd>
+          </div>
+          <div>
+            <dt data-i18n="community.metaChannelLabel">채널</dt>
+            <dd data-i18n="community.metaChannelValue">GitHub Discussions</dd>
+          </div>
+          <div>
+            <dt data-i18n="community.metaVisibilityLabel">공개 범위</dt>
+            <dd data-i18n="community.metaVisibilityValue">Public</dd>
+          </div>
+        </dl>
+        <section class="home-split" id="community-topics" aria-labelledby="community-topics-title">
+          <div class="home-split-copy">
+            <h2 id="community-topics-title" data-i18n="community.topicsHeader">Open topics</h2>
+          </div>
+          <ul class="home-points home-points-tagged">
+            <li>
+              <span data-i18n="community.questionBadge">질문</span>
               <div>
-                <h2 data-i18n="community.questionTitle">사이트에 관한 질문</h2>
+                <strong data-i18n="community.questionTitle">사이트에 관한 질문</strong>
                 <p data-i18n="community.questionBody">기능의 목적, 페이지 이용 방법, 공개된 계획에 대해 다른 방문자와 이야기할 수 있습니다.</p>
               </div>
-            </div>
-            <div class="release-entry">
-              <span class="release-badge" data-i18n="community.ideaBadge">아이디어</span>
+            </li>
+            <li>
+              <span data-i18n="community.ideaBadge">아이디어</span>
               <div>
-                <h2 data-i18n="community.ideaTitle">함께 다듬을 개선 아이디어</h2>
+                <strong data-i18n="community.ideaTitle">함께 다듬을 개선 아이디어</strong>
                 <p data-i18n="community.ideaBody">배경과 기대하는 결과를 간단히 적어 주시면 다른 분들이 의견과 반응을 더할 수 있습니다.</p>
               </div>
-            </div>
-          </article>
-
-          <article class="release-group" id="community-guidelines">
-            <header>
-              <time datetime="2026-07-19" data-i18n="community.guidelinesHeader">Posting guide</time>
-            </header>
-            <div class="release-entry">
-              <span class="release-badge" data-i18n="community.contextBadge">맥락</span>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" id="community-guidelines" aria-labelledby="community-guidelines-title">
+          <div class="home-split-copy">
+            <h2 id="community-guidelines-title" data-i18n="community.guidelinesHeader">Posting guide</h2>
+          </div>
+          <ul class="home-points home-points-tagged">
+            <li>
+              <span data-i18n="community.contextBadge">맥락</span>
               <div>
-                <h2 data-i18n="community.contextTitle">제목과 배경은 구체적으로</h2>
+                <strong data-i18n="community.contextTitle">제목과 배경은 구체적으로</strong>
                 <p data-i18n="community.contextBody">관련 페이지와 궁금한 점을 함께 적으면 같은 주제의 대화를 더 쉽게 이어 갈 수 있습니다.</p>
               </div>
-            </div>
-            <div class="release-entry" id="community-privacy">
-              <span class="release-badge" data-i18n="community.publicBadge">공개</span>
+            </li>
+            <li id="community-privacy">
+              <span data-i18n="community.publicBadge">공개</span>
               <div>
-                <h2 data-i18n="community.publicTitle">게시물과 GitHub 프로필은 공개됩니다.</h2>
+                <strong data-i18n="community.publicTitle">게시물과 GitHub 프로필은 공개됩니다.</strong>
                 <p data-i18n="community.publicBody">이메일, 전화번호, 결제 정보, 계정 삭제 요청처럼 공개되어서는 안 되는 내용은 피드백 양식으로 보내 주세요.</p>
               </div>
-            </div>
-          </article>
-
-          <article class="release-group" id="community-moderation">
-            <header>
-              <time datetime="2026-07-19" data-i18n="community.moderationHeader">Community care</time>
-            </header>
-            <div class="release-entry">
-              <span class="release-badge" data-i18n="community.respectBadge">존중</span>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" id="community-moderation" aria-labelledby="community-moderation-title">
+          <div class="home-split-copy">
+            <h2 id="community-moderation-title" data-i18n="community.moderationHeader">Community care</h2>
+          </div>
+          <ul class="home-points home-points-tagged">
+            <li>
+              <span data-i18n="community.respectBadge">존중</span>
               <div>
-                <h2 data-i18n="community.respectTitle">주제와 사람을 존중해 주세요.</h2>
+                <strong data-i18n="community.respectTitle">주제와 사람을 존중해 주세요.</strong>
                 <p data-i18n="community.respectBody">반복 게시, 개인정보 노출, 공격적인 표현은 정리되거나 GitHub에서 조치될 수 있습니다.</p>
               </div>
-            </div>
-            <div class="release-entry">
-              <span class="release-badge" data-i18n="community.privateBadge">비공개</span>
+            </li>
+            <li>
+              <span data-i18n="community.privateBadge">비공개</span>
               <div>
-                <h2 data-i18n="community.privateTitle">비공개 지원은 피드백으로 받습니다.</h2>
+                <strong data-i18n="community.privateTitle">비공개 지원은 피드백으로 받습니다.</strong>
                 <p data-i18n="community.privateBody">개인정보 요청이나 공개하기 어려운 오류 제보는 Google Forms를 이용해 주세요.</p>
               </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="updates-help-band logboard-help-band" aria-label="비공개 피드백 안내" data-i18n-aria-label="community.privateBandLabel">
-        <div>
-          <h2 data-i18n="community.privateBandTitle">공개되면 안 되는 내용인가요?</h2>
+            </li>
+          </ul>
+        </section>
+        <section class="home-block home-support" aria-labelledby="community-support-1-title">
+          <h2 class="home-block-title" id="community-support-1-title" data-i18n="community.privateBandTitle">공개되면 안 되는 내용인가요?</h2>
           <p data-i18n="community.privateBandBody">계정, 연락처, 개인정보 관련 요청은 Community 대신 비공개 피드백 양식을 이용해 주세요.</p>
-        </div>
-        <a class="updates-action-link" href="/feedback">
-          <span data-i18n="community.privateAction">비공개 피드백</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
-        </a>
-      </section>
-
-      <section class="feedback-community" id="community-comments" aria-labelledby="community-comments-title" data-giscus-section>
-        <header class="feedback-community-header">
-          <div class="feedback-community-copy">
-            <p class="eyebrow" data-i18n="community.commentsEyebrow">토론</p>
-            <h2 id="community-comments-title" data-i18n="community.commentsTitle">공개 토론</h2>
-            <p data-i18n="community.commentsBody">
-              사이트에 관한 질문과 아이디어를 공개적으로 나눌 수 있습니다. 댓글을 작성하려면 GitHub 계정으로 Giscus에 로그인해 주세요.
-            </p>
+          <div class="home-support-links">
+            <a href="/feedback"><span data-i18n="community.privateAction">비공개 피드백</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
           </div>
-          <a
-            class="updates-action-link"
-            href="https://github.com/crokxtoa119/our-community/discussions"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span data-i18n="community.openGitHub">GitHub에서 열기</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M9 7h8v8" /></svg>
-          </a>
-        </header>
-
-        <div class="feedback-community-notice" role="note">
-          <strong data-i18n="community.noticeTitle">게시 전 확인</strong>
-          <p data-i18n="community.noticeBody">
-            댓글과 GitHub 프로필은 공개됩니다. 이메일, 전화번호, 결제 정보처럼 공개되어서는 안 되는 내용은 Google Forms로 보내 주세요.
-          </p>
-        </div>
-
-        <div class="giscus-shell">
-          <script src="https://giscus.app/client.js"
-                  data-repo="crokxtoa119/our-community"
-                  data-repo-id="R_kgDOTc4yFw"
-                  data-category="Announcements"
-                  data-category-id="DIC_kwDOTc4yF84DBfp-"
-                  data-mapping="pathname"
-                  data-strict="1"
-                  data-reactions-enabled="1"
-                  data-emit-metadata="0"
-                  data-input-position="top"
-                  data-theme="preferred_color_scheme"
-                  data-lang="en"
-                  data-loading="lazy"
-                  crossorigin="anonymous"
-                  async>
-          </script>
-          <noscript>
+        </section>
+        <section class="home-split community-comments" id="community-comments" aria-labelledby="community-comments-title" data-giscus-section>
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="community.commentsEyebrow">토론</p>
+            <h2 id="community-comments-title" data-i18n="community.commentsTitle">공개 토론</h2>
+            <p data-i18n="community.commentsBody">사이트에 관한 질문과 아이디어를 공개적으로 나눌 수 있습니다. 댓글을 작성하려면 GitHub 계정으로 Giscus에 로그인해 주세요.</p>
+            <div class="home-support-links">
+              <a href="https://github.com/crokxtoa119/our-community/discussions" target="_blank" rel="noopener noreferrer"><span data-i18n="community.openGitHub">GitHub에서 열기</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+            </div>
+          </div>
+          <div class="community-thread">
+            <div class="community-notice" role="note">
+              <strong data-i18n="community.noticeTitle">게시 전 확인</strong>
+              <p data-i18n="community.noticeBody">댓글과 GitHub 프로필은 공개됩니다. 이메일, 전화번호, 결제 정보처럼 공개되어서는 안 되는 내용은 Google Forms로 보내 주세요.</p>
+            </div>
+            <div class="giscus-shell">
+            <script src="https://giscus.app/client.js"
+                    data-repo="crokxtoa119/our-community"
+                    data-repo-id="R_kgDOTc4yFw"
+                    data-category="Announcements"
+                    data-category-id="DIC_kwDOTc4yF84DBfp-"
+                    data-mapping="pathname"
+                    data-strict="1"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="top"
+                    data-theme="preferred_color_scheme"
+                    data-lang="en"
+                    data-loading="lazy"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+            <noscript>
             <p class="giscus-noscript">
-              댓글을 보려면 JavaScript를 켜거나
-              <a href="https://github.com/crokxtoa119/our-community/discussions">GitHub Discussions를 여세요.</a>
+            댓글을 보려면 JavaScript를 켜거나
+            <a href="https://github.com/crokxtoa119/our-community/discussions">GitHub Discussions를 여세요.</a>
             </p>
-          </noscript>
-        </div>
-      </section>
-
+            </noscript>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
     <!--@include scripts-->
   </body>

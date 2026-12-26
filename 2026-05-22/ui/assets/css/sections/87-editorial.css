@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -187,7 +187,7 @@ html:root[data-theme] body main.shell .home-support-links {
   gap: var(--space-2);
 }
 
-html:root[data-theme] body main.shell .home-support-links a {
+html:root[data-theme] body main.shell .home-support-links :is(a, button) {
   padding-inline: var(--space-4);
   border: 1px solid var(--color-line-strong);
   background: transparent;
@@ -195,8 +195,13 @@ html:root[data-theme] body main.shell .home-support-links a {
   text-decoration: none;
 }
 
-html:root[data-theme] body main.shell .home-support-links a:hover {
+html:root[data-theme] body main.shell .home-support-links :is(a, button):hover {
   background: var(--color-hover);
+}
+
+html:root[data-theme] body main.shell .home-support-links button {
+  font-family: inherit;
+  cursor: pointer;
 }
 
 html:root[data-theme] body main.shell .home-support-links svg {
@@ -419,6 +424,58 @@ html:root[data-theme] body main.shell .faq-topics ol {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     column-gap: var(--space-5);
   }
+}
+
+/* Three facts instead of four. */
+html:root[data-theme] body main.shell .home-facts.home-facts-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Points with a word in front instead of a number. */
+html:root[data-theme] body main.shell .home-points-tagged > li > span {
+  width: 88px;
+  line-height: var(--leading-normal);
+}
+
+html:root[data-theme] body main.shell .home-split-copy > .home-support-links {
+  margin-top: var(--space-5);
+}
+
+/* ---- Community ---- */
+
+html:root[data-theme] body main.shell .community-thread {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .community-notice {
+  display: grid;
+  gap: var(--space-1);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .community-notice strong {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .community-notice p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .community-thread .giscus-shell {
+  min-height: 220px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 
 /* ---- Portal ---- */
@@ -852,6 +909,19 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
 }
 
 @media (max-width: 760px) {
+  html:root[data-theme] body main.shell .home-facts.home-facts-three {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .home-points-tagged > li {
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  html:root[data-theme] body main.shell .home-points-tagged > li > span {
+    width: auto;
+  }
+
   html:root[data-theme] body main.shell .home-editorial {
     gap: var(--space-10);
     padding-top: var(--space-6);

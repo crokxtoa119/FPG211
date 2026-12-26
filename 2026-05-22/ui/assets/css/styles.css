@@ -3188,66 +3188,6 @@ h2 {
   line-height: 1.65;
 }
 
-.feedback-community {
-  display: grid;
-  gap: 18px;
-  padding-top: clamp(24px, 4vw, 38px);
-  border-top: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
-}
-
-.feedback-community-header {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.feedback-community-copy {
-  max-width: 760px;
-}
-
-.feedback-community-copy .eyebrow {
-  margin: 0 0 8px;
-}
-
-.feedback-community-copy h2 {
-  color: var(--ink);
-  font-size: clamp(24px, 3vw, 36px);
-  line-height: 1.12;
-}
-
-.feedback-community-copy > p:last-child {
-  margin: 10px 0 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.65;
-}
-
-.feedback-community-header .updates-action-link {
-  flex: 0 0 auto;
-}
-
-.feedback-community-notice {
-  display: grid;
-  grid-template-columns: minmax(120px, 160px) minmax(0, 1fr);
-  gap: 20px;
-  padding: 14px 0;
-  border-top: 1px solid color-mix(in srgb, var(--line) 64%, transparent);
-  border-bottom: 1px solid color-mix(in srgb, var(--line) 64%, transparent);
-}
-
-.feedback-community-notice strong {
-  color: var(--ink);
-  font-size: 13px;
-}
-
-.feedback-community-notice p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.6;
-}
-
 .giscus-shell {
   min-height: 220px;
   padding: clamp(12px, 2vw, 20px);
@@ -5061,12 +5001,6 @@ h2 {
   display: grid;
 }
 
-.logboard-action-button {
-  appearance: none;
-  font: inherit;
-  cursor: pointer;
-}
-
 .feedback-page .updates-hero-copy p {
   max-width: 620px;
 }
@@ -5075,18 +5009,7 @@ h2 {
   justify-content: flex-start;
 }
 
-.logboard-help-band .updates-action-link,
-.logboard-help-band .logboard-action-button {
-  flex: 0 0 auto;
-}
-
 @media (max-width: 900px) {
-
-  .logboard-hero,
-  .logboard-meta,
-  .logboard-board {
-    grid-template-columns: 1fr;
-  }
 
   .accessibility-standard-actions {
     flex-direction: column;
@@ -5094,28 +5017,6 @@ h2 {
 
   .accessibility-standard-actions a {
     width: fit-content;
-  }
-}
-
-@media (max-width: 560px) {
-
-  .logboard-help-band .updates-action-link,
-  .logboard-help-band .logboard-action-button {
-    width: 100%;
-  }
-
-  .feedback-community-header {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .feedback-community-header .updates-action-link {
-    width: 100%;
-  }
-
-  .feedback-community-notice {
-    grid-template-columns: 1fr;
-    gap: 6px;
   }
 }
 
@@ -15054,7 +14955,7 @@ html:root[data-nav-layout="sidebar"][data-theme="light"] body .topbar :is(.nav-l
 html:root[data-theme] body main.shell :is(
   .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
   .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
-  .creator-resource-links > a, .terms-related-links > a, .home-support-links a
+  .creator-resource-links > a, .terms-related-links > a, .home-support-links a, .home-support-links button
 ),
 html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
   .button, .cache-confirm-button, .share-socials button, .user-profile-mini-button,
@@ -15183,7 +15084,7 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
 
 /* ---- 87-editorial.css ---- */
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -15371,7 +15272,7 @@ html:root[data-theme] body main.shell .home-support-links {
   gap: var(--space-2);
 }
 
-html:root[data-theme] body main.shell .home-support-links a {
+html:root[data-theme] body main.shell .home-support-links :is(a, button) {
   padding-inline: var(--space-4);
   border: 1px solid var(--color-line-strong);
   background: transparent;
@@ -15379,8 +15280,13 @@ html:root[data-theme] body main.shell .home-support-links a {
   text-decoration: none;
 }
 
-html:root[data-theme] body main.shell .home-support-links a:hover {
+html:root[data-theme] body main.shell .home-support-links :is(a, button):hover {
   background: var(--color-hover);
+}
+
+html:root[data-theme] body main.shell .home-support-links button {
+  font-family: inherit;
+  cursor: pointer;
 }
 
 html:root[data-theme] body main.shell .home-support-links svg {
@@ -15603,6 +15509,58 @@ html:root[data-theme] body main.shell .faq-topics ol {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     column-gap: var(--space-5);
   }
+}
+
+/* Three facts instead of four. */
+html:root[data-theme] body main.shell .home-facts.home-facts-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Points with a word in front instead of a number. */
+html:root[data-theme] body main.shell .home-points-tagged > li > span {
+  width: 88px;
+  line-height: var(--leading-normal);
+}
+
+html:root[data-theme] body main.shell .home-split-copy > .home-support-links {
+  margin-top: var(--space-5);
+}
+
+/* ---- Community ---- */
+
+html:root[data-theme] body main.shell .community-thread {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .community-notice {
+  display: grid;
+  gap: var(--space-1);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .community-notice strong {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .community-notice p {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .community-thread .giscus-shell {
+  min-height: 220px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
 }
 
 /* ---- Portal ---- */
@@ -16036,6 +15994,19 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
 }
 
 @media (max-width: 760px) {
+  html:root[data-theme] body main.shell .home-facts.home-facts-three {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root[data-theme] body main.shell .home-points-tagged > li {
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  html:root[data-theme] body main.shell .home-points-tagged > li > span {
+    width: auto;
+  }
+
   html:root[data-theme] body main.shell .home-editorial {
     gap: var(--space-10);
     padding-top: var(--space-6);
