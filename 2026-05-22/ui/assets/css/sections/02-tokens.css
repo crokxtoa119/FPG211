@@ -97,6 +97,43 @@
   --color-link: #0060df;
 }
 
+/* Display assistance (Settings > Accessibility). Two levels: body text and
+   controls grow, and secondary text gets closer to the main text colour.
+   Headings keep their size. */
+:root[data-kid-mode="soft"] {
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-base: 15px;
+  --text-md: 17px;
+  --text-lg: 19px;
+  --text-xl: 21px;
+  --size-control: 44px;
+  --color-muted: #b8b8b8;
+  --color-line: rgba(255, 255, 255, 0.14);
+}
+
+:root[data-kid-mode="strong"] {
+  --text-xs: 14px;
+  --text-sm: 15px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 20px;
+  --text-xl: 22px;
+  --size-control: 48px;
+  --color-muted: #cfcfcf;
+  --color-line: rgba(255, 255, 255, 0.2);
+}
+
+:root[data-theme="light"][data-kid-mode="soft"] {
+  --color-muted: #525252;
+  --color-line: rgba(0, 0, 0, 0.14);
+}
+
+:root[data-theme="light"][data-kid-mode="strong"] {
+  --color-muted: #3d3d3d;
+  --color-line: rgba(0, 0, 0, 0.2);
+}
+
 @media (max-width: 760px) {
   :root {
     --heading-section: var(--text-2xl);

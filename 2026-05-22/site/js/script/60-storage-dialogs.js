@@ -48,7 +48,7 @@ const clearSiteCache = () => {
   setKidMode("off");
 
   settingToggles.forEach((button) => {
-    const defaultOn = button.dataset.toggleKey === "kid-mode" ? false : button.classList.contains("is-on");
+    const defaultOn = button.classList.contains("is-on");
     localStorage.setItem(`profile-setting-${button.dataset.toggleKey}`, String(defaultOn));
     updateSettingToggle(button, defaultOn);
   });

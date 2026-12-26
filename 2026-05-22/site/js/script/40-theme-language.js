@@ -103,11 +103,7 @@ const setLanguage = (language) => {
   setTheme(document.documentElement.dataset.themePreference || getInitialTheme());
   setKidMode(document.documentElement.dataset.kidMode || "off");
   settingToggles.forEach((button) => {
-    // The display-assistance switch mirrors the stored mode, not its (possibly not yet synced) class.
-    const isOn = button.dataset.toggleKey === "kid-mode"
-      ? document.documentElement.dataset.kidMode !== "off"
-      : button.classList.contains("is-on");
-    updateSettingToggle(button, isOn);
+    updateSettingToggle(button, button.classList.contains("is-on"));
   });
   updateCookiePreferenceControls(getCookiePreferences().preferences);
   updateStorageEstimate();
@@ -118,7 +114,6 @@ const setLanguage = (language) => {
 
 const getToggleLabelKey = (key, isOn) => {
   const labels = {
-    "kid-mode": isOn ? "settings.kidModeOn" : "settings.kidModeOff",
     "keyboard-shortcuts": isOn ? "settings.keyboardShortcutsOn" : "settings.keyboardShortcutsOff",
     "custom-context-menu": isOn ? "settings.contextMenuOn" : "settings.contextMenuOff",
   };
@@ -130,10 +125,6 @@ const updateSettingToggle = (button, isOn) => {
   button.classList.toggle("is-on", isOn);
   button.setAttribute("aria-pressed", String(isOn));
 
-  if (button.dataset.toggleKey === "kid-mode") {
-    setKidMode(isOn ? "strong" : "off");
-  }
-
   const labelKey = getToggleLabelKey(button.dataset.toggleKey, isOn);
   if (labelKey) button.setAttribute("aria-label", translate(labelKey));
 
@@ -144,9 +135,7 @@ const setupSettingToggles = () => {
   settingToggles.forEach((button) => {
     const storageKey = `profile-setting-${button.dataset.toggleKey}`;
     const savedValue = localStorage.getItem(storageKey);
-    let isOn = normalizeBooleanSetting(savedValue, button.classList.contains("is-on"));
-    // setKidMode stores the mode name ("strong"/"soft") under the same key; treat it as on.
-    if (button.dataset.toggleKey === "kid-mode" && ["strong", "soft"].includes(savedValue)) isOn = true;
+    const isOn = normalizeBooleanSetting(savedValue, button.classList.contains("is-on"));
 
     updateSettingToggle(button, isOn);
     localStorage.setItem(storageKey, String(isOn));
@@ -155,9 +144,6 @@ const setupSettingToggles = () => {
       let nextValue = !button.classList.contains("is-on");
 
       localStorage.setItem(storageKey, String(nextValue));
-      if (button.dataset.toggleKey === "kid-mode") {
-        setKidMode(nextValue ? "strong" : "off");
-      }
       updateSettingToggle(button, nextValue);
       showCopyToast("settings.saved");
     });
@@ -267,4 +253,18 @@ const setKidMode = (mode) => {
 
   document.documentElement.dataset.kidMode = resolvedMode;
   localStorage.setItem("profile-setting-kid-mode", resolvedMode);
+  kidModeChoices.forEach((button) => {
+    const isActive = button.dataset.kidModeChoice === resolvedMode;
+    button.classList.toggle("is-active", isActive);
+    button.setAttribute("aria-selected", String(isActive));
+  });
+};
+
+const setupKidModeChoices = () => {
+  kidModeChoices.forEach((button) => {
+    button.addEventListener("click", () => {
+      setKidMode(button.dataset.kidModeChoice);
+      showCopyToast("settings.saved");
+    });
+  });
 };
