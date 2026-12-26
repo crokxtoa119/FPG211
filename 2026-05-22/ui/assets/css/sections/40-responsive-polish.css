@@ -2420,11 +2420,6 @@ main.shell .eyebrow {
 
 /* Live status monitor */
 
-.status-live-hero > div:first-child {
-  justify-items: start;
-  gap: 18px;
-}
-
 .status-check-button {
   min-width: 116px;
 }
@@ -2455,14 +2450,6 @@ main.shell .eyebrow {
   min-height: 0;
 }
 
-.status-overall-heading,
-.status-item-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
 .status-live-label {
   display: inline-flex;
   align-items: center;
@@ -2485,39 +2472,6 @@ main.shell .eyebrow {
   min-width: 0;
   margin: 0;
   overflow-wrap: anywhere;
-}
-
-.status-overall-meta {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  margin: 8px 0 0;
-  overflow: hidden;
-}
-
-.status-overall-meta div {
-  display: grid;
-  gap: 5px;
-  min-width: 0;
-  padding: 13px 14px;
-}
-
-.status-overall-meta dt,
-.status-overall-meta dd {
-  margin: 0;
-}
-
-.status-overall-meta dt {
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.status-overall-meta dd {
-  color: var(--ink);
-  font-size: 14px;
-  font-variant-numeric: tabular-nums;
-  font-weight: 650;
 }
 
 .status-list {
@@ -2543,20 +2497,6 @@ main.shell .eyebrow {
   align-content: start;
   gap: 10px;
   min-width: 0;
-}
-
-.status-item-heading strong {
-  font-size: 20px;
-}
-
-.status-item-heading [data-status-label] {
-  flex: 0 0 auto;
-  max-width: 48%;
-  color: var(--status-tone);
-  font-size: 12px;
-  font-weight: 650;
-  overflow-wrap: anywhere;
-  text-align: right;
 }
 
 .status-list [data-status-detail] {
@@ -2590,16 +2530,6 @@ main.shell .eyebrow {
   .status-list article {
     min-height: 0;
     padding: 18px;
-  }
-}
-
-@media (max-width: 420px) {
-  .status-overall-meta {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .status-item-heading {
-    align-items: flex-start;
   }
 }
 
