@@ -161,32 +161,6 @@ html[data-theme] body .doc-toc a.is-current {
 }
 
 /* FAQ: topic entries keep their number and short description */
-html[data-theme] body .faq-toc a {
-  display: grid;
-  grid-template-columns: 26px minmax(0, 1fr);
-  column-gap: 4px;
-  min-height: 0;
-  padding: 9px 0 9px 14px;
-}
-
-html[data-theme] body .faq-toc a span {
-  grid-row: 1 / span 2;
-  color: var(--muted);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.7;
-}
-
-html[data-theme] body .faq-toc a strong {
-  color: inherit;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-html[data-theme] body .faq-toc a small {
-  color: var(--muted);
-  font-size: 12px;
-}
 
 html[data-theme] body .doc-body {
   min-width: 0;
@@ -353,52 +327,6 @@ html[data-theme] body .doc-body .terms-related-links {
 }
 
 /* FAQ: heading above its questions instead of beside them */
-html[data-theme] body .doc-body .faq-section {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 24px;
-  padding: 0 0 56px;
-  margin: 0 0 56px;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-}
-
-html[data-theme] body .doc-body .faq-section .faq-list {
-  margin-bottom: 0;
-  padding-bottom: 0;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading {
-  position: static;
-  display: grid;
-  gap: 10px;
-  max-width: none;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading h2 {
-  margin: 0;
-  font-size: clamp(24px, 2.6vw, 32px);
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  line-height: 1.25;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading p:not(.eyebrow) {
-  margin: 0;
-  max-width: 640px;
-  color: var(--muted);
-}
-
-html[data-theme] body .doc-body .faq-feedback-strip {
-  margin: 0;
-  padding: 0 0 24px;
-  border: 0;
-}
-
-html[data-theme] body .doc-body .faq-feedback-strip h2 {
-  font-size: clamp(24px, 2.6vw, 32px);
-  line-height: 1.25;
-}
 
 @media (max-width: 960px) {
   html[data-theme] body .doc-layout {
@@ -412,19 +340,14 @@ html[data-theme] body .doc-body .faq-feedback-strip h2 {
     overflow: visible;
   }
 
-  html[data-theme] body .doc-toc ol,
-  html[data-theme] body .faq-toc {
+  html[data-theme] body .doc-toc ol {
     display: flex;
     gap: 8px;
     overflow-x: auto;
     scrollbar-width: none;
   }
 
-  html[data-theme] body .faq-toc { flex-wrap: nowrap; }
-  html[data-theme] body .faq-toc .doc-toc-title { display: none; }
-
-  html[data-theme] body .doc-toc a,
-  html[data-theme] body .faq-toc a {
+  html[data-theme] body .doc-toc a {
     display: block;
     flex: none;
     padding: 8px 14px;
@@ -432,9 +355,6 @@ html[data-theme] body .doc-body .faq-feedback-strip h2 {
     border-radius: 999px;
     white-space: nowrap;
   }
-
-  html[data-theme] body .faq-toc a span,
-  html[data-theme] body .faq-toc a small { display: none; }
 
   html[data-theme] body .doc-toc a.is-current { border-color: var(--brand); }
 

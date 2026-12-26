@@ -1635,13 +1635,6 @@ summary {
   box-shadow: none;
 }
 
-@supports (content-visibility: auto) {
-  .faq-section {
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 720px;
-  }
-}
-
 .eyebrow {
   margin: 0 0 10px;
   letter-spacing: 0;
@@ -2848,323 +2841,8 @@ h2 {
 }
 
 /* ---- 20-pages-components.css ---- */
-.faq-list details {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--card-bg);
-  transition: border-color 120ms ease, background 120ms ease;
-}
-
-.faq-list summary {
-  position: relative;
-  min-height: 64px;
-  padding: 20px 58px 20px 22px;
-  color: var(--ink);
-  cursor: pointer;
-  font-weight: 700;
-  line-height: 1.35;
-  list-style: none;
-  outline: none;
-  -webkit-tap-highlight-color: transparent;
-  -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-
-.faq-list summary:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
-  outline-offset: 3px;
-}
-
-.faq-list summary::-webkit-details-marker {
-  display: none;
-}
-
-.faq-list summary::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: 22px;
-  width: 22px;
-  height: 22px;
-  border: 1px solid color-mix(in srgb, var(--accent) 46%, var(--line));
-  border-radius: 999px;
-  background: linear-gradient(var(--accent), var(--accent)) center / 10px 2px no-repeat,
-    linear-gradient(var(--accent), var(--accent)) center / 2px 10px no-repeat;
-  transform: translateY(-50%);
-  transition: background-size 160ms ease, transform 160ms ease;
-}
-
-.faq-list details[open] summary::after {
-  transform: translateY(-50%) rotate(180deg);
-}
-
 .faq-page .button {
   text-transform: none;
-}
-
-.faq-archive-hero {
-  display: grid;
-}
-
-.faq-archive-copy {
-  min-width: 0;
-}
-
-.faq-archive-hero,
-.faq-archive-copy,
-.faq-archive-media,
-.faq-ledger,
-.faq-page .faq-section,
-.faq-page .faq-list {
-  max-width: 100%;
-}
-
-.faq-archive-copy h1 {
-  overflow-wrap: normal;
-  word-break: keep-all;
-}
-
-.faq-archive-lead {
-  overflow-wrap: break-word;
-}
-
-.faq-archive-media {
-  position: relative;
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-}
-
-.faq-archive-media img {
-  display: block;
-  width: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.faq-archive-media figcaption {
-  position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: 18px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px 18px;
-  min-height: 58px;
-  padding: 14px 16px;
-  border: 1px solid rgba(245, 241, 231, 0.18);
-  border-radius: 12px;
-  color: #fffaf0;
-  backdrop-filter: blur(18px);
-}
-
-.faq-archive-media span,
-.faq-ledger span,
-.faq-section .eyebrow,
-.faq-section-kicker {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-.faq-archive-media strong {
-  min-width: 0;
-  font-size: 14px;
-  line-height: 1.3;
-  text-align: right;
-  overflow-wrap: anywhere;
-}
-
-.faq-ledger {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.faq-ledger div {
-  display: grid;
-  gap: 10px;
-  border-right: 1px solid var(--line);
-}
-
-.faq-ledger div:last-child {
-  border-right: 0;
-}
-
-.faq-feedback-link:focus-visible {
-  outline: 2px solid color-mix(in srgb, #6ab7a6 66%, transparent);
-  outline-offset: 4px;
-}
-
-.faq-page .faq-section > .section-heading {
-  top: 98px;
-  align-self: start;
-  min-width: 0;
-  margin-bottom: 0;
-}
-
-.faq-page .faq-section .eyebrow {
-  margin: 0;
-}
-
-.faq-page .faq-section > .section-heading h2 {
-  overflow-wrap: normal;
-  word-break: normal;
-}
-
-.faq-page .faq-section > .section-heading p:not(.eyebrow) {
-  font-size: 15px;
-  line-height: 1.72;
-}
-
-.faq-page .faq-list {
-  display: grid;
-  gap: 0;
-  min-width: 0;
-  border-top: 1px solid var(--line);
-}
-
-.faq-page .faq-list details {
-  overflow: hidden;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  border-radius: 0;
-  background: transparent;
-  transition: background 120ms ease, border-color 120ms ease;
-}
-
-.faq-page .faq-list summary {
-  min-height: 76px;
-  padding: 24px 58px 24px 0;
-  color: #f5f1e7;
-  cursor: pointer;
-  font-size: clamp(17px, 1.6vw, 21px);
-  font-weight: 700;
-  line-height: 1.35;
-  list-style: none;
-  outline: none;
-}
-
-.faq-page .faq-list summary:focus-visible {
-  outline: 2px solid color-mix(in srgb, #6ab7a6 58%, transparent);
-  outline-offset: 3px;
-}
-
-.faq-page .faq-list summary::after {
-  right: 6px;
-  width: 30px;
-  height: 30px;
-}
-
-.faq-page .faq-list p {
-  max-width: 760px;
-  margin: 0;
-  padding: 0 58px 26px 0;
-  color: rgba(245, 241, 231, 0.68);
-  font-size: 15px;
-  line-height: 1.76;
-}
-
-.faq-feedback-strip {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: clamp(24px, 5vw, 68px);
-  align-items: end;
-}
-
-.faq-feedback-strip > div {
-  display: grid;
-  gap: 16px;
-  min-width: 0;
-}
-
-.faq-section-kicker {
-  margin: 0;
-}
-
-.faq-feedback-strip p:not(.faq-section-kicker) {
-  max-width: 620px;
-  margin: 0;
-  font-size: 15px;
-  line-height: 1.72;
-}
-
-.faq-feedback-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 54px;
-  padding: 0 22px;
-  border-radius: 12px;
-  font-size: 12px;
-  font-weight: 700;
-  text-decoration: none;
-  text-transform: none;
-}
-
-.faq-feedback-link svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 2;
-}
-
-html[lang="ko"] .faq-archive-copy h1 {
-  max-width: 860px;
-  font-size: clamp(58px, 6.9vw, 102px);
-  line-height: 1;
-}
-
-html[lang="ko"] .faq-page .faq-section > .section-heading h2,
-html[lang="ko"] .faq-feedback-strip h2 {
-  font-size: clamp(34px, 4.8vw, 66px);
-  line-height: 1.06;
-  word-break: keep-all;
-}
-
-@media (max-width: 1180px) {
-
-  .faq-archive-media {
-    width: min(100%, 720px);
-  }
-}
-
-@media (max-width: 900px) {
-
-  html[lang="ko"] .faq-archive-copy h1 {
-    max-width: 11ch;
-    font-size: clamp(48px, 12vw, 72px);
-  }
-
-  .faq-archive-media img {
-    height: clamp(360px, 86vw, 560px);
-  }
-
-  .faq-ledger {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .faq-ledger div:nth-child(2n) {
-    border-right: 0;
-  }
-
-  .faq-ledger div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
-  }
-
-  .faq-feedback-strip {
-    grid-template-columns: 1fr;
-    align-items: start;
-  }
 }
 
 @media (max-width: 560px) {
@@ -3174,80 +2852,8 @@ html[lang="ko"] .faq-feedback-strip h2 {
     margin-inline: auto;
   }
 
-  .faq-archive-actions,
-  .faq-feedback-link {
-    width: 100%;
-  }
-
-  .faq-page .button,
-  .faq-feedback-link {
+  .faq-page .button {
     justify-content: center;
-  }
-
-  .faq-archive-media {
-    width: 100%;
-  }
-
-  .faq-archive-media figcaption {
-    position: static;
-    display: grid;
-    grid-template-columns: 1fr;
-    border-width: 1px 0 0;
-    border-radius: 0;
-  }
-
-  .faq-archive-media strong {
-    text-align: left;
-  }
-
-  .faq-ledger div,
-  .faq-ledger div:nth-child(2n),
-  .faq-ledger div:nth-child(-n + 2) {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .faq-ledger div:last-child {
-    border-bottom: 0;
-  }
-
-  .faq-page .faq-section,
-  .faq-page .faq-section > .section-heading,
-  .faq-page .faq-list,
-  .faq-feedback-strip,
-  .faq-feedback-strip > div {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-  }
-
-  .faq-page .faq-section > .section-heading h2,
-  html[lang="ko"] .faq-page .faq-section > .section-heading h2,
-  .faq-feedback-strip h2,
-  html[lang="ko"] .faq-feedback-strip h2 {
-    overflow-wrap: break-word;
-    word-break: normal;
-  }
-
-  .faq-page .faq-list summary {
-    min-height: 68px;
-    padding: 20px 48px 20px 0;
-    font-size: 16px;
-    overflow-wrap: break-word;
-    white-space: normal;
-  }
-
-  .faq-page .faq-list summary::after {
-    right: 2px;
-    width: 28px;
-    height: 28px;
-  }
-
-  .faq-page .faq-list p {
-    max-width: 100%;
-    padding-right: 0;
-    font-size: 14px;
-    overflow-wrap: break-word;
   }
 }
 
@@ -5545,25 +5151,15 @@ html[lang="ko"] .faq-feedback-strip h2 {
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
 }
 
-[data-theme] .faq-archive-copy h1,
 [data-theme] .policy-hero h1,
 [data-theme] .license-registry-hero h1,
 [data-theme] .terms-hero h1 {
   color: var(--ink);
 }
 
-[data-theme] .faq-archive-lead,
 [data-theme] .policy-lead,
 [data-theme] .license-lead,
 [data-theme] .terms-lead {
-  color: var(--muted);
-}
-
-[data-theme] .faq-ledger strong {
-  color: var(--ink);
-}
-
-[data-theme] .faq-ledger span {
   color: var(--muted);
 }
 
@@ -6261,14 +5857,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
     font-size: 15.5px;
     line-height: 1.72;
   }
-}
-
-@media (max-width: 760px) {
-
-  .faq-section {
-    box-sizing: border-box;
-  }
-
 }
 
 /* Settings console v2 */
@@ -8258,9 +7846,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
 
 
 
-.faq-archive-copy h1,
-.faq-page .faq-section > .section-heading h2,
-.faq-feedback-strip h2,
 .sitemap-copy h1,
 .trust-hero h1 {
   max-width: 780px;
@@ -8269,14 +7854,6 @@ html[lang="ko"] .faq-feedback-strip h2 {
   text-wrap: balance;
 }
 
-html[lang="ko"] .faq-archive-copy h1 {
-  max-width: 820px;
-  font-size: clamp(36px, 6vw, 68px);
-  line-height: 1.12;
-}
-
-.faq-archive-lead,
-.faq-feedback-strip p:not(.faq-section-kicker),
 .sitemap-copy p:not(.eyebrow),
 .trust-hero p:not(.eyebrow),
 .trust-status-card p,
@@ -8285,71 +7862,29 @@ html[lang="ko"] .faq-archive-copy h1 {
   color: var(--muted);
 }
 
-.faq-archive-media img {
-  filter: saturate(0.82) contrast(0.96);
-}
-
-.faq-archive-media figcaption,
 .trust-status-card,
 .security-checklist article,
-.status-list article,
-.faq-ledger div {
+.status-list article {
   border-color: var(--line);
   background: color-mix(in srgb, var(--panel-solid) 86%, transparent);
   box-shadow: none;
 }
 
-.faq-archive-media span,
-.faq-ledger span,
-.faq-section .eyebrow,
-.faq-section-kicker,
 .trust-status-card span,
 .sitemap-copy .eyebrow,
 .trust-hero .eyebrow {
   color: rgba(231, 231, 224, 0.64);
 }
 
-.faq-archive-media strong,
-.faq-ledger strong,
-.faq-page .faq-section > .section-heading h2,
-.faq-page .faq-list summary,
-.faq-feedback-strip h2,
 .security-checklist h2,
 .status-list strong {
   color: var(--ink);
-}
-
-.faq-page .faq-list details[open] {
-  border-color: rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.055);
-}
-
-.faq-page .faq-list summary::after {
-  border-color: rgba(255, 255, 255, 0.2);
-  background: linear-gradient(var(--ink), var(--ink)) center / 12px 2px no-repeat,
-    linear-gradient(var(--ink), var(--ink)) center / 2px 12px no-repeat;
-}
-
-.faq-page .faq-list details[open] summary::after {
-  background: linear-gradient(var(--ink), var(--ink)) center / 12px 2px no-repeat,
-    linear-gradient(var(--ink), var(--ink)) center / 0 0 no-repeat;
-}
-
-.faq-feedback-link:focus-visible {
-  outline-color: rgba(244, 244, 241, 0.68);
 }
 
 
 
 .status-list article > span {
   color: var(--ink);
-}
-
-@media (max-width: 760px) {
-
-  .faq-archive-media img {
-    height: clamp(220px, 58vw, 330px);
-  }
 }
 
 /* Compact modal and button height pass */
@@ -8478,58 +8013,6 @@ html[lang="ko"] .faq-archive-copy h1 {
 
 .faq-page {
   overflow-x: clip;
-}
-
-.faq-archive-hero {
-  grid-template-columns: minmax(0, 1fr);
-  gap: clamp(18px, 3vw, 28px);
-  overflow: hidden;
-}
-
-.faq-archive-copy {
-  gap: clamp(14px, 2vw, 20px);
-}
-
-html[lang="ko"] .faq-archive-copy h1 {
-  max-width: 760px;
-  font-size: clamp(34px, 5.2vw, 62px);
-  line-height: 1.14;
-}
-
-.faq-archive-actions {
-  padding-top: 4px;
-}
-
-.faq-archive-media {
-  display: none;
-}
-
-@media (min-width: 1100px) {
-  .faq-archive-hero {
-    grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
-  }
-
-  .faq-archive-media {
-    display: block;
-  }
-
-  .faq-archive-media img {
-    height: 100%;
-    min-height: 260px;
-    max-height: 340px;
-  }
-}
-
-@media (max-width: 760px) {
-
-  .faq-ledger {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .faq-ledger div,
-  .faq-ledger div:last-child {
-    border-right: 1px solid var(--line);
-  }
 }
 
 /* Corporate board treatment for Bio, About, and Sitemap. */
@@ -11718,14 +11201,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
 
 /* from 20-pages-components.css: 16 rules */
 
-:where(html[data-theme="light"]) .faq-archive-media figcaption {
-  border: 1px solid rgba(16, 16, 16, 0.18);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list p {
-  color: rgba(16, 16, 16, 0.68);
-}
-
 :where(html[data-theme="light"]) .user-profile-head {
   border-bottom: 1px solid rgba(17, 17, 17, 0.1);
 }
@@ -11900,26 +11375,9 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
 }
 }
 
-:where(html[data-theme="light"]) .faq-archive-media span,
-:where(html[data-theme="light"]) .faq-ledger span,
-:where(html[data-theme="light"]) .faq-section .eyebrow,
-:where(html[data-theme="light"]) .faq-section-kicker,
 :where(html[data-theme="light"]) .trust-status-card span,
 :where(html[data-theme="light"]) .trust-hero .eyebrow {
   color: rgba(26, 26, 26, 0.64);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list details[open] {
-  border-color: rgba(0, 0, 0, 0.18);
-  background: rgba(0, 0, 0, 0.055);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list summary::after {
-  border-color: rgba(0, 0, 0, 0.2);
-}
-
-:where(html[data-theme="light"]) .faq-feedback-link:focus-visible {
-  outline-color: rgba(12, 12, 12, 0.68);
 }
 
 :root:where([data-theme="light"]) {
@@ -13185,32 +12643,6 @@ html[data-theme] body .doc-toc a.is-current {
 }
 
 /* FAQ: topic entries keep their number and short description */
-html[data-theme] body .faq-toc a {
-  display: grid;
-  grid-template-columns: 26px minmax(0, 1fr);
-  column-gap: 4px;
-  min-height: 0;
-  padding: 9px 0 9px 14px;
-}
-
-html[data-theme] body .faq-toc a span {
-  grid-row: 1 / span 2;
-  color: var(--muted);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.7;
-}
-
-html[data-theme] body .faq-toc a strong {
-  color: inherit;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-html[data-theme] body .faq-toc a small {
-  color: var(--muted);
-  font-size: 12px;
-}
 
 html[data-theme] body .doc-body {
   min-width: 0;
@@ -13377,52 +12809,6 @@ html[data-theme] body .doc-body .terms-related-links {
 }
 
 /* FAQ: heading above its questions instead of beside them */
-html[data-theme] body .doc-body .faq-section {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 24px;
-  padding: 0 0 56px;
-  margin: 0 0 56px;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-}
-
-html[data-theme] body .doc-body .faq-section .faq-list {
-  margin-bottom: 0;
-  padding-bottom: 0;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading {
-  position: static;
-  display: grid;
-  gap: 10px;
-  max-width: none;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading h2 {
-  margin: 0;
-  font-size: clamp(24px, 2.6vw, 32px);
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  line-height: 1.25;
-}
-
-html[data-theme] body .doc-body .faq-section > .section-heading p:not(.eyebrow) {
-  margin: 0;
-  max-width: 640px;
-  color: var(--muted);
-}
-
-html[data-theme] body .doc-body .faq-feedback-strip {
-  margin: 0;
-  padding: 0 0 24px;
-  border: 0;
-}
-
-html[data-theme] body .doc-body .faq-feedback-strip h2 {
-  font-size: clamp(24px, 2.6vw, 32px);
-  line-height: 1.25;
-}
 
 @media (max-width: 960px) {
   html[data-theme] body .doc-layout {
@@ -13436,19 +12822,14 @@ html[data-theme] body .doc-body .faq-feedback-strip h2 {
     overflow: visible;
   }
 
-  html[data-theme] body .doc-toc ol,
-  html[data-theme] body .faq-toc {
+  html[data-theme] body .doc-toc ol {
     display: flex;
     gap: 8px;
     overflow-x: auto;
     scrollbar-width: none;
   }
 
-  html[data-theme] body .faq-toc { flex-wrap: nowrap; }
-  html[data-theme] body .faq-toc .doc-toc-title { display: none; }
-
-  html[data-theme] body .doc-toc a,
-  html[data-theme] body .faq-toc a {
+  html[data-theme] body .doc-toc a {
     display: block;
     flex: none;
     padding: 8px 14px;
@@ -13456,9 +12837,6 @@ html[data-theme] body .doc-body .faq-feedback-strip h2 {
     border-radius: 999px;
     white-space: nowrap;
   }
-
-  html[data-theme] body .faq-toc a span,
-  html[data-theme] body .faq-toc a small { display: none; }
 
   html[data-theme] body .doc-toc a.is-current { border-color: var(--brand); }
 
@@ -15805,7 +15183,7 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
 
 /* ---- 87-editorial.css ---- */
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -16090,6 +15468,141 @@ html:root[data-theme] body main.shell .home-routes-ruled {
 
 html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(-n + 2) .home-route {
   border-top: 0;
+}
+
+/* Stages or topics: a numbered row of links into the page. */
+html:root[data-theme] body main.shell .home-stages ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-stages a {
+  display: grid;
+  gap: var(--space-1);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-stages a span {
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-stages a strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .home-stages a small {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-stages a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html:root[data-theme] body main.shell .home-stages a.is-current strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Questions: ruled rows that open in place. */
+html:root[data-theme] body main.shell .home-faq {
+  display: grid;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .home-faq details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 0;
+  margin: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  background: none;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-faq details:first-child summary {
+  padding-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::after {
+  content: "+";
+  flex: none;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  font-size: var(--text-xl);
+  font-weight: var(--weight-regular);
+  line-height: 1;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-faq details[open] summary::after {
+  content: "\2212";
+}
+
+html:root[data-theme] body main.shell .home-faq summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html:root[data-theme] body main.shell .home-faq details > p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0 var(--space-8) var(--space-6) 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .faq-topics ol {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+@media (min-width: 1280px) {
+  html:root[data-theme] body main.shell .faq-topics ol {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    column-gap: var(--space-5);
+  }
 }
 
 /* ---- Portal ---- */
@@ -16435,46 +15948,6 @@ html:root[data-theme] body main.shell .home-route-text .home-route-meta {
   font-size: var(--text-sm);
 }
 
-/* The four stages: a numbered row of links into the page. */
-html:root[data-theme] body main.shell .creator-stages ol {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-5) var(--space-8);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-html:root[data-theme] body main.shell .creator-stages a {
-  display: grid;
-  gap: var(--space-1);
-  color: var(--color-ink);
-  text-decoration: none;
-}
-
-html:root[data-theme] body main.shell .creator-stages a span {
-  font-size: var(--text-sm);
-  font-variant-numeric: tabular-nums;
-  color: var(--color-muted);
-}
-
-html:root[data-theme] body main.shell .creator-stages a strong {
-  font-size: var(--text-lg);
-  font-weight: var(--weight-semibold);
-  letter-spacing: -0.02em;
-}
-
-html:root[data-theme] body main.shell .creator-stages a small {
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
-  color: var(--color-muted);
-}
-
-html:root[data-theme] body main.shell .creator-stages a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 /* A step: a paragraph, then its points as a ruled list. */
 html:root[data-theme] body main.shell .creator-step > p {
   max-width: 46em;
@@ -16608,7 +16081,7 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
     aspect-ratio: 16 / 9;
   }
 
-  html:root[data-theme] body main.shell .creator-stages ol,
+  html:root[data-theme] body main.shell .home-stages ol,
   html:root[data-theme] body main.shell .creator-plans {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--space-5);

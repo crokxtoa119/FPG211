@@ -1633,13 +1633,6 @@ summary {
   box-shadow: none;
 }
 
-@supports (content-visibility: auto) {
-  .faq-section {
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 720px;
-  }
-}
-
 .eyebrow {
   margin: 0 0 10px;
   letter-spacing: 0;

@@ -91,7 +91,7 @@
           : "false";
       })();
     </script>
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-trust1" />
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261022-faq1" />
   </head>
   <body class="faq-body">
     <div class="loading-bar" aria-hidden="true"></div>
@@ -129,236 +129,193 @@
         </div>
       </nav>
 
-      <section class="faq-archive-hero">
-        <div class="faq-archive-copy">
-          <p class="eyebrow" data-i18n="nav.faq">FAQ</p>
+      <div class="home-editorial faq-editorial">
+        <header class="home-intro">
+          <p class="home-kicker" data-i18n="nav.faq">FAQ</p>
           <h1 data-i18n="faq.heroTitle">자주 묻는 질문</h1>
-          <p class="faq-archive-lead" data-i18n="faq.heroLead">
-            EMT 진로, 게임 개발, 연락 방법, 사이트 운영에 관한 답을 주제별로 정리했습니다.
-          </p>
-          <div class="faq-archive-actions">
+          <p class="home-lead" data-i18n="faq.heroLead">EMT 진로, 게임 개발, 연락 방법, 사이트 운영에 관한 답을 주제별로 정리했습니다.</p>
+          <div class="home-actions">
             <a class="button primary" href="#emt-faq" data-i18n="faq.heroCtaEmt">EMT 질문 보기</a>
             <a class="button ghost" href="#site-faq" data-i18n="faq.heroCtaSite">사이트 질문 보기</a>
           </div>
-        </div>
-        <figure class="faq-archive-media">
+        </header>
+        <figure class="home-figure">
           <img src="../assets/faq-knowledge-hero.webp" alt="" width="1800" height="1000" loading="eager" decoding="async" />
           <figcaption>
             <span data-i18n="faq.mediaLabel">아카이브</span>
             <strong data-i18n="faq.mediaValue">Career, craft, site</strong>
           </figcaption>
         </figure>
-      </section>
-
-      <section class="faq-ledger" aria-label="FAQ 요약" data-i18n-aria-label="aria.faqSummary">
-        <div>
-          <span data-i18n="faq.summaryTopics">주제</span>
-          <strong>4</strong>
-        </div>
-        <div>
-          <span data-i18n="faq.summaryAnswers">답변</span>
-          <strong>17</strong>
-        </div>
-        <div>
-          <span data-i18n="faq.summaryFormat">형식</span>
-          <strong data-i18n="faq.summaryFormatValue">빠르게 읽기</strong>
-        </div>
-        <div>
-          <span data-i18n="faq.summaryUpdated">업데이트</span>
-          <strong data-i18n="faq.summaryUpdatedValue">June 3, 2026</strong>
-        </div>
-      </section>
-
-      <div class="doc-layout">
-        <nav class="doc-toc faq-toc" data-doc-toc aria-label="FAQ 주제 이동" data-i18n-aria-label="aria.faqTopics">
-          <p class="doc-toc-title" data-i18n="faq.topicRailKicker">Browse by topic</p>
-          <a href="#emt-faq">
-            <span>01</span>
-            <strong data-i18n="faqTopics.emt">EMT</strong>
-            <small data-i18n="faq.topicEmtBody">EMT를 시작하는 방법</small>
-          </a>
-          <a href="#game-dev-faq">
-            <span>02</span>
-            <strong data-i18n="faqTopics.game">Game development</strong>
-            <small data-i18n="faq.topicGameBody">게임 개발의 첫걸음</small>
-          </a>
-          <a href="#meet-faq">
-            <span>03</span>
-            <strong data-i18n="faqTopics.meet">Contact</strong>
-            <small data-i18n="faq.topicMeetBody">연락하는 방법</small>
-          </a>
-          <a href="#site-faq">
-            <span>04</span>
-            <strong data-i18n="faqTopics.site">Site</strong>
-            <small data-i18n="faq.topicSiteBody">배포와 개인정보</small>
-          </a>
-          <a href="#faq-feedback">
-            <span>05</span>
-            <strong data-i18n="nav.feedback">Feedback</strong>
-            <small data-i18n="faq.topicFeedbackBody">찾는 답이 없을 때</small>
-          </a>
+        <dl class="home-facts" aria-label="FAQ 요약" data-i18n-aria-label="aria.faqSummary">
+          <div>
+            <dt data-i18n="faq.summaryTopics">주제</dt>
+            <dd>4</dd>
+          </div>
+          <div>
+            <dt data-i18n="faq.summaryAnswers">답변</dt>
+            <dd>17</dd>
+          </div>
+          <div>
+            <dt data-i18n="faq.summaryFormat">형식</dt>
+            <dd data-i18n="faq.summaryFormatValue">빠르게 읽기</dd>
+          </div>
+          <div>
+            <dt data-i18n="faq.summaryUpdated">업데이트</dt>
+            <dd data-i18n="faq.summaryUpdatedValue">June 3, 2026</dd>
+          </div>
+        </dl>
+        <nav class="home-split home-stages faq-topics" data-doc-toc aria-label="FAQ 주제 이동" data-i18n-aria-label="aria.faqTopics">
+          <p class="home-kicker" data-i18n="faq.topicRailKicker">Browse by topic</p>
+          <ol>
+            <li>
+              <a href="#emt-faq">
+                <span aria-hidden="true">01</span>
+                <strong data-i18n="faqTopics.emt">EMT</strong>
+                <small data-i18n="faq.topicEmtBody">EMT를 시작하는 방법</small>
+              </a>
+            </li>
+            <li>
+              <a href="#game-dev-faq">
+                <span aria-hidden="true">02</span>
+                <strong data-i18n="faqTopics.game">Game development</strong>
+                <small data-i18n="faq.topicGameBody">게임 개발의 첫걸음</small>
+              </a>
+            </li>
+            <li>
+              <a href="#meet-faq">
+                <span aria-hidden="true">03</span>
+                <strong data-i18n="faqTopics.meet">Contact</strong>
+                <small data-i18n="faq.topicMeetBody">연락하는 방법</small>
+              </a>
+            </li>
+            <li>
+              <a href="#site-faq">
+                <span aria-hidden="true">04</span>
+                <strong data-i18n="faqTopics.site">Site</strong>
+                <small data-i18n="faq.topicSiteBody">배포와 개인정보</small>
+              </a>
+            </li>
+            <li>
+              <a href="#faq-feedback">
+                <span aria-hidden="true">05</span>
+                <strong data-i18n="nav.feedback">Feedback</strong>
+                <small data-i18n="faq.topicFeedbackBody">찾는 답이 없을 때</small>
+              </a>
+            </li>
+          </ol>
         </nav>
-        <div class="doc-body">
-      <section class="faq-section" id="emt-faq" aria-label="미국 응급구조사 FAQ" data-i18n-aria-label="aria.emtFaq">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="careerFaq.eyebrow">FAQ</p>
-          <h2 data-i18n="careerFaq.title">미국에서 EMT가 되는 방법</h2>
-          <p data-i18n="careerFaq.lead">
-            주마다 규정은 다르지만, 일반적으로 EMT 교육을 이수하고 시험에 합격한 뒤 주 면허를 신청합니다.
-          </p>
-        </div>
-        <div class="faq-list">
-          <details open>
-            <summary data-i18n="careerFaq.oneQuestion">1. EMT와 Paramedic은 어떻게 다른가요?</summary>
-            <p data-i18n="careerFaq.oneAnswer">
-              EMT는 기본 응급처치를 담당하는 첫 단계입니다. Paramedic은 더 긴 교육을 거쳐 약물 투여, 심전도 판독, 고급 기도 관리 같은 전문 처치를 수행합니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="careerFaq.twoQuestion">2. 시작하려면 무엇이 필요한가요?</summary>
-            <p data-i18n="careerFaq.twoAnswer">
-              대부분 고등학교 졸업장 또는 GED, CPR/BLS 자격, 신원 조회, 예방접종 기록을 요구합니다. 학교와 주마다 다르므로 지원 전에 꼭 확인하세요.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="careerFaq.threeQuestion">3. EMT가 되기까지의 과정은?</summary>
-            <p data-i18n="careerFaq.threeAnswer">
-              주에서 인정한 EMT 과정을 이수하고 실습을 마친 뒤, NREMT 같은 시험에 응시합니다. 합격 후 근무할 주에 면허를 신청합니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="careerFaq.fourQuestion">4. Paramedic이 되려면 얼마나 걸리나요?</summary>
-            <p data-i18n="careerFaq.fourAnswer">
-              EMT 이후 보통 1~2년의 추가 교육이 필요합니다. 학교에 따라 임상 실습, 구급차 실습, 국가 시험이 포함됩니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="careerFaq.fiveQuestion">5. 면허는 주마다 다른가요?</summary>
-            <p data-i18n="careerFaq.fiveAnswer">
-              그렇습니다. 인증 시험에 합격하더라도 실제로 근무하려면 해당 주의 면허가 필요합니다. 다른 주로 옮길 때는 추가 요건을 확인하세요.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="careerFaq.sixQuestion">6. 무엇을 준비하면 좋을까요?</summary>
-            <p data-i18n="careerFaq.sixAnswer">
-              체력, 소통 능력, 침착함, 팀워크가 중요합니다. 환자 개인정보 보호와 지역 응급의료 규정도 함께 익혀 두면 좋습니다.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="faq-section faq-topic-section" id="game-dev-faq" aria-label="게임 개발자 FAQ" data-i18n-aria-label="aria.gameFaq">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="gameFaq.eyebrow">FAQ</p>
-          <h2 data-i18n="gameFaq.title">게임 개발, 어떻게 시작할까요?</h2>
-        </div>
-        <div class="faq-list">
-          <details open>
-            <summary data-i18n="gameFaq.oneQuestion">1. 처음에는 무엇을 만들면 좋을까요?</summary>
-            <p data-i18n="gameFaq.oneAnswer">
-              작은 게임 하나를 끝까지 완성해 보세요. Unity, Godot, Roblox Studio 중 도구 하나를 정하고 이동, 충돌, 점수, UI부터 익히는 것을 권합니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="gameFaq.twoQuestion">2. 어떤 언어부터 배워야 하나요?</summary>
-            <p data-i18n="gameFaq.twoAnswer">
-              Unity는 C#, Unreal은 C++, Godot은 GDScript 또는 C#, Roblox는 Lua를 주로 사용합니다. 처음에는 엔진 하나와 언어 하나에 집중하는 것이 좋습니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="gameFaq.threeQuestion">3. 포트폴리오에는 무엇을 담아야 하나요?</summary>
-            <p data-i18n="gameFaq.threeAnswer">
-              완성한 작은 게임, 플레이 영상, 직접 구현한 기능, 해결한 문제를 담으세요. 아이디어보다 직접 플레이할 수 있는 결과물이 더 큰 설득력을 가집니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="gameFaq.fourQuestion">4. 혼자 개발해도 괜찮을까요?</summary>
-            <p data-i18n="gameFaq.fourAnswer">
-              물론입니다. 혼자 만들어 보면 전체 과정을 이해하기 쉽습니다. 이후 작은 팀 프로젝트로 협업 경험을 쌓아 가세요.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="faq-section faq-topic-section" id="meet-faq" aria-label="만남 FAQ" data-i18n-aria-label="aria.meetFaq">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="meetFaq.eyebrow">FAQ</p>
-          <h2 data-i18n="meetFaq.title">연락하거나 만날 수 있나요?</h2>
-        </div>
-        <div class="faq-list">
-          <details open>
-            <summary data-i18n="meetFaq.oneQuestion">1. 직접 만날 수 있나요?</summary>
-            <p data-i18n="meetFaq.oneAnswer">
-              먼저 온라인으로 연락해 주세요. 직접 만남은 목적, 일정, 장소, 안전 기준이 분명한 경우에 한해 별도로 논의합니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="meetFaq.twoQuestion">2. 어디로 연락하나요?</summary>
-            <p data-i18n="meetFaq.twoAnswer">
-              Feedback 페이지로 문의해 주세요. 급하지 않은 내용이라면 목적과 필요한 정보를 함께 적어 주시면 됩니다.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="faq-section faq-topic-section" id="site-faq" aria-label="사이트 운영 FAQ" data-i18n-aria-label="aria.siteFaq">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="siteFaq.eyebrow">FAQ</p>
-          <h2 data-i18n="siteFaq.title">사이트 이용과 운영</h2>
-        </div>
-        <div class="faq-list">
-          <details open>
-            <summary data-i18n="siteFaq.deployQuestion">1. 사이트는 어떻게 배포하나요?</summary>
-            <p data-i18n="siteFaq.deployAnswer">
-              파일을 GitHub에 올리고 Vercel에 연결하면 됩니다. 정적 사이트이므로 Root Directory만 맞으면 별도 빌드 없이 배포됩니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="siteFaq.contactQuestion">2. 문의는 어디로 하나요?</summary>
-            <p data-i18n="siteFaq.contactAnswer">
-              피드백 페이지를 이용해 주세요. 문의 목적과 필요한 정보를 간단히 적어 주시면 됩니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="siteFaq.feedbackQuestion">3. 피드백은 어떻게 보내나요?</summary>
-            <p data-i18n="siteFaq.feedbackAnswer">
-              피드백 페이지의 Google Forms 버튼으로 보내실 수 있습니다. 오류, 개선 아이디어, 불편한 점 무엇이든 좋습니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="siteFaq.codexQuestion">4. Codex로 사이트를 개발할 수 있나요?</summary>
-            <p data-i18n="siteFaq.codexAnswer">
-              네. Codex로 HTML, CSS, JavaScript 사이트를 만들고 디자인 수정, 페이지 추가, 모바일 확인, 배포 전 점검까지 할 수 있습니다. 다만 결제, 로그인, 개인정보 처리 기능에는 별도의 보안 설계와 외부 서비스 설정이 필요합니다.
-            </p>
-          </details>
-          <details>
-            <summary data-i18n="siteFaq.privacyQuestion">5. 개인정보는 어떻게 처리되나요?</summary>
-            <p data-i18n="siteFaq.privacyAnswer">
-              테마, 언어, 표시 설정 같은 정보는 브라우저에만 저장됩니다. Google 로그인은 Firebase Authentication이, 양식에 입력한 내용은 Google Forms가 처리합니다. 자세한 내용은 개인정보 처리방침을 참고해 주세요.
-            </p>
-          </details>
-        </div>
-      </section>
-
-      <section class="faq-feedback-strip" id="faq-feedback" aria-label="FAQ 피드백" data-i18n-aria-label="aria.faqFeedback">
-        <div>
-          <p class="faq-section-kicker" data-i18n="faq.feedbackKicker">Didn't find your answer?</p>
-          <h2 data-i18n="faq.feedbackTitle">남은 질문은 답변으로 추가하겠습니다.</h2>
+        <section class="home-split" id="emt-faq" aria-labelledby="emt-faq-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="careerFaq.eyebrow">FAQ</p>
+            <h2 id="emt-faq-title" data-i18n="careerFaq.title">미국에서 EMT가 되는 방법</h2>
+            <p data-i18n="careerFaq.lead">주마다 규정은 다르지만, 일반적으로 EMT 교육을 이수하고 시험에 합격한 뒤 주 면허를 신청합니다.</p>
+          </div>
+          <div class="home-faq">
+            <details open>
+              <summary data-i18n="careerFaq.oneQuestion">1. EMT와 Paramedic은 어떻게 다른가요?</summary>
+              <p data-i18n="careerFaq.oneAnswer">EMT는 기본 응급처치를 담당하는 첫 단계입니다. Paramedic은 더 긴 교육을 거쳐 약물 투여, 심전도 판독, 고급 기도 관리 같은 전문 처치를 수행합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="careerFaq.twoQuestion">2. 시작하려면 무엇이 필요한가요?</summary>
+              <p data-i18n="careerFaq.twoAnswer">대부분 고등학교 졸업장 또는 GED, CPR/BLS 자격, 신원 조회, 예방접종 기록을 요구합니다. 학교와 주마다 다르므로 지원 전에 꼭 확인하세요.</p>
+            </details>
+            <details>
+              <summary data-i18n="careerFaq.threeQuestion">3. EMT가 되기까지의 과정은?</summary>
+              <p data-i18n="careerFaq.threeAnswer">주에서 인정한 EMT 과정을 이수하고 실습을 마친 뒤, NREMT 같은 시험에 응시합니다. 합격 후 근무할 주에 면허를 신청합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="careerFaq.fourQuestion">4. Paramedic이 되려면 얼마나 걸리나요?</summary>
+              <p data-i18n="careerFaq.fourAnswer">EMT 이후 보통 1~2년의 추가 교육이 필요합니다. 학교에 따라 임상 실습, 구급차 실습, 국가 시험이 포함됩니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="careerFaq.fiveQuestion">5. 면허는 주마다 다른가요?</summary>
+              <p data-i18n="careerFaq.fiveAnswer">그렇습니다. 인증 시험에 합격하더라도 실제로 근무하려면 해당 주의 면허가 필요합니다. 다른 주로 옮길 때는 추가 요건을 확인하세요.</p>
+            </details>
+            <details>
+              <summary data-i18n="careerFaq.sixQuestion">6. 무엇을 준비하면 좋을까요?</summary>
+              <p data-i18n="careerFaq.sixAnswer">체력, 소통 능력, 침착함, 팀워크가 중요합니다. 환자 개인정보 보호와 지역 응급의료 규정도 함께 익혀 두면 좋습니다.</p>
+            </details>
+          </div>
+        </section>
+        <section class="home-split" id="game-dev-faq" aria-labelledby="game-dev-faq-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="gameFaq.eyebrow">FAQ</p>
+            <h2 id="game-dev-faq-title" data-i18n="gameFaq.title">게임 개발, 어떻게 시작할까요?</h2>
+          </div>
+          <div class="home-faq">
+            <details open>
+              <summary data-i18n="gameFaq.oneQuestion">1. 처음에는 무엇을 만들면 좋을까요?</summary>
+              <p data-i18n="gameFaq.oneAnswer">작은 게임 하나를 끝까지 완성해 보세요. Unity, Godot, Roblox Studio 중 도구 하나를 정하고 이동, 충돌, 점수, UI부터 익히는 것을 권합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="gameFaq.twoQuestion">2. 어떤 언어부터 배워야 하나요?</summary>
+              <p data-i18n="gameFaq.twoAnswer">Unity는 C#, Unreal은 C++, Godot은 GDScript 또는 C#, Roblox는 Lua를 주로 사용합니다. 처음에는 엔진 하나와 언어 하나에 집중하는 것이 좋습니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="gameFaq.threeQuestion">3. 포트폴리오에는 무엇을 담아야 하나요?</summary>
+              <p data-i18n="gameFaq.threeAnswer">완성한 작은 게임, 플레이 영상, 직접 구현한 기능, 해결한 문제를 담으세요. 아이디어보다 직접 플레이할 수 있는 결과물이 더 큰 설득력을 가집니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="gameFaq.fourQuestion">4. 혼자 개발해도 괜찮을까요?</summary>
+              <p data-i18n="gameFaq.fourAnswer">물론입니다. 혼자 만들어 보면 전체 과정을 이해하기 쉽습니다. 이후 작은 팀 프로젝트로 협업 경험을 쌓아 가세요.</p>
+            </details>
+          </div>
+        </section>
+        <section class="home-split" id="meet-faq" aria-labelledby="meet-faq-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="meetFaq.eyebrow">FAQ</p>
+            <h2 id="meet-faq-title" data-i18n="meetFaq.title">연락하거나 만날 수 있나요?</h2>
+          </div>
+          <div class="home-faq">
+            <details open>
+              <summary data-i18n="meetFaq.oneQuestion">1. 직접 만날 수 있나요?</summary>
+              <p data-i18n="meetFaq.oneAnswer">먼저 온라인으로 연락해 주세요. 직접 만남은 목적, 일정, 장소, 안전 기준이 분명한 경우에 한해 별도로 논의합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="meetFaq.twoQuestion">2. 어디로 연락하나요?</summary>
+              <p data-i18n="meetFaq.twoAnswer">Feedback 페이지로 문의해 주세요. 급하지 않은 내용이라면 목적과 필요한 정보를 함께 적어 주시면 됩니다.</p>
+            </details>
+          </div>
+        </section>
+        <section class="home-split" id="site-faq" aria-labelledby="site-faq-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" data-i18n="siteFaq.eyebrow">FAQ</p>
+            <h2 id="site-faq-title" data-i18n="siteFaq.title">사이트 이용과 운영</h2>
+          </div>
+          <div class="home-faq">
+            <details open>
+              <summary data-i18n="siteFaq.deployQuestion">1. 사이트는 어떻게 배포하나요?</summary>
+              <p data-i18n="siteFaq.deployAnswer">파일을 GitHub에 올리고 Vercel에 연결하면 됩니다. 정적 사이트이므로 Root Directory만 맞으면 별도 빌드 없이 배포됩니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="siteFaq.contactQuestion">2. 문의는 어디로 하나요?</summary>
+              <p data-i18n="siteFaq.contactAnswer">피드백 페이지를 이용해 주세요. 문의 목적과 필요한 정보를 간단히 적어 주시면 됩니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="siteFaq.feedbackQuestion">3. 피드백은 어떻게 보내나요?</summary>
+              <p data-i18n="siteFaq.feedbackAnswer">피드백 페이지의 Google Forms 버튼으로 보내실 수 있습니다. 오류, 개선 아이디어, 불편한 점 무엇이든 좋습니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="siteFaq.codexQuestion">4. Codex로 사이트를 개발할 수 있나요?</summary>
+              <p data-i18n="siteFaq.codexAnswer">네. Codex로 HTML, CSS, JavaScript 사이트를 만들고 디자인 수정, 페이지 추가, 모바일 확인, 배포 전 점검까지 할 수 있습니다. 다만 결제, 로그인, 개인정보 처리 기능에는 별도의 보안 설계와 외부 서비스 설정이 필요합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="siteFaq.privacyQuestion">5. 개인정보는 어떻게 처리되나요?</summary>
+              <p data-i18n="siteFaq.privacyAnswer">테마, 언어, 표시 설정 같은 정보는 브라우저에만 저장됩니다. Google 로그인은 Firebase Authentication이, 양식에 입력한 내용은 Google Forms가 처리합니다. 자세한 내용은 개인정보 처리방침을 참고해 주세요.</p>
+            </details>
+          </div>
+        </section>
+        <section class="home-block home-support" id="faq-feedback" aria-labelledby="faq-feedback-title">
+          <h2 class="home-block-title" id="faq-feedback-title" data-i18n="faq.feedbackKicker">Didn't find your answer?</h2>
           <p data-i18n="faq.feedbackBody">빠진 답변, 잘못된 번역, 더 알고 싶은 주제를 피드백으로 알려 주세요.</p>
-        </div>
-        <a class="faq-feedback-link" href="/feedback">
-          <span data-i18n="faq.feedbackButton">Feedback 보내기</span>
-          <svg aria-hidden="true" viewBox="0 0 24 24">
-            <path d="M5 12h14" />
-            <path d="m13 6 6 6-6 6" />
-          </svg>
-        </a>
-      </section>
-        </div>
+          <nav class="home-support-links" aria-label="FAQ 피드백" data-i18n-aria-label="aria.faqFeedback">
+            <a href="/feedback"><span data-i18n="faq.feedbackButton">Feedback 보내기</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+          </nav>
+        </section>
       </div>
     </main>
-    <script src="../assets/js/navigation.js?v=20261022-trust1" defer></script>
-    <script src="../assets/js/script.js?v=20261022-trust1" defer></script>
+    <script src="../assets/js/navigation.js?v=20261022-faq1" defer></script>
+    <script src="../assets/js/script.js?v=20261022-faq1" defer></script>
     <script src="../assets/js/page-features.js?v=20260721-member-news1" defer></script>
   </body>
 </html>

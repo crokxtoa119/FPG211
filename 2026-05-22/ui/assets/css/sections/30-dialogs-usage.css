@@ -92,25 +92,15 @@
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
 }
 
-[data-theme] .faq-archive-copy h1,
 [data-theme] .policy-hero h1,
 [data-theme] .license-registry-hero h1,
 [data-theme] .terms-hero h1 {
   color: var(--ink);
 }
 
-[data-theme] .faq-archive-lead,
 [data-theme] .policy-lead,
 [data-theme] .license-lead,
 [data-theme] .terms-lead {
-  color: var(--muted);
-}
-
-[data-theme] .faq-ledger strong {
-  color: var(--ink);
-}
-
-[data-theme] .faq-ledger span {
   color: var(--muted);
 }
 
@@ -808,14 +798,6 @@
     font-size: 15.5px;
     line-height: 1.72;
   }
-}
-
-@media (max-width: 760px) {
-
-  .faq-section {
-    box-sizing: border-box;
-  }
-
 }
 
 /* Settings console v2 */
