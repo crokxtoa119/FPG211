@@ -72,7 +72,7 @@
   color: color-mix(in srgb, var(--ink) 88%, var(--muted));
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: calc(13px + var(--assist-step));
   font-weight: 600;
   letter-spacing: 0;
   text-align: left;
@@ -95,7 +95,7 @@
   border-radius: 8px;
   color: var(--muted);
   background: color-mix(in srgb, var(--ink) 7%, transparent);
-  font-size: 10px;
+  font-size: calc(10px + var(--assist-step));
   font-weight: 650;
   line-height: 1;
   text-align: center;

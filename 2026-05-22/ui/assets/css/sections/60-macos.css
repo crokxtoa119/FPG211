@@ -84,7 +84,7 @@ html[data-theme] body {
     color: var(--muted);
     cursor: pointer;
     font: inherit;
-    font-size: 13px;
+    font-size: calc(13px + var(--assist-step));
     font-weight: 400;
     text-align: left;
   }
@@ -109,7 +109,7 @@ html[data-theme] body {
     background: rgba(255, 255, 255, 0.08);
     color: var(--muted);
     font-family: inherit;
-    font-size: 10.5px;
+    font-size: calc(10.5px + var(--assist-step));
   }
 
   /* Account row sits at the top, like the Apple Account row */
@@ -134,7 +134,7 @@ html[data-theme] body {
   }
 
   html[data-nav-layout="sidebar"][data-theme] body .topbar .sidebar-account-copy small {
-    font-size: 11px;
+    font-size: calc(11px + var(--assist-step));
   }
 
   /* The account menu now opens downward */
@@ -163,7 +163,7 @@ html[data-theme] body {
     gap: 8px;
     padding: 0 6px;
     color: var(--ink);
-    font-size: 13px;
+    font-size: calc(13px + var(--assist-step));
     font-weight: 400;
   }
 
@@ -267,7 +267,7 @@ html[data-theme] body {
   html[data-nav-layout="sidebar"][data-theme] body .content-toolbar-title {
     overflow: hidden;
     color: var(--ink);
-    font-size: 15px;
+    font-size: calc(15px + var(--assist-step));
     font-weight: 600;
     text-overflow: ellipsis;
     white-space: nowrap;
