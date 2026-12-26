@@ -4255,12 +4255,30 @@ const updateScrollProgress = () => {
   scrollProgress.style.transform = `scaleX(${Math.min(Math.max(progress, 0), 1)})`;
 };
 
+// On a phone the buttons sit over the text, so they step aside while the
+// reader scrolls down and come back on the way up and at the end of the page.
+const scrollActionsPhoneQuery = window.matchMedia("(max-width: 760px)");
+let scrollActionsLastY = window.scrollY;
+
+const updateScrollActionsTuck = (scrollableHeight) => {
+  const y = window.scrollY;
+  const delta = y - scrollActionsLastY;
+  if (Math.abs(delta) < 8) return;
+  scrollActionsLastY = y;
+  const atEnd = scrollableHeight - y < 180;
+  scrollActions.classList.toggle(
+    "is-tucked",
+    scrollActionsPhoneQuery.matches && delta > 0 && !atEnd,
+  );
+};
+
 const updateScrollActions = () => {
   if (!scrollActions) return;
 
   const scrollableHeight =
     document.documentElement.scrollHeight - document.documentElement.clientHeight;
   const canScroll = scrollableHeight > 120;
+  updateScrollActionsTuck(scrollableHeight);
   const isPastTop = window.scrollY > 180;
   const isNearBottom = scrollableHeight - window.scrollY < 180;
   const hasPageSummary = Boolean(scrollActions.querySelector("[data-page-summary-open]"));
