@@ -145,14 +145,6 @@
 
 /* from 20-pages-components.css: 16 rules */
 
-:where(html[data-theme="light"]) .faq-archive-media figcaption {
-  border: 1px solid rgba(16, 16, 16, 0.18);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list p {
-  color: rgba(16, 16, 16, 0.68);
-}
-
 :where(html[data-theme="light"]) .user-profile-head {
   border-bottom: 1px solid rgba(17, 17, 17, 0.1);
 }
@@ -327,26 +319,9 @@
 }
 }
 
-:where(html[data-theme="light"]) .faq-archive-media span,
-:where(html[data-theme="light"]) .faq-ledger span,
-:where(html[data-theme="light"]) .faq-section .eyebrow,
-:where(html[data-theme="light"]) .faq-section-kicker,
 :where(html[data-theme="light"]) .trust-status-card span,
 :where(html[data-theme="light"]) .trust-hero .eyebrow {
   color: rgba(26, 26, 26, 0.64);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list details[open] {
-  border-color: rgba(0, 0, 0, 0.18);
-  background: rgba(0, 0, 0, 0.055);
-}
-
-:where(html[data-theme="light"]) .faq-page .faq-list summary::after {
-  border-color: rgba(0, 0, 0, 0.2);
-}
-
-:where(html[data-theme="light"]) .faq-feedback-link:focus-visible {
-  outline-color: rgba(12, 12, 12, 0.68);
 }
 
 :root:where([data-theme="light"]) {

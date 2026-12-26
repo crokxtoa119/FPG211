@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -284,6 +284,141 @@ html:root[data-theme] body main.shell .home-routes-ruled {
 
 html:root[data-theme] body main.shell .home-routes-ruled > li:nth-child(-n + 2) .home-route {
   border-top: 0;
+}
+
+/* Stages or topics: a numbered row of links into the page. */
+html:root[data-theme] body main.shell .home-stages ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-stages a {
+  display: grid;
+  gap: var(--space-1);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-stages a span {
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-stages a strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .home-stages a small {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-stages a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html:root[data-theme] body main.shell .home-stages a.is-current strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Questions: ruled rows that open in place. */
+html:root[data-theme] body main.shell .home-faq {
+  display: grid;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .home-faq details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 0;
+  margin: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  background: none;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-faq details:first-child summary {
+  padding-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::after {
+  content: "+";
+  flex: none;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  font-size: var(--text-xl);
+  font-weight: var(--weight-regular);
+  line-height: 1;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-faq details[open] summary::after {
+  content: "\2212";
+}
+
+html:root[data-theme] body main.shell .home-faq summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html:root[data-theme] body main.shell .home-faq details > p {
+  max-width: 62ch;
+  margin: 0;
+  padding: 0 var(--space-8) var(--space-6) 0;
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .faq-topics ol {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+@media (min-width: 1280px) {
+  html:root[data-theme] body main.shell .faq-topics ol {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    column-gap: var(--space-5);
+  }
 }
 
 /* ---- Portal ---- */
@@ -629,46 +764,6 @@ html:root[data-theme] body main.shell .home-route-text .home-route-meta {
   font-size: var(--text-sm);
 }
 
-/* The four stages: a numbered row of links into the page. */
-html:root[data-theme] body main.shell .creator-stages ol {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-5) var(--space-8);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-html:root[data-theme] body main.shell .creator-stages a {
-  display: grid;
-  gap: var(--space-1);
-  color: var(--color-ink);
-  text-decoration: none;
-}
-
-html:root[data-theme] body main.shell .creator-stages a span {
-  font-size: var(--text-sm);
-  font-variant-numeric: tabular-nums;
-  color: var(--color-muted);
-}
-
-html:root[data-theme] body main.shell .creator-stages a strong {
-  font-size: var(--text-lg);
-  font-weight: var(--weight-semibold);
-  letter-spacing: -0.02em;
-}
-
-html:root[data-theme] body main.shell .creator-stages a small {
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
-  color: var(--color-muted);
-}
-
-html:root[data-theme] body main.shell .creator-stages a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 /* A step: a paragraph, then its points as a ruled list. */
 html:root[data-theme] body main.shell .creator-step > p {
   max-width: 46em;
@@ -802,7 +897,7 @@ html:root[data-theme] body main.shell .creator-step > .home-support-links {
     aspect-ratio: 16 / 9;
   }
 
-  html:root[data-theme] body main.shell .creator-stages ol,
+  html:root[data-theme] body main.shell .home-stages ol,
   html:root[data-theme] body main.shell .creator-plans {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--space-5);
