@@ -4781,16 +4781,42 @@ const setupComments = () => {
   });
   shell.append(client);
 
-  new MutationObserver(() => {
-    const nextTheme = commentsThemeName();
-    const nextLanguage = commentsLanguageName();
-    if (nextTheme === theme && nextLanguage === language) return;
-    theme = nextTheme;
-    language = nextLanguage;
-    shell.querySelector("iframe.giscus-frame")?.contentWindow?.postMessage(
+  // The frame only hears a message once it has loaded, and it loads late
+  // (when scrolled near). A change made before that is sent again when the
+  // frame first reports in.
+  let frameReady = false;
+  let frameTheme = theme;
+  let frameLanguage = language;
+  const sendPreferences = () => {
+    if (!frameReady || (frameTheme === theme && frameLanguage === language)) return;
+    const frame = shell.querySelector("iframe.giscus-frame");
+    if (!frame?.contentWindow) return;
+    frame.contentWindow.postMessage(
       { giscus: { setConfig: { theme, lang: language } } },
       "https://giscus.app",
     );
+    frameTheme = theme;
+    frameLanguage = language;
+  };
+
+  window.addEventListener("message", (event) => {
+    if (event.origin !== "https://giscus.app" || frameReady) return;
+    frameReady = true;
+    sendPreferences();
+  });
+
+  new MutationObserver(() => {
+    theme = commentsThemeName();
+    language = commentsLanguageName();
+    if (!shell.querySelector("iframe.giscus-frame")) {
+      // The widget has not started yet: it can still start with the new values.
+      client.dataset.theme = theme;
+      client.dataset.lang = language;
+      frameTheme = theme;
+      frameLanguage = language;
+      return;
+    }
+    sendPreferences();
   }).observe(document.documentElement, {
     attributes: true,
     attributeFilter: ["data-theme", "lang"],
