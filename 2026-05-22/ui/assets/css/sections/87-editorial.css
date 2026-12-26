@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity, Discover
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -1063,6 +1063,25 @@ html:root[data-theme] body main.shell .log-dates a:hover {
   html:root[data-theme] body main.shell .log-toggle svg {
     transition: none;
   }
+}
+
+/* ---- Discover: the featured project, its picture beside its name ---- */
+
+html:root[data-theme] body main.shell .discover-feature {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .discover-feature > .home-figure {
+  margin: 0;
+}
+
+html:root[data-theme] body main.shell .discover-feature > .home-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 /* ---- Status ---- */
