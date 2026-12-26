@@ -241,7 +241,7 @@ window.profileTranslations.ko = {
   "sitemap.xmlLink": "검색엔진용 XML 열기",
   "sitemap.scopeLabel": "사이트맵 범위",
   "sitemap.scopeEyebrow": "색인 현황",
-  "sitemap.scopeValue": "공개 경로 27개",
+  "sitemap.scopeValue": "공개 경로 25개",
   "sitemap.scopeBody": "404, 500, 오프라인, 점검, 출시 예정 화면은 검색 결과 경로에서 제외합니다.",
   "sitemap.summaryLabel": "사이트맵 요약",
   "sitemap.routesLabel": "공개 경로",

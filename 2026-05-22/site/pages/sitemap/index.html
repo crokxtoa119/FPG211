@@ -33,99 +33,334 @@
       <nav class="topbar" aria-label="Sitemap menu" data-i18n-aria-label="aria.sitemapMenu">
     <!--@include nav-inner-->
       </nav>
-
-      <section class="sitemap-hero" aria-labelledby="sitemap-title">
-        <div class="sitemap-copy">
-          <p class="eyebrow" data-i18n="sitemap.eyebrow">사이트 디렉터리</p>
+      <div class="home-editorial sitemap-editorial">
+        <header class="home-intro">
+          <p class="home-kicker" data-i18n="sitemap.eyebrow">사이트 디렉터리</p>
           <h1 id="sitemap-title" data-i18n="sitemap.title">모든 공개 페이지</h1>
-          <p data-i18n="sitemap.lead">First PrizeGames의 공개 페이지를 목적별로 찾아보세요. 검색엔진용 XML과 같은 기준으로 구성되어 있습니다.</p>
-        </div>
-        <aside class="sitemap-scope-panel" aria-label="사이트맵 범위" data-i18n-aria-label="sitemap.scopeLabel">
-          <span data-i18n="sitemap.scopeEyebrow">색인 현황</span>
-          <strong data-i18n="sitemap.scopeValue">공개 경로 27개</strong>
+          <p class="home-lead" data-i18n="sitemap.lead">First PrizeGames의 공개 페이지를 목적별로 찾아보세요. 검색엔진용 XML과 같은 기준으로 구성되어 있습니다.</p>
+        </header>
+        <section class="home-statement" aria-label="사이트맵 범위" data-i18n-aria-label="sitemap.scopeLabel">
+          <p class="home-kicker" data-i18n="sitemap.scopeEyebrow">색인 현황</p>
+          <strong class="home-statement-text" data-i18n="sitemap.scopeValue">공개 경로 25개</strong>
           <p data-i18n="sitemap.scopeBody">404, 500, 오프라인, 점검, 출시 예정 화면은 검색 결과 경로에서 제외합니다.</p>
-          <a class="sitemap-xml-link" href="/sitemap.xml" data-i18n="sitemap.xmlLink">검색엔진용 XML 열기</a>
-        </aside>
-      </section>
-
-      <section class="sitemap-ledger" aria-label="사이트맵 요약" data-i18n-aria-label="sitemap.summaryLabel">
-        <div><span data-i18n="sitemap.routesLabel">공개 경로</span><strong>27</strong></div>
-        <div><span data-i18n="sitemap.categoriesLabel">분류</span><strong>5</strong></div>
-        <div><span data-i18n="sitemap.syncLabel">기준</span><strong data-i18n="sitemap.syncValue">XML과 동기화</strong></div>
-        <div><span data-i18n="sitemap.updatedLabel">마지막 검토</span><strong data-i18n="sitemap.updatedValue">2026년 7월 20일</strong></div>
-      </section>
-
-      <section class="sitemap-directory" aria-label="사이트맵 링크" data-i18n-aria-label="aria.sitemapLinks">
-        <article class="sitemap-directory-group">
-          <header>
-            <div><p class="eyebrow">01</p><h2 data-i18n="sitemap.profileGroup">Main</h2><p data-i18n="sitemap.profileDescription">공식 첫 화면과 사이트 소개.</p></div>
-            <span class="sitemap-group-count">9</span>
-          </header>
-          <div class="sitemap-route-list">
-            <a href="/"><div><strong data-i18n="nav.home">Home</strong><code>/</code></div><span data-i18n="search.homeBody">First PrizeGames의 공식 첫 화면과 주요 경로.</span></a>
-            <a href="/discover"><div><strong data-i18n="nav.discover">Discover</strong><code>/discover</code></div><span data-i18n="search.discoverBody">추천 프로젝트, 최신 소식, 커뮤니티를 한곳에서.</span></a>
-            <a href="/portal"><div><strong data-i18n="nav.portal">Portal</strong><code>/portal</code></div><span data-i18n="search.portalBody">공유, 구독, 업데이트, 피드백, 빠른 이동을 한곳에.</span></a>
-            <a href="/Creator"><div><strong data-i18n="nav.creator">Creator</strong><code>/Creator</code></div><span data-i18n="search.creatorBody">Unity 게임 제작 방법과 제작 흐름, 요금제 정보.</span></a>
-            <a href="/Creator/baldimods"><div><strong data-i18n="search.baldiModsTitle">Baldi Mods</strong><code>/Creator/baldimods</code></div><span data-i18n="search.baldiModsBody">프로젝트 현황, 배포 계획, 호환성, 팬 프로젝트 안내.</span></a>
-            <a href="/Creator/newrobloxexperience"><div><strong data-i18n="search.newRobloxTitle">New Roblox Experience</strong><code>/Creator/newrobloxexperience</code></div><span data-i18n="search.newRobloxBody">개발 현황, 공개 계획, 지원 기기 안내.</span></a>
-            <a href="/Creator/uiux"><div><strong data-i18n="search.uiuxTitle">UI/UX Design</strong><code>/Creator/uiux</code></div><span data-i18n="search.uiuxBody">정보 구조, 반응형 화면, 인터랙션, 접근성 검토 과정.</span></a>
-            <a href="/Bio"><div><strong data-i18n="nav.bio">Bio</strong><code>/Bio</code></div><span data-i18n="search.bioBody">자기소개와 관심 분야.</span></a>
-            <a href="/about"><div><strong data-i18n="nav.aboutUs">About us</strong><code>/about</code></div><span data-i18n="search.aboutBody">게임과 크리에이터 정보, 운영 원칙, 데이터 처리 방식.</span></a>
+          <div class="home-support-links">
+            <a href="/sitemap.xml"><span data-i18n="sitemap.xmlLink">검색엔진용 XML 열기</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
           </div>
-        </article>
-
-        <article class="sitemap-directory-group">
-          <header>
-            <div><p class="eyebrow">02</p><h2 data-i18n="sitemap.toolsGroup">Tools</h2><p data-i18n="sitemap.toolsDescription">검색, 활동, 화면 설정.</p></div>
-            <span class="sitemap-group-count">5</span>
-          </header>
-          <div class="sitemap-route-list">
-            <a href="/search"><div><strong data-i18n="nav.search">Search</strong><code>/search</code></div><span data-i18n="search.pageLead">필요한 페이지, 설정, 정책을 빠르게 찾아보세요.</span></a>
-            <a href="/activity"><div><strong data-i18n="nav.activity">Activity</strong><code>/activity</code></div><span data-i18n="search.activityBody">이 브라우저에 기록된 방문과 주요 동작을 확인하고 지웁니다.</span></a>
-            <a href="/settings"><div><strong data-i18n="nav.settings">Settings</strong><code>/settings</code></div><span data-i18n="search.settingsBody">테마, 언어, 화면 표시 보조, 보안 설정.</span></a>
+        </section>
+        <dl class="home-facts" aria-label="사이트맵 요약" data-i18n-aria-label="sitemap.summaryLabel">
+          <div>
+            <dt data-i18n="sitemap.routesLabel">공개 경로</dt>
+            <dd>25</dd>
           </div>
-        </article>
-
-        <article class="sitemap-directory-group">
-          <header>
-            <div><p class="eyebrow">03</p><h2 data-i18n="sitemap.supportGroup">지원</h2><p data-i18n="sitemap.supportDescription">자주 묻는 질문, 변경 기록, 피드백, 커뮤니티.</p></div>
-            <span class="sitemap-group-count">4</span>
-          </header>
-          <div class="sitemap-route-list">
-            <a href="/FAQ"><div><strong data-i18n="nav.faq">FAQ</strong><code>/FAQ</code></div><span data-i18n="search.faqBody">미국 EMT 진로, 게임 개발, 사이트 운영에 관한 답변.</span></a>
-            <a href="/updates"><div><strong data-i18n="nav.updates">Updates</strong><code>/updates</code></div><span data-i18n="search.updatesBody">최근 변경 사항을 날짜별로.</span></a>
-            <a href="/feedback"><div><strong data-i18n="nav.feedback">Feedback</strong><code>/feedback</code></div><span data-i18n="search.feedbackBody">오류, 개선 의견, 질문을 Google Forms로 보냅니다.</span></a>
-            <a href="/community"><div><strong data-i18n="nav.community">Community</strong><code>/community</code></div><span data-i18n="search.communityBody">GitHub Discussions에서 질문과 아이디어를 공개적으로 나눕니다.</span></a>
+          <div>
+            <dt data-i18n="sitemap.categoriesLabel">분류</dt>
+            <dd>5</dd>
           </div>
-        </article>
-
-        <article class="sitemap-directory-group">
-          <header>
-            <div><p class="eyebrow">04</p><h2 data-i18n="sitemap.policyGroup">Trust &amp; policy</h2><p data-i18n="sitemap.policyDescription">운영 상태, 보안, 접근성, 법적 고지.</p></div>
-            <span class="sitemap-group-count">8</span>
-          </header>
-          <div class="sitemap-route-list">
-            <a href="/trust"><div><strong data-i18n="nav.trust">Trust Center</strong><code>/trust</code></div><span data-i18n="search.trustBody">개인정보, 보안, 접근성, 운영 상태, 법적 고지를 한곳에서.</span></a>
-            <a href="/status"><div><strong data-i18n="nav.status">Status</strong><code>/status</code></div><span data-i18n="search.statusBody">사이트 응답과 주요 경로를 브라우저에서 바로 확인합니다.</span></a>
-            <a href="/security"><div><strong data-i18n="nav.security">Security</strong><code>/security</code></div><span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계.</span></a>
-            <a href="/accessibility"><div><strong data-i18n="nav.accessibility">Accessibility</strong><code>/accessibility</code></div><span data-i18n="search.accessibilityBody">키보드, 언어, 화면 표시 보조, 모바일 지원과 현재 한계.</span></a>
-            <a href="/privacy"><div><strong data-i18n="nav.privacy">Privacy Policy</strong><code>/privacy</code></div><span data-i18n="search.privacyBody">브라우저 저장, 외부 서비스, 개인정보 처리 범위.</span></a>
-            <a href="/license"><div><strong data-i18n="nav.license">License</strong><code>/license</code></div><span data-i18n="search.licenseBody">코드, 디자인, 이미지, 로고, 전용 글꼴의 라이선스 기준.</span></a>
-            <a href="/brand"><div><strong data-i18n="nav.brand">Brand</strong><code>/brand</code></div><span data-i18n="search.brandBody">이름, 로고, 색, 글꼴의 사용 방법과 허가가 필요한 경우.</span></a>
-            <a href="/terms"><div><strong data-i18n="nav.terms">Terms</strong><code>/terms</code></div><span data-i18n="search.termsBody">사이트 이용, 피드백, 로컬 설정에 관한 기준.</span></a>
+          <div>
+            <dt data-i18n="sitemap.syncLabel">기준</dt>
+            <dd data-i18n="sitemap.syncValue">XML과 동기화</dd>
           </div>
-        </article>
-
-        <article class="sitemap-directory-group">
-          <header>
-            <div><p class="eyebrow">05</p><h2 data-i18n="sitemap.directoryGroup">Directory</h2><p data-i18n="sitemap.directoryDescription">현재 공개 경로와 검색엔진용 XML의 기준 페이지입니다.</p></div>
-            <span class="sitemap-group-count">1</span>
-          </header>
-          <div class="sitemap-route-list">
-            <a href="/sitemap" aria-current="page"><div><strong data-i18n="sitemap.title">모든 공개 페이지</strong><code>/sitemap</code></div><span data-i18n="sitemap.settingsBody">공개 페이지와 정책 문서를 한 화면에서 확인합니다.</span></a>
+          <div>
+            <dt data-i18n="sitemap.updatedLabel">마지막 검토</dt>
+            <dd data-i18n="sitemap.updatedValue">2026년 7월 20일</dd>
           </div>
-        </article>
-      </section>
+        </dl>
+        <section class="home-split" aria-labelledby="sitemap-g1-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" aria-hidden="true">01</p>
+            <h2 id="sitemap-g1-title" data-i18n="sitemap.profileGroup">Main</h2>
+            <p data-i18n="sitemap.profileDescription">공식 첫 화면과 사이트 소개.</p>
+          </div>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/</code>
+                  <strong data-i18n="nav.home">Home</strong>
+                  <span data-i18n="search.homeBody">First PrizeGames의 공식 첫 화면과 주요 경로.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/discover">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/discover</code>
+                  <strong data-i18n="nav.discover">Discover</strong>
+                  <span data-i18n="search.discoverBody">추천 프로젝트, 최신 소식, 커뮤니티를 한곳에서.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/portal">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/portal</code>
+                  <strong data-i18n="nav.portal">Portal</strong>
+                  <span data-i18n="search.portalBody">공유, 구독, 업데이트, 피드백, 빠른 이동을 한곳에.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/Creator</code>
+                  <strong data-i18n="nav.creator">Creator</strong>
+                  <span data-i18n="search.creatorBody">Unity 게임 제작 방법과 제작 흐름, 요금제 정보.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator/baldimods">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/Creator/baldimods</code>
+                  <strong data-i18n="search.baldiModsTitle">Baldi Mods</strong>
+                  <span data-i18n="search.baldiModsBody">프로젝트 현황, 배포 계획, 호환성, 팬 프로젝트 안내.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator/newrobloxexperience">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/Creator/newrobloxexperience</code>
+                  <strong data-i18n="search.newRobloxTitle">New Roblox Experience</strong>
+                  <span data-i18n="search.newRobloxBody">개발 현황, 공개 계획, 지원 기기 안내.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Creator/uiux">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/Creator/uiux</code>
+                  <strong data-i18n="search.uiuxTitle">UI/UX Design</strong>
+                  <span data-i18n="search.uiuxBody">정보 구조, 반응형 화면, 인터랙션, 접근성 검토 과정.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/Bio">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/Bio</code>
+                  <strong data-i18n="nav.bio">Bio</strong>
+                  <span data-i18n="search.bioBody">자기소개와 관심 분야.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/about">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/about</code>
+                  <strong data-i18n="nav.aboutUs">About us</strong>
+                  <span data-i18n="search.aboutBody">게임과 크리에이터 정보, 운영 원칙, 데이터 처리 방식.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" aria-labelledby="sitemap-g2-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" aria-hidden="true">02</p>
+            <h2 id="sitemap-g2-title" data-i18n="sitemap.toolsGroup">Tools</h2>
+            <p data-i18n="sitemap.toolsDescription">검색, 활동, 화면 설정.</p>
+          </div>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/search">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/search</code>
+                  <strong data-i18n="nav.search">Search</strong>
+                  <span data-i18n="search.pageLead">필요한 페이지, 설정, 정책을 빠르게 찾아보세요.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/activity">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/activity</code>
+                  <strong data-i18n="nav.activity">Activity</strong>
+                  <span data-i18n="search.activityBody">이 브라우저에 기록된 방문과 주요 동작을 확인하고 지웁니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/settings">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/settings</code>
+                  <strong data-i18n="nav.settings">Settings</strong>
+                  <span data-i18n="search.settingsBody">테마, 언어, 화면 표시 보조, 보안 설정.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" aria-labelledby="sitemap-g3-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" aria-hidden="true">03</p>
+            <h2 id="sitemap-g3-title" data-i18n="sitemap.supportGroup">지원</h2>
+            <p data-i18n="sitemap.supportDescription">자주 묻는 질문, 변경 기록, 피드백, 커뮤니티.</p>
+          </div>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/FAQ">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/FAQ</code>
+                  <strong data-i18n="nav.faq">FAQ</strong>
+                  <span data-i18n="search.faqBody">미국 EMT 진로, 게임 개발, 사이트 운영에 관한 답변.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/updates">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/updates</code>
+                  <strong data-i18n="nav.updates">Updates</strong>
+                  <span data-i18n="search.updatesBody">최근 변경 사항을 날짜별로.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/feedback">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/feedback</code>
+                  <strong data-i18n="nav.feedback">Feedback</strong>
+                  <span data-i18n="search.feedbackBody">오류, 개선 의견, 질문을 Google Forms로 보냅니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/community">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/community</code>
+                  <strong data-i18n="nav.community">Community</strong>
+                  <span data-i18n="search.communityBody">GitHub Discussions에서 질문과 아이디어를 공개적으로 나눕니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" aria-labelledby="sitemap-g4-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" aria-hidden="true">04</p>
+            <h2 id="sitemap-g4-title" data-i18n="sitemap.policyGroup">Trust &amp; policy</h2>
+            <p data-i18n="sitemap.policyDescription">운영 상태, 보안, 접근성, 법적 고지.</p>
+          </div>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/trust">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/trust</code>
+                  <strong data-i18n="nav.trust">Trust Center</strong>
+                  <span data-i18n="search.trustBody">개인정보, 보안, 접근성, 운영 상태, 법적 고지를 한곳에서.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/status">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/status</code>
+                  <strong data-i18n="nav.status">Status</strong>
+                  <span data-i18n="search.statusBody">사이트 응답과 주요 경로를 브라우저에서 바로 확인합니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/security">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/security</code>
+                  <strong data-i18n="nav.security">Security</strong>
+                  <span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/accessibility">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/accessibility</code>
+                  <strong data-i18n="nav.accessibility">Accessibility</strong>
+                  <span data-i18n="search.accessibilityBody">키보드, 언어, 화면 표시 보조, 모바일 지원과 현재 한계.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/privacy">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/privacy</code>
+                  <strong data-i18n="nav.privacy">Privacy Policy</strong>
+                  <span data-i18n="search.privacyBody">브라우저 저장, 외부 서비스, 개인정보 처리 범위.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/license">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/license</code>
+                  <strong data-i18n="nav.license">License</strong>
+                  <span data-i18n="search.licenseBody">코드, 디자인, 이미지, 로고, 전용 글꼴의 라이선스 기준.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/brand">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/brand</code>
+                  <strong data-i18n="nav.brand">Brand</strong>
+                  <span data-i18n="search.brandBody">이름, 로고, 색, 글꼴의 사용 방법과 허가가 필요한 경우.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/terms">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/terms</code>
+                  <strong data-i18n="nav.terms">Terms</strong>
+                  <span data-i18n="search.termsBody">사이트 이용, 피드백, 로컬 설정에 관한 기준.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section class="home-split" aria-labelledby="sitemap-g5-title">
+          <div class="home-split-copy">
+            <p class="home-kicker" aria-hidden="true">05</p>
+            <h2 id="sitemap-g5-title" data-i18n="sitemap.directoryGroup">Directory</h2>
+            <p data-i18n="sitemap.directoryDescription">현재 공개 경로와 검색엔진용 XML의 기준 페이지입니다.</p>
+          </div>
+          <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/sitemap" aria-current="page">
+                <span class="home-route-text">
+                  <code class="home-route-meta">/sitemap</code>
+                  <strong data-i18n="sitemap.title">모든 공개 페이지</strong>
+                  <span data-i18n="sitemap.settingsBody">공개 페이지와 정책 문서를 한 화면에서 확인합니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
     </main>
     <!--@include scripts-->
   </body>

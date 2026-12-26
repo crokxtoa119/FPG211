@@ -52,9 +52,3 @@ html:root[data-theme] body main.shell :is(
   background: var(--color-surface-hover);
   border-color: transparent;
 }
-
-/* The current page's row in the sitemap list: raised, so its muted text keeps
-   its contrast on the filled card. */
-html:root[data-theme] body main.shell .sitemap-route-list a[aria-current="page"] {
-  background: var(--color-surface-raised);
-}
