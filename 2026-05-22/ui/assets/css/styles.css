@@ -11536,6 +11536,24 @@ html:root[data-theme] body .scroll-actions button:is(:hover, :focus-visible) {
   color: var(--m-ink);
 }
 
+/* On a phone the buttons are one row above the bottom bar, so they cover
+   one line of the page, not a column of it, and they step aside while the
+   reader scrolls down (see updateScrollActionsTuck). */
+@media (max-width: 760px) {
+  html:root[data-theme] body .scroll-actions {
+    right: max(var(--space-3), env(safe-area-inset-right));
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    grid-auto-flow: column;
+    gap: var(--space-2);
+  }
+
+  html:root[data-theme] body .scroll-actions.is-visible.is-tucked:not(:focus-within) {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+  }
+}
+
 /* Headings: lighter, tighter. */
 html:root[data-theme] body main.shell :is(h1, h2, h3) {
   font-weight: var(--weight-semibold);
