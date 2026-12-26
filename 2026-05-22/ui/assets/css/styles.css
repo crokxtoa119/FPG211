@@ -1706,23 +1706,6 @@ h2 {
   padding-left: 0 !important;
 }
 
-.official-home-body .official-home-menu,
-[data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-[data-theme][data-nav-layout="sidebar"] .official-home-body .official-home-menu {
-  position: static;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 100%;
-  height: auto;
-  max-height: none;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: visible;
-}
-
 .official-home-body .official-menu-item > button {
   display: inline-flex;
   align-items: center;
@@ -6258,22 +6241,7 @@ h2 {
     background: color-mix(in srgb, var(--ink) 4%, transparent);
   }
 
-  .official-home-body .official-home-menu,
-  [data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-  [data-theme][data-nav-layout="sidebar"] .official-home-body .official-home-menu {
-    grid-column: 1 / -1;
-    display: none;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: start;
-    gap: 6px;
-    width: 100%;
-    max-height: min(72dvh, 620px);
-    padding: 8px 0 0;
-    overflow: auto;
-  }
-
-  .official-home-body .official-menu-item > button {
+    .official-home-body .official-menu-item > button {
     justify-content: flex-start;
     width: 100%;
     min-height: 42px;
@@ -6348,27 +6316,6 @@ h2 {
   margin: 0 auto !important;
 }
 
-.official-home-body .official-home-menu,
-[data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-[data-theme][data-nav-layout="sidebar"] .official-home-body .official-home-menu {
-  position: static !important;
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: center !important;
-  justify-self: center !important;
-  gap: 8px !important;
-  width: 100% !important;
-  height: auto !important;
-  max-height: none !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  overflow: visible !important;
-}
-
 .official-home-body .official-menu-item > button,
 [data-nav-layout="sidebar"] .official-home-body .official-menu-item > button {
   position: relative !important;
@@ -6399,10 +6346,6 @@ h2 {
 .official-home-body .official-menu-item:hover > button,
 .official-home-body .official-menu-item:focus-within > button {
   background: color-mix(in srgb, var(--ink) 6%, transparent) !important;
-}
-
-.official-home-body .official-home-menu:hover .official-menu-item:focus-within:not(:hover) > button {
-  background: transparent !important;
 }
 
 .official-home-body .official-menu-item {
@@ -6445,13 +6388,6 @@ h2 {
   transform: translate(-50%, 0) !important;
 }
 
-.official-home-body .official-home-menu:hover .official-menu-item:focus-within:not(:hover) .official-mega-panel {
-  opacity: 0 !important;
-  pointer-events: none !important;
-  visibility: hidden !important;
-  transform: translate(-50%, 8px) !important;
-}
-
 .official-home-body .official-mega-panel section {
   display: grid !important;
   align-content: start !important;
@@ -6479,22 +6415,7 @@ h2 {
 
 @media (max-width: 900px) {
 
-  .official-home-body .official-home-menu,
-  [data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-  [data-theme][data-nav-layout="sidebar"] .official-home-body .official-home-menu,
-  [data-theme][data-nav-layout="sidebar"][data-sidebar-collapsed="true"] .official-home-body .official-home-menu {
-    grid-column: 1 / -1 !important;
-    display: none !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    justify-content: start !important;
-    gap: 6px !important;
-    max-height: min(72dvh, 620px) !important;
-    padding-top: 8px !important;
-    overflow: auto !important;
-  }
-
-  .official-home-body .official-menu-item > button,
+    .official-home-body .official-menu-item > button,
   [data-nav-layout="sidebar"] .official-home-body .official-menu-item > button {
     justify-content: flex-start !important;
     width: 100% !important;
@@ -6528,12 +6449,7 @@ h2 {
     transform: none !important;
   }
 
-  .official-home-body .official-home-menu:hover .official-menu-item:focus-within:not(:hover) .official-mega-panel {
-    display: none !important;
-    transform: none !important;
-  }
-
-  .official-home-body .official-mega-panel section,
+    .official-home-body .official-mega-panel section,
   .official-home-body .official-mega-panel section:first-child {
     border-left: 0 !important;
     border-top: 1px solid color-mix(in srgb, var(--line) 44%, transparent) !important;
@@ -6873,19 +6789,7 @@ body.accessibility-body .legal-document-page {
 }
 
 :is(
-  .portal-body .home-hero,
-  .creator-studio-hero,
-  .bio-hero,
-  .about-hero,
-  .updates-hero,
-  .activity-hero,
-  .faq-archive-hero,
-  .sitemap-hero,
-  .policy-hero,
-  .terms-hero,
-  .license-registry-hero,
-  .accessibility-hero,
-  .trust-hero
+  .creator-studio-hero
 ) {
   min-height: 0;
   padding: 40px 0;
@@ -6897,17 +6801,7 @@ body.accessibility-body .legal-document-page {
 }
 
 :is(
-  .portal-body .home-hero,
-  .creator-studio-hero,
-  .bio-hero,
-  .about-hero,
-  .faq-archive-hero,
-  .sitemap-hero,
-  .policy-hero,
-  .terms-hero,
-  .license-registry-hero,
-  .accessibility-hero,
-  .trust-hero
+  .creator-studio-hero
 ) h1 {
   max-width: 760px;
   text-wrap: balance;
@@ -6982,19 +6876,7 @@ main.shell .eyebrow {
   }
 
   :is(
-    .portal-body .home-hero,
-    .creator-studio-hero,
-    .bio-hero,
-    .about-hero,
-    .updates-hero,
-    .activity-hero,
-    .faq-archive-hero,
-    .sitemap-hero,
-    .policy-hero,
-    .terms-hero,
-    .license-registry-hero,
-    .accessibility-hero,
-    .trust-hero
+    .creator-studio-hero
   ) {
     grid-template-columns: minmax(0, 1fr);
     gap: 20px;
@@ -7002,19 +6884,7 @@ main.shell .eyebrow {
   }
 
   :is(
-    .portal-body .home-hero,
-    .creator-studio-hero,
-    .bio-hero,
-    .about-hero,
-    .faq-archive-hero,
-    .sitemap-hero,
-    .policy-hero,
-    .terms-hero,
-    .license-registry-hero,
-    .accessibility-hero,
-    .trust-hero,
-    .updates-hero,
-    .activity-hero
+    .creator-studio-hero
   ) h1 {
     max-width: 100%;
   }
@@ -7357,7 +7227,6 @@ main.shell .eyebrow {
 [data-theme] body,
 [data-theme] body :is(
   .creator-page,
-  .bio-page,
   .about-page,
   .faq-page,
   .sitemap-page,
@@ -7415,26 +7284,20 @@ main.shell .eyebrow {
 
 [data-theme] body :is(
   main .button,
-  main .updates-action-link,
   main .activity-action-link,
-  main .logboard-action-button,
   main .feedback-cta,
-  main .home-feedback-link,
   main .status-check-button,
   .cache-dialog .button,
   .cache-dialog .cache-confirm-button,
   .cache-dialog .cache-cancel-button,
   .cache-dialog .share-socials button,
   .cache-dialog .share-copy-button,
-  .cache-dialog .notification-test-button,
   .user-profile-mini-button,
   .user-profile-upload,
   .user-profile-actions button,
   .settings-modal-button,
   .settings-modal-link,
   .welcome-actions button,
-  .cookie-notice-actions button,
-  .cookie-notice-actions a,
   .adblock-notice button
 ) {
   box-sizing: border-box;
@@ -7468,26 +7331,20 @@ main.shell .eyebrow {
 
 [data-theme] body :is(
   main .button,
-  main .updates-action-link,
   main .activity-action-link,
-  main .logboard-action-button,
   main .feedback-cta,
-  main .home-feedback-link,
   main .status-check-button,
   .cache-dialog .button,
   .cache-dialog .cache-confirm-button,
   .cache-dialog .cache-cancel-button,
   .cache-dialog .share-socials button,
   .cache-dialog .share-copy-button,
-  .cache-dialog .notification-test-button,
   .user-profile-mini-button,
   .user-profile-upload,
   .user-profile-actions button,
   .settings-modal-button,
   .settings-modal-link,
   .welcome-actions button,
-  .cookie-notice-actions button,
-  .cookie-notice-actions a,
   .adblock-notice button
 ):is(:hover, :focus-visible) {
   border-color: color-mix(in srgb, var(--ink) 28%, var(--line));
@@ -7533,7 +7390,6 @@ main.shell .eyebrow {
 [data-theme] body :is(
   main .activity-action-link[data-activity-clear],
   .cache-dialog .site-data-confirm-button,
-  .site-data-delete-button,
   .settings-modal-button.is-danger
 ):is(:hover, :focus-visible) {
   border-color: var(--danger-action-border-hover);
@@ -8163,58 +8019,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
   }
 }
 
-/* Keep the official home menus deterministic for click, touch, and keyboard use. */
-.official-home-body
-  .official-home-menu.is-click-managed
-  .official-menu-item:focus-within:not(.is-open):not(:hover)
-  > button {
-  background: transparent !important;
-}
-
-.official-home-body
-  .official-home-menu.is-click-managed
-  .official-menu-item:focus-within:not(.is-open):not(:hover)
-  .official-mega-panel {
-  opacity: 0 !important;
-  pointer-events: none !important;
-  visibility: hidden !important;
-  transform: translate(-50%, 8px) !important;
-}
-
-.official-home-body
-  .official-home-menu.is-click-managed
-  .official-menu-item.is-open
-  > button {
-  background: var(--highlight-soft) !important;
-}
-
-.official-home-body
-  .official-home-menu.is-click-managed
-  .official-menu-item.is-open
-  .official-mega-panel {
-  opacity: 1 !important;
-  pointer-events: auto !important;
-  visibility: visible !important;
-  transform: translate(-50%, 0) !important;
-}
-
-@media (max-width: 900px) {
-  .official-home-body
-    .official-home-menu.is-click-managed
-    .official-menu-item:not(.is-open)
-    .official-mega-panel {
-    display: none !important;
-  }
-
-  .official-home-body
-    .official-home-menu.is-click-managed
-    .official-menu-item.is-open
-    .official-mega-panel {
-    display: grid !important;
-    transform: none !important;
-  }
-}
-
 /* Baldi Mods project detail */
 .baldi-project-page {
   padding-bottom: 96px;
@@ -8649,7 +8453,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
 
   .topbar,
   .settings-sidebar,
-  .mobile-menu,
   .mobile-quick-actions,
   .scroll-actions,
   .loading-bar,
@@ -9007,7 +8810,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
 :where(html[data-theme="light"])[data-theme] body :is(
   main .activity-action-link[data-activity-clear],
   .cache-dialog .site-data-confirm-button,
-  .site-data-delete-button,
   .settings-modal-button.is-danger
 ):is(:hover, :focus-visible) {
   color: #000000;
@@ -10163,7 +9965,7 @@ html[data-theme] body :focus-visible {
 
 /* Navigation: glass bar, sentence-case links */
 
-html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button) {
+html[data-theme] body.official-home-body :is(.official-menu-item > button) {
   border: 0 !important;
   border-radius: var(--radius-sm) !important;
   background: transparent !important;
@@ -10174,7 +9976,7 @@ html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu
   text-transform: none !important;
 }
 
-html[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button):is(:hover, :focus-visible) {
+html[data-theme] body.official-home-body :is(.official-menu-item > button):is(:hover, :focus-visible) {
   background: rgba(255, 255, 255, 0.06) !important;
   color: var(--ink) !important;
 }
@@ -10539,7 +10341,7 @@ html:where([data-theme="light"])[data-theme] body[class] {
   --action-muted-bg: rgba(0, 0, 0, 0.05);
 }
 
-html:where([data-theme="light"])[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button):is(:hover, :focus-visible) {
+html:where([data-theme="light"])[data-theme] body.official-home-body :is(.official-menu-item > button):is(:hover, :focus-visible) {
   background: rgba(0, 0, 0, 0.06) !important;
 }
 
@@ -10891,13 +10693,13 @@ html[data-theme="light"] body[class] {
 }
 
 /* Captions sit on photos, so they stay dark in both appearances */
-html[data-theme="light"] body :is(.bento-media, figure) figcaption {
+html[data-theme="light"] body :is(figure) figcaption {
   border-color: rgba(255, 255, 255, 0.14);
   background: rgba(20, 20, 22, 0.62);
   color: #f5f5f7;
 }
 
-html[data-theme="light"] body :is(.bento-media, figure) figcaption :is(span, strong, small) {
+html[data-theme="light"] body :is(figure) figcaption :is(span, strong, small) {
   color: inherit;
 }
 
@@ -10975,18 +10777,18 @@ html[data-theme="light"] body .settings-dialog {
    tinted sidebar tabs, a large pane title, grouped inset rows,
    pop-up buttons and switches. Works for /settings and the settings dialog.
 --------------------------------------------------------------------------- */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
+html[data-theme] body :is(.settings-dialog, .settings-full) {
   --settings-control-bg: rgba(255, 255, 255, 0.1);
   --settings-switch-off: rgba(120, 120, 128, 0.36);
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) {
   --settings-control-bg: #ffffff;
   --settings-switch-off: rgba(120, 120, 128, 0.22);
 }
 
 /* Window */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 12px;
@@ -10994,17 +10796,17 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) .settings-modal {
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
 }
 
 /* Sidebar */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-nav {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-nav {
   gap: 2px;
   padding: 12px 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-close {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-close {
   display: grid;
   place-items: center;
   width: 28px;
@@ -11016,12 +10818,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   color: var(--muted);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-close:hover {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-close:hover {
   background: color-mix(in srgb, var(--ink) 8%, transparent);
   color: var(--ink);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -11036,11 +10838,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab:hover {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab:hover {
   background: color-mix(in srgb, var(--ink) 7%, transparent);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab svg {
   box-sizing: border-box;
   flex: none;
   width: 20px;
@@ -11051,12 +10853,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
 }
 
 /* Content pane */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-content {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-content {
   padding: 22px 28px 28px;
   background: var(--bg);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-panel > :is(h1, h2) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-panel > :is(h1, h2) {
   margin: 0 0 18px;
   padding: 0;
   border: 0;
@@ -11067,7 +10869,7 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
 }
 
 /* Grouped inset rows */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -11079,47 +10881,47 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   border-radius: 0;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row:first-of-type {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row:first-of-type {
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row:last-of-type {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row:last-of-type {
   border-bottom-left-radius: 10px;
   border-bottom-right-radius: 10px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > :last-child:not(:first-child) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > :last-child:not(:first-child) {
   flex: none;
   width: auto;
   margin-left: auto;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > div:first-child {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > div:first-child {
   display: grid;
   gap: 2px;
   min-width: 0;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row strong {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row strong {
   color: var(--ink);
   font-size: 13px;
   font-weight: 500;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-row > div:first-child > span {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-row > div:first-child > span {
   color: var(--muted);
   font-size: 12px;
   line-height: 1.45;
 }
 
 /* Pop-up buttons */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select {
   display: flex;
   justify-content: flex-end;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -11132,12 +10934,12 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-chevron svg {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-chevron svg {
   width: 12px;
   height: 12px;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu {
   padding: 5px;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -11145,7 +10947,7 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button {
   min-height: 26px;
   padding: 0 10px;
   border: 0;
@@ -11156,13 +10958,13 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   font-weight: 400;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button:is(:hover, .is-active) {
+html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button:is(:hover, .is-active) {
   background: var(--brand);
   color: #ffffff;
 }
 
 /* Buttons and links inside rows */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
+html[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
   display: inline-flex;
   align-items: center;
   min-height: 26px;
@@ -11178,16 +10980,16 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   white-space: nowrap;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-danger {
+html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-danger {
   color: #ff453a;
 }
 
-html[data-theme="light"] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-danger {
+html[data-theme="light"] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-danger {
   color: #d70015;
 }
 
 /* Switches */
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle {
   position: relative;
   flex: none;
   width: 38px;
@@ -11202,11 +11004,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   transition: background 0.2s ease;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle::before {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle::before {
   display: none;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle::after {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle::after {
   content: "";
   position: absolute;
   top: 2px;
@@ -11220,20 +11022,20 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   transition: transform 0.2s ease;
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on {
   background: var(--brand);
 }
 
-html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on::after {
+html[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on::after {
   transform: translateX(16px);
 }
 
 @media (max-width: 760px) {
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-nav {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-nav {
     gap: 4px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab {
     flex: none;
     width: auto;
     min-width: 0;
@@ -11241,11 +11043,11 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
     padding: 0 10px 0 6px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-content {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-content {
     padding: 18px 16px 24px;
   }
 
-  html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+  html[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
     width: auto;
     min-width: 0;
     justify-content: flex-start;
@@ -11269,9 +11071,7 @@ html[data-theme] body {
 /* Page header: eyebrow, title, lead ------------------------------------- */
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) h1 {
   margin: 0;
@@ -11281,9 +11081,7 @@ html[data-theme] body main.shell :is(
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) .eyebrow {
   margin: 0 0 10px;
@@ -11304,9 +11102,7 @@ html[data-theme] body main.shell :is(.offline-page, .error-page) .error-code {
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) h1 + p {
   max-width: 640px;
@@ -11321,9 +11117,7 @@ html[data-theme] body main.shell :is(
 /* Every header starts at the same distance below the toolbar, and its copy
    sits at the top of the row instead of floating to the middle of a photo. */
 html[data-theme] body main.shell > :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero
+  .creator-studio-hero, .baldi-project-hero
 ) {
   margin-top: 0;
   padding-top: var(--page-hero-top);
@@ -11339,8 +11133,7 @@ html[data-theme] body main.shell > :is(.offline-page, .error-page) {
 /* Header actions: one button size, and link-style actions look like the
    secondary button everywhere else. */
 html[data-theme] body main.shell :is(
-  .bento-actions, .discover-hero-actions, .creator-studio-actions, .baldi-project-actions,
-  .about-hero-actions, .faq-archive-actions, .trust-hero, .actions
+  .baldi-project-actions, .actions
 ) .button {
   min-height: max(var(--control-height), var(--site-button-accessibility-height, 0px));
   padding: 0 16px;
@@ -11350,8 +11143,7 @@ html[data-theme] body main.shell :is(
 }
 
 html[data-theme] body main.shell :is(
-  .bento-actions, .discover-hero-actions, .creator-studio-actions, .baldi-project-actions,
-  .about-hero-actions, .faq-archive-actions, .bio-hero-actions, .updates-hero-actions, .actions
+  .baldi-project-actions, .actions
 ) {
   gap: 8px;
 }
@@ -11373,18 +11165,14 @@ html[data-theme] body main.shell:is(.updates-page, .activity-page, .feedback-pag
 /* Header copy uses one vertical rhythm: eyebrow, 10px, title, 14px, lead,
    24px, then actions or metadata. Page-specific grid gaps no longer apply. */
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) :where(:has(> h1)) {
   display: block;
 }
 
 html[data-theme] body main.shell :is(
-  .discover-hero, .updates-hero, .activity-hero, .creator-studio-hero, .baldi-project-hero,
-  .bio-hero, .about-hero, .faq-archive-hero, .accessibility-hero, .policy-hero, .terms-hero,
-  .license-registry-hero, .trust-hero, .settings-page-header, .search-page-hero, .sitemap-hero,
+  .creator-studio-hero, .baldi-project-hero,
   .offline-page, .error-page
 ) :is(h1 + p) ~ :not(.sr-only, [hidden]) {
   margin-top: 24px;
@@ -11468,7 +11256,7 @@ html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a:not(.
 
 /* Actions: one neutral solid, one outlined. The accent colour is only for
    links and focus. */
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a),
+html:root[data-theme] body main.shell :is(.button.primary),
 html:root[data-theme] body .button.primary {
   background: var(--m-action);
   color: var(--m-action-ink);
@@ -11476,7 +11264,7 @@ html:root[data-theme] body .button.primary {
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a):is(:hover, :focus-visible),
+html:root[data-theme] body main.shell :is(.button.primary):is(:hover, :focus-visible),
 html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
   background: var(--m-action);
   opacity: 0.86;
@@ -11490,7 +11278,7 @@ html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):n
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])):is(:hover, :focus-visible) {
   background: var(--m-hover);
   transform: none;
 }
@@ -11498,15 +11286,9 @@ html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):n
 /* Surfaces: no fill, no shadow, one hairline. A surface inside a surface
    drops its own frame so frames never stack. */
 html:root[data-theme] body main.shell :is(
-  .bento-card, .brand-logo-card, .brand-use-card, .brand-quote, .creator-project-link, .creator-note,
-  .trust-status-card, .status-overall-meta, .error-console, .offline-panel,
-  .offline-page, .error-page, .error-route-card, .about-route-list, .about-route-index, .about-principles,
-  .about-principle-list, .about-trust-band, .about-next-direction, .about-visual-panel, .bio-media-panel,
-  .bio-editorial-grid, .faq-archive-media, .creator-studio-media, .baldi-project-media, .creator-stage-rail,
-  .creator-pricing-panel, .creator-resources-panel, .release-group, .updates-release-rail,
-  .activity-release-rail, .activity-date-group, .updates-help-band, .activity-help-band,
-  .activity-action-link, .sitemap-route-list, .giscus-shell, .accessibility-limitations-grid,
-  .search-page-results-panel
+  .error-console, .offline-panel,
+  .offline-page, .error-page, .error-route-card, .baldi-project-media,
+  .activity-action-link, .giscus-shell
 ) {
   background: transparent;
   border: 1px solid var(--m-line);
@@ -11514,7 +11296,7 @@ html:root[data-theme] body main.shell :is(
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.bento-card, .creator-project-link, .bento-link, .activity-action-link):is(a, button):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.activity-action-link):is(a, button):is(:hover, :focus-visible) {
   background: var(--m-hover);
   border-color: var(--m-line-strong);
 }
@@ -11584,35 +11366,35 @@ html:root[data-theme] body .site-footer {
 
 /* Settings: monochrome tabs, outlined groups. */
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab svg {
   background: transparent;
   color: var(--m-muted);
   padding: var(--space-0-5);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab.is-active {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab.is-active {
   background: var(--m-active);
   color: var(--m-ink);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab.is-active svg {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab.is-active svg {
   background: transparent;
   color: var(--m-ink);
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-nav, .settings-search) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-nav, .settings-search) {
   background: transparent;
   border: 1px solid var(--m-line);
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-panel :is(.settings-modal-row, .setting-row) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-panel :is(.settings-modal-row) {
   background: transparent;
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   background: transparent;
   border: 1px solid var(--m-line-strong);
   color: var(--m-ink);
@@ -11620,10 +11402,8 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
 
 /* Repeated items: outlined, never filled. */
 html:root[data-theme] body main.shell :is(
-  .offline-tips > article, .creator-guide > article, .likes-list > span, .trust-grid > a,
-  .bento-tiles > :is(a, button), .security-checklist > article, .discover-noteworthy-grid > article,
-  .status-list > article, .home-subscribe-topics > label, .creator-resource-links > a,
-  .terms-notice-board > article, .terms-related-links > a
+  .offline-tips > article,
+  .status-list > article
 ) {
   background: transparent;
   border: 1px solid var(--m-line);
@@ -11843,11 +11623,6 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
 /* Light theme, small text: the brand blue and status green sit just under 4.5:1
    at 12-13px, so those labels use slightly deeper tones. */
 html:root[data-theme="light"] body :is(
-  .license-dossier article > span,
-  .policy-dossier article > span,
-  .terms-dossier article > span,
-  .accessibility-dossier article > span,
-  .brand-section-head > span,
   .error-route-card span
 ) {
   color: #0062cc;
@@ -11874,9 +11649,7 @@ html:root[data-nav-layout="sidebar"][data-theme="light"] body .topbar :is(.nav-l
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
-  .button, .updates-action-link, .activity-action-link, .about-outline-link, .faq-feedback-link,
-  .sitemap-xml-link, .bio-hero-actions a, .accessibility-action-links > a,
-  .creator-resource-links > a, .terms-related-links > a, .home-support-links a, .home-support-links button
+  .button, .activity-action-link, .home-support-links a, .home-support-links button
 ),
 html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
   .button, .cache-confirm-button, .share-socials button, .user-profile-mini-button,
@@ -11907,19 +11680,7 @@ html:root[data-theme] body :is(.cache-dialog, .user-profile-dialog) :is(
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
-  .bento-card, .release-group, .error-route-card, .sitemap-route-list, .updates-help-band,
-  .activity-help-band, .brand-logo-card, .brand-use-card, .brand-quote, .updates-release-meta,
-  .activity-release-meta, .updates-release-rail, .activity-release-rail, .creator-project-link,
-  .trust-status-card, .offline-page, .error-page, .giscus-shell, .search-page-results-panel,
-  .creator-ledger, .creator-stage-rail, .creator-pricing-panel, .creator-resources-panel,
-  .bio-dossier, .bio-editorial-grid, .about-ledger, .about-principles, .about-route-index,
-  .about-trust-band, .about-next-direction, .faq-ledger, .policy-ledger, .terms-ledger,
-  .license-ledger, .accessibility-ledger, .sitemap-ledger, .accessibility-limitations-grid,
-  .privacy-cookie-list, .privacy-scope-panel, .terms-scope-panel, .license-scope-panel,
-  .accessibility-scope-panel, .sitemap-scope-panel,
-  .creator-guide > article, .discover-noteworthy-grid > article, .offline-tips > article,
-  .security-checklist > article, .status-list > article, .terms-notice-board > article,
-  .trust-grid > a
+  .error-route-card, .offline-page, .error-page, .giscus-shell, .offline-tips > article, .status-list > article
 ) {
   background: var(--color-surface);
   border-color: transparent;
@@ -11928,8 +11689,7 @@ html:root[data-theme] body main.shell :is(
 
 /* Picture panels keep the picture edge to edge; only the corners change. */
 html:root[data-theme] body main.shell :is(
-  figure.bento-card, .baldi-project-media, .creator-studio-media, .bio-media-panel,
-  .about-visual-panel, .faq-archive-media
+  .baldi-project-media
 ) {
   border-color: transparent;
   border-radius: var(--radius-card);
@@ -11937,8 +11697,7 @@ html:root[data-theme] body main.shell :is(
 
 /* A card inside a card. */
 html:root[data-theme] body main.shell :is(
-  .offline-panel, .error-console, .bento-tiles > a, .creator-plan-list, .creator-note,
-  .status-overall-meta, .offline-page .offline-tips > article
+  .offline-panel, .error-console, .offline-page .offline-tips > article
 ) {
   background: var(--color-surface-raised);
   border-color: transparent;
@@ -11947,7 +11706,7 @@ html:root[data-theme] body main.shell :is(
 
 /* Cards that are links darken a little under the pointer. */
 html:root[data-theme] body main.shell :is(
-  a.bento-card, .creator-project-link, .error-route-card, .trust-grid > a
+  .error-route-card
 ):is(:hover, :focus-visible) {
   background: var(--color-surface-hover);
   border-color: transparent;
@@ -11965,10 +11724,8 @@ html:root[data-theme] body main.shell :is(
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
-  .section-heading, .discover-section-heading, .discover-spotlight-copy, .baldi-project-section-heading,
-  .baldi-project-notice, .creator-project-index-copy, .creator-guide, .about-section-copy,
-  .about-trust-copy, .about-next-direction, .bio-editorial-grid, .brand-section-head,
-  .feedback-community-copy, .faq-feedback-strip, .sitemap-directory-group header
+  .baldi-project-section-heading,
+  .baldi-project-notice
 ) h2 {
   font-size: var(--heading-section);
   font-weight: var(--weight-semibold);
@@ -11983,7 +11740,7 @@ html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   letter-spacing: var(--tracking-heading);
 }
 
-html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2 {
+html:root[data-theme] body main.shell :is(.offline-tips) h2 {
   font-size: var(--heading-small);
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);
@@ -14065,7 +13822,7 @@ html:root[data-theme] body :is(dialog, [role="dialog"], [aria-modal="true"]) :is
 }
 
 /* Settings controls, in the dialog and on the settings page: small pills. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link) {
   min-height: var(--size-control-sm);
   padding: 0 var(--space-3);
   background: transparent;
@@ -14073,23 +13830,23 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
   border-radius: var(--radius-pill);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-button, .settings-modal-link):not(.is-primary):is(:hover, :focus-visible) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-button, .settings-modal-link):not(.is-primary):is(:hover, :focus-visible) {
   background: var(--color-hover);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-primary {
   background: var(--color-action);
   border-color: transparent;
   color: var(--color-action-ink);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-button.is-primary:is(:hover, :focus-visible) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-button.is-primary:is(:hover, :focus-visible) {
   background: var(--color-action);
   color: var(--color-action-ink);
   opacity: 0.86;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   min-height: var(--size-control-sm);
   padding-inline: var(--space-3) var(--space-2);
   border-radius: var(--radius-pill);
@@ -14097,22 +13854,22 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
 
 /* The chosen option in a select menu: the same quiet fill as the current
    page in the sidebar. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button {
   border-radius: var(--radius-md);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-menu button.is-active {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-menu button.is-active {
   background: var(--color-active);
   color: var(--color-ink);
   font-weight: var(--weight-semibold);
 }
 
 /* Switches: on is the action colour, with the knob in its ink. */
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on {
   background: var(--color-action);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .toggle.is-on::after {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .toggle.is-on::after {
   background: var(--color-action-ink);
 }
 
@@ -14184,7 +13941,7 @@ html[data-theme] body :is(
 }
 
 /* The primary button keeps its own label colour on hover and focus. */
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a):is(:hover, :focus-visible),
+html:root[data-theme] body main.shell :is(.button.primary):is(:hover, :focus-visible),
 html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
   color: var(--m-action-ink, var(--action-ink));
 }

@@ -309,13 +309,13 @@ html[data-theme="light"] body[class] {
 }
 
 /* Captions sit on photos, so they stay dark in both appearances */
-html[data-theme="light"] body :is(.bento-media, figure) figcaption {
+html[data-theme="light"] body :is(figure) figcaption {
   border-color: rgba(255, 255, 255, 0.14);
   background: rgba(20, 20, 22, 0.62);
   color: #f5f5f7;
 }
 
-html[data-theme="light"] body :is(.bento-media, figure) figcaption :is(span, strong, small) {
+html[data-theme="light"] body :is(figure) figcaption :is(span, strong, small) {
   color: inherit;
 }
 

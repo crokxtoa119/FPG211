@@ -7,7 +7,7 @@ html:where([data-theme="light"])[data-theme] body[class] {
   --action-muted-bg: rgba(0, 0, 0, 0.05);
 }
 
-html:where([data-theme="light"])[data-theme] body.official-home-body :is(.official-menu-link, .official-menu-item > button):is(:hover, :focus-visible) {
+html:where([data-theme="light"])[data-theme] body.official-home-body :is(.official-menu-item > button):is(:hover, :focus-visible) {
   background: rgba(0, 0, 0, 0.06) !important;
 }
 

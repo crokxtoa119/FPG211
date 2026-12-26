@@ -7,19 +7,7 @@
 --------------------------------------------------------------------------- */
 
 html:root[data-theme] body main.shell :is(
-  .bento-card, .release-group, .error-route-card, .sitemap-route-list, .updates-help-band,
-  .activity-help-band, .brand-logo-card, .brand-use-card, .brand-quote, .updates-release-meta,
-  .activity-release-meta, .updates-release-rail, .activity-release-rail, .creator-project-link,
-  .trust-status-card, .offline-page, .error-page, .giscus-shell, .search-page-results-panel,
-  .creator-ledger, .creator-stage-rail, .creator-pricing-panel, .creator-resources-panel,
-  .bio-dossier, .bio-editorial-grid, .about-ledger, .about-principles, .about-route-index,
-  .about-trust-band, .about-next-direction, .faq-ledger, .policy-ledger, .terms-ledger,
-  .license-ledger, .accessibility-ledger, .sitemap-ledger, .accessibility-limitations-grid,
-  .privacy-cookie-list, .privacy-scope-panel, .terms-scope-panel, .license-scope-panel,
-  .accessibility-scope-panel, .sitemap-scope-panel,
-  .creator-guide > article, .discover-noteworthy-grid > article, .offline-tips > article,
-  .security-checklist > article, .status-list > article, .terms-notice-board > article,
-  .trust-grid > a
+  .error-route-card, .offline-page, .error-page, .giscus-shell, .offline-tips > article, .status-list > article
 ) {
   background: var(--color-surface);
   border-color: transparent;
@@ -28,8 +16,7 @@ html:root[data-theme] body main.shell :is(
 
 /* Picture panels keep the picture edge to edge; only the corners change. */
 html:root[data-theme] body main.shell :is(
-  figure.bento-card, .baldi-project-media, .creator-studio-media, .bio-media-panel,
-  .about-visual-panel, .faq-archive-media
+  .baldi-project-media
 ) {
   border-color: transparent;
   border-radius: var(--radius-card);
@@ -37,8 +24,7 @@ html:root[data-theme] body main.shell :is(
 
 /* A card inside a card. */
 html:root[data-theme] body main.shell :is(
-  .offline-panel, .error-console, .bento-tiles > a, .creator-plan-list, .creator-note,
-  .status-overall-meta, .offline-page .offline-tips > article
+  .offline-panel, .error-console, .offline-page .offline-tips > article
 ) {
   background: var(--color-surface-raised);
   border-color: transparent;
@@ -47,7 +33,7 @@ html:root[data-theme] body main.shell :is(
 
 /* Cards that are links darken a little under the pointer. */
 html:root[data-theme] body main.shell :is(
-  a.bento-card, .creator-project-link, .error-route-card, .trust-grid > a
+  .error-route-card
 ):is(:hover, :focus-visible) {
   background: var(--color-surface-hover);
   border-color: transparent;

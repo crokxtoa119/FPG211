@@ -68,7 +68,7 @@ html:root[data-nav-layout="sidebar"][data-theme] body .topbar .nav-links a:not(.
 
 /* Actions: one neutral solid, one outlined. The accent colour is only for
    links and focus. */
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a),
+html:root[data-theme] body main.shell :is(.button.primary),
 html:root[data-theme] body .button.primary {
   background: var(--m-action);
   color: var(--m-action-ink);
@@ -76,7 +76,7 @@ html:root[data-theme] body .button.primary {
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.primary, .faq-feedback-link, .accessibility-action-links > a):is(:hover, :focus-visible),
+html:root[data-theme] body main.shell :is(.button.primary):is(:hover, :focus-visible),
 html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
   background: var(--m-action);
   opacity: 0.86;
@@ -90,7 +90,7 @@ html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):n
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"]), .updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])):is(:hover, :focus-visible) {
   background: var(--m-hover);
   transform: none;
 }
@@ -98,15 +98,9 @@ html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):n
 /* Surfaces: no fill, no shadow, one hairline. A surface inside a surface
    drops its own frame so frames never stack. */
 html:root[data-theme] body main.shell :is(
-  .bento-card, .brand-logo-card, .brand-use-card, .brand-quote, .creator-project-link, .creator-note,
-  .trust-status-card, .status-overall-meta, .error-console, .offline-panel,
-  .offline-page, .error-page, .error-route-card, .about-route-list, .about-route-index, .about-principles,
-  .about-principle-list, .about-trust-band, .about-next-direction, .about-visual-panel, .bio-media-panel,
-  .bio-editorial-grid, .faq-archive-media, .creator-studio-media, .baldi-project-media, .creator-stage-rail,
-  .creator-pricing-panel, .creator-resources-panel, .release-group, .updates-release-rail,
-  .activity-release-rail, .activity-date-group, .updates-help-band, .activity-help-band,
-  .activity-action-link, .sitemap-route-list, .giscus-shell, .accessibility-limitations-grid,
-  .search-page-results-panel
+  .error-console, .offline-panel,
+  .offline-page, .error-page, .error-route-card, .baldi-project-media,
+  .activity-action-link, .giscus-shell
 ) {
   background: transparent;
   border: 1px solid var(--m-line);
@@ -114,7 +108,7 @@ html:root[data-theme] body main.shell :is(
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(.bento-card, .creator-project-link, .bento-link, .activity-action-link):is(a, button):is(:hover, :focus-visible) {
+html:root[data-theme] body main.shell :is(.activity-action-link):is(a, button):is(:hover, :focus-visible) {
   background: var(--m-hover);
   border-color: var(--m-line-strong);
 }
@@ -184,35 +178,35 @@ html:root[data-theme] body .site-footer {
 
 /* Settings: monochrome tabs, outlined groups. */
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab svg {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab svg {
   background: transparent;
   color: var(--m-muted);
   padding: var(--space-0-5);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab.is-active {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab.is-active {
   background: var(--m-active);
   color: var(--m-ink);
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-tab.is-active svg {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-tab.is-active svg {
   background: transparent;
   color: var(--m-ink);
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) :is(.settings-modal-nav, .settings-search) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) :is(.settings-modal-nav, .settings-search) {
   background: transparent;
   border: 1px solid var(--m-line);
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .settings-modal-panel :is(.settings-modal-row, .setting-row) {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .settings-modal-panel :is(.settings-modal-row) {
   background: transparent;
   box-shadow: none;
 }
 
-html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-full) .setting-select-trigger {
+html:root[data-theme] body :is(.settings-dialog, .settings-full) .setting-select-trigger {
   background: transparent;
   border: 1px solid var(--m-line-strong);
   color: var(--m-ink);
@@ -220,10 +214,8 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
 
 /* Repeated items: outlined, never filled. */
 html:root[data-theme] body main.shell :is(
-  .offline-tips > article, .creator-guide > article, .likes-list > span, .trust-grid > a,
-  .bento-tiles > :is(a, button), .security-checklist > article, .discover-noteworthy-grid > article,
-  .status-list > article, .home-subscribe-topics > label, .creator-resource-links > a,
-  .terms-notice-board > article, .terms-related-links > a
+  .offline-tips > article,
+  .status-list > article
 ) {
   background: transparent;
   border: 1px solid var(--m-line);
@@ -443,11 +435,6 @@ html:root[data-theme] body .cookie-settings-dialog[data-cookie-first-visit="true
 /* Light theme, small text: the brand blue and status green sit just under 4.5:1
    at 12-13px, so those labels use slightly deeper tones. */
 html:root[data-theme="light"] body :is(
-  .license-dossier article > span,
-  .policy-dossier article > span,
-  .terms-dossier article > span,
-  .accessibility-dossier article > span,
-  .brand-section-head > span,
   .error-route-card span
 ) {
   color: #0062cc;
