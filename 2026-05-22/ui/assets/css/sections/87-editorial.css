@@ -1410,6 +1410,253 @@ html:root[data-theme] body main.shell .search-rows > .search-empty {
   color: var(--color-muted);
 }
 
+/* ---- Settings: the sections on the left, the open one on the right.
+   The switches, pop-up buttons and row buttons keep the look they share
+   with the settings dialog (65-settings.css, 88-layers.css). ---- */
+
+html:root[data-theme] body main.shell .settings-editorial .settings-find {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 520px;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 48px;
+  margin: 0;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search:focus-within {
+  border-color: var(--color-ink);
+  box-shadow: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--color-muted);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search input[type="search"][data-settings-search] {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  box-shadow: none;
+  font: inherit;
+  font-size: var(--text-base);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search input::placeholder {
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-search-empty {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal {
+  position: static;
+  width: auto;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  margin: 0;
+  overflow: visible;
+  border-width: 1px 0 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-nav {
+  position: static;
+  display: grid;
+  gap: 0;
+  width: auto;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-close {
+  display: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab {
+  justify-content: flex-start;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  min-height: 48px;
+  padding: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab:first-child {
+  border-top: 0;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab svg {
+  display: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab:hover {
+  background: none;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab.is-active {
+  background: none;
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-content {
+  min-width: 0;
+  height: auto;
+  max-height: none;
+  padding: 0;
+  overflow: visible;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-panel > h2 {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-heading);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-panel .settings-modal-row {
+  gap: var(--space-6);
+  min-height: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-row > div:first-child {
+  gap: var(--space-1);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-row strong,
+html:root[data-theme] body main.shell .settings-editorial .settings-auth-intro strong,
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-row > div:first-child > span,
+html:root[data-theme] body main.shell .settings-editorial .settings-auth-intro span,
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice span {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-auth-intro,
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-profile {
+  margin: 0;
+  padding: var(--space-5) 0;
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice-list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice {
+  display: grid;
+  gap: var(--space-1);
+  width: 100%;
+  margin: 0;
+  padding: var(--space-5) 0 var(--space-5) var(--space-8);
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  text-align: left;
+  position: relative;
+}
+
+/* A round mark in front says which of the two is chosen. */
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--space-5) + 4px);
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 50%;
+  background: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal-choice.is-active::before {
+  border: 6px solid var(--color-ink);
+}
+
+/* Searching: every section opens; rows and sections with no match hide. */
+html:root[data-theme] body main.shell .settings-editorial .settings-modal.is-searching .settings-modal-nav {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal.is-searching .settings-modal-panel {
+  display: block !important;
+  margin: 0 0 var(--space-10);
+}
+
+html:root[data-theme] body main.shell .settings-editorial .settings-modal.is-searching .settings-modal-panel.is-search-empty,
+html:root[data-theme] body main.shell .settings-editorial .settings-modal.is-searching .settings-modal-row.is-search-miss {
+  display: none !important;
+}
+
 /* ---- Status ---- */
 
 /* The overall state: the large sentence, with the two readings under it. */
@@ -1556,6 +1803,23 @@ html:root[data-theme] body main.shell .status-editorial .status-monitor-note {
 }
 
 @media (max-width: 1100px) {
+  html:root[data-theme] body main.shell .settings-editorial .settings-modal-nav {
+    display: flex;
+    flex-flow: row wrap;
+    gap: var(--space-1) var(--space-6);
+  }
+
+  html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab {
+    width: auto;
+    min-height: 44px;
+    border-top: 0;
+  }
+
+  html:root[data-theme] body main.shell .settings-editorial .settings-modal-tab.is-active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+
   html:root[data-theme] body main.shell .home-block {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
