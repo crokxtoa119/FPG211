@@ -2,12 +2,6 @@
   display: grid;
 }
 
-.logboard-action-button {
-  appearance: none;
-  font: inherit;
-  cursor: pointer;
-}
-
 .feedback-page .updates-hero-copy p {
   max-width: 620px;
 }
@@ -16,18 +10,7 @@
   justify-content: flex-start;
 }
 
-.logboard-help-band .updates-action-link,
-.logboard-help-band .logboard-action-button {
-  flex: 0 0 auto;
-}
-
 @media (max-width: 900px) {
-
-  .logboard-hero,
-  .logboard-meta,
-  .logboard-board {
-    grid-template-columns: 1fr;
-  }
 
   .accessibility-standard-actions {
     flex-direction: column;
@@ -35,28 +18,6 @@
 
   .accessibility-standard-actions a {
     width: fit-content;
-  }
-}
-
-@media (max-width: 560px) {
-
-  .logboard-help-band .updates-action-link,
-  .logboard-help-band .logboard-action-button {
-    width: 100%;
-  }
-
-  .feedback-community-header {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .feedback-community-header .updates-action-link {
-    width: 100%;
-  }
-
-  .feedback-community-notice {
-    grid-template-columns: 1fr;
-    gap: 6px;
   }
 }
 
