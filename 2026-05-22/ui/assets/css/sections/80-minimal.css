@@ -174,19 +174,6 @@ html:root[data-theme] body main.shell p a:not(.button) {
   color: var(--m-link);
 }
 
-/* Tags and kickers: quiet outlined labels instead of filled pills. */
-html:root[data-theme] body :is(.release-badge, .activity-type-badge) {
-  background: transparent;
-  border: 1px solid var(--m-line-strong);
-  border-radius: var(--radius-sm);
-  color: var(--m-muted);
-  box-shadow: none;
-}
-
-html:root[data-theme] body main.shell .release-group > header {
-  background: transparent;
-}
-
 /* Footer links read as plain text links. */
 html:root[data-theme] body .site-footer-links a {
   background: transparent;
@@ -279,15 +266,6 @@ html:root[data-theme] body :is(
   border: 1px solid var(--m-line-strong);
   border-radius: var(--radius-md);
   box-shadow: none;
-}
-
-/* Plain group headers (feedback) need their own padding. */
-html:root[data-theme] body main.shell .release-group > header:not(:has(> button)) {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--m-line);
 }
 
 /* Mobile chrome: flat bars split by one hairline. */

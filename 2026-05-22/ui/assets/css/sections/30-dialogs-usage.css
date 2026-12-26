@@ -2,14 +2,6 @@
   display: grid;
 }
 
-.feedback-page .updates-hero-copy p {
-  max-width: 620px;
-}
-
-.feedback-page .updates-hero-actions {
-  justify-content: flex-start;
-}
-
 @media (max-width: 900px) {
 
   .accessibility-standard-actions {
@@ -430,13 +422,7 @@
     min-height: 0;
   }
 
-  .updates-hero,
-  .updates-release-meta,
-  .updates-release-board,
   .search-page-hero,
-  .activity-hero,
-  .activity-release-meta,
-  .activity-release-board,
   .sitemap-hero,
   .trust-hero,
   .security-checklist,
@@ -446,60 +432,7 @@
     grid-template-columns: 1fr;
   }
 
-  .updates-release-rail {
-    position: static;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .updates-release-rail strong {
-    grid-column: 1 / -1;
-  }
-
-  .activity-release-rail {
-    position: static;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .activity-release-rail strong {
-    grid-column: 1 / -1;
-  }
-
   .security-checklist {
-    grid-template-columns: 1fr;
-  }
-
-  .activity-item {
-    grid-template-columns: 1fr;
-  }
-
-  .activity-item a {
-    max-width: 100%;
-  }
-
-  .activity-date-toggle {
-    min-height: 54px;
-    padding: 0 14px;
-  }
-
-  .activity-date-toggle-main {
-    gap: 9px;
-  }
-
-  .activity-date-count {
-    padding-left: 9px;
-  }
-
-  .release-entry {
-    grid-template-columns: 1fr;
-  }
-
-  .updates-help-band {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .activity-help-band {
-    align-items: stretch;
     grid-template-columns: 1fr;
   }
 
