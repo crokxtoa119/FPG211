@@ -1337,12 +1337,15 @@ html:root[data-theme] body main.shell .search-suggest > .search-recent-list {
   margin: 0;
 }
 
+/* The dialog scrolls its results in a short pane; the page shows them all. */
 html:root[data-theme] body main.shell .search-rows {
   display: grid;
   gap: 0;
   min-width: 0;
+  max-height: none;
   margin: 0;
   padding: 0;
+  overflow: visible;
 }
 
 html:root[data-theme] body main.shell .search-rows > .search-result {
