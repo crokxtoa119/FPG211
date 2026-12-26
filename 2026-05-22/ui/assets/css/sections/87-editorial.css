@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity, Discover
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity, Discover, policy documents
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -825,8 +825,9 @@ html:root[data-theme] body main.shell .home-route-text .home-route-meta {
   font-size: var(--text-sm);
 }
 
-/* A step: a paragraph, then its points as a ruled list. */
-html:root[data-theme] body main.shell .creator-step > p {
+/* Running text beside a heading: paragraphs, then any points as a ruled
+   list. Creator steps and the policy documents use it. */
+html:root[data-theme] body main.shell .home-prose > p {
   max-width: 46em;
   margin: 0;
   font-size: var(--text-md);
@@ -834,14 +835,14 @@ html:root[data-theme] body main.shell .creator-step > p {
   color: var(--color-ink);
 }
 
-html:root[data-theme] body main.shell .creator-step > ul {
+html:root[data-theme] body main.shell .home-prose > ul {
   display: grid;
   margin: var(--space-6) 0 0;
   padding: 0;
   list-style: none;
 }
 
-html:root[data-theme] body main.shell .creator-step > ul > li {
+html:root[data-theme] body main.shell .home-prose > ul > li {
   padding-block: var(--space-3);
   border-top: 1px solid var(--color-line);
   font-size: var(--text-base);
@@ -875,7 +876,7 @@ html:root[data-theme] body main.shell .creator-plans span {
   color: var(--color-muted);
 }
 
-html:root[data-theme] body main.shell .creator-step > .creator-footnote {
+html:root[data-theme] body main.shell .home-prose > .creator-footnote {
   margin-top: var(--space-8);
   padding-top: var(--space-4);
   border-top: 1px solid var(--color-line);
@@ -884,7 +885,7 @@ html:root[data-theme] body main.shell .creator-step > .creator-footnote {
   color: var(--color-muted);
 }
 
-html:root[data-theme] body main.shell .creator-step > .home-support-links {
+html:root[data-theme] body main.shell .home-prose > .home-support-links {
   margin-top: var(--space-6);
 }
 
@@ -1082,6 +1083,48 @@ html:root[data-theme] body main.shell .discover-feature > .home-facts {
   margin: 0;
   padding: 0;
   border: 0;
+}
+
+/* ---- Policy documents: security, privacy, terms, licence, accessibility ---- */
+
+/* The date a document was last changed, under its lead. */
+html:root[data-theme] body main.shell .home-intro .home-note {
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-prose > p + p {
+  margin-top: var(--space-4);
+}
+
+html:root[data-theme] body main.shell .home-prose > a,
+html:root[data-theme] body main.shell .home-prose > p a {
+  color: var(--color-ink);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+html:root[data-theme] body main.shell .home-prose > a {
+  display: inline-block;
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+}
+
+html:root[data-theme] body main.shell .home-prose > .home-points {
+  margin-top: var(--space-6);
+}
+
+/* Inside running text the first point keeps its rule: it follows a
+   paragraph, not the section's own line. */
+html:root[data-theme] body main.shell .home-split .home-prose > .home-points > li:first-child {
+  border-top: 1px solid var(--color-line);
+}
+
+/* A long contents row: titles only, so they may wrap. */
+html:root[data-theme] body main.shell .doc-topics a strong {
+  font-size: var(--text-base);
 }
 
 /* ---- Status ---- */

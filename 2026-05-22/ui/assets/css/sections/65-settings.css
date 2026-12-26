@@ -280,11 +280,6 @@ html[data-theme] body :is(.settings-dialog, .settings-modal-shell, .settings-ful
   }
 }
 
-/* License: the extra font paragraph sits in the same column as the body text */
-html[data-theme] body .license-dossier article > p + p {
-  grid-column: -2 / -1;
-}
-
 /* ---------------------------------------------------------------------------
    Full-page settings (/settings): lives inside the site layout
 --------------------------------------------------------------------------- */

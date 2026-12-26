@@ -250,14 +250,6 @@ html:root[data-theme] body main.shell :is(
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(
-  .trust-grid > a, .bento-tiles > :is(a, button), .creator-resource-links > a,
-  .terms-related-links > a, .home-subscribe-topics > label
-):is(:hover, :focus-visible) {
-  background: var(--m-hover);
-  border-color: var(--m-line-strong);
-}
-
 /* Fields. */
 html:root[data-theme] body :is(
   main.shell input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), main.shell textarea, main.shell select

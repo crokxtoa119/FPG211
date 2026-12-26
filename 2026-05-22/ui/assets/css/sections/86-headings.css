@@ -20,11 +20,6 @@ html:root[data-theme] body main.shell :is(
   letter-spacing: var(--tracking-heading);
 }
 
-html:root[data-theme] body main.shell :is(
-  .policy-dossier, .terms-dossier, .license-dossier, .accessibility-dossier,
-  .accessibility-section-heading, .accessibility-standard-actions, .terms-standard-actions,
-  .updates-help-band, .activity-help-band, .bento-card, .release-entry, .security-checklist
-) h2,
 html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   font-size: var(--heading-sub);
   font-weight: var(--weight-semibold);

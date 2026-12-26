@@ -48,34 +48,22 @@
   color: var(--legal-ink);
 }
 
-.policy-hero,
-.license-registry-hero,
-.terms-hero,
-.accessibility-hero {
+.license-registry-hero {
   display: grid;
   gap: clamp(28px, 5vw, 78px);
 }
 
-.policy-hero-copy,
-.license-hero-copy,
-.terms-hero-copy,
-.accessibility-hero-copy {
+.license-hero-copy {
   gap: clamp(16px, 2vw, 24px);
   align-content: end;
   min-width: 0;
 }
 
-.policy-hero h1,
-.license-registry-hero h1,
-.terms-hero h1,
-.accessibility-hero h1 {
+.license-registry-hero h1 {
   overflow-wrap: break-word;
 }
 
-.policy-updated,
-.license-updated,
-.terms-updated,
-.accessibility-updated {
+.license-updated {
   width: fit-content;
   margin: 0;
   padding: 8px 0 0;
@@ -85,88 +73,26 @@
   font-weight: 700;
 }
 
-.policy-ledger span,
-.license-ledger span,
-.terms-ledger span,
-.accessibility-ledger span,
-.policy-dossier article > span,
-.license-dossier article > span,
-.terms-dossier article > span,
-.accessibility-dossier article > span {
+.license-ledger span {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0;
   text-transform: none;
 }
 
-.policy-ledger,
-.license-ledger,
-.terms-ledger,
-.accessibility-ledger {
+.license-ledger {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-.policy-ledger div,
-.license-ledger div,
-.terms-ledger div,
-.accessibility-ledger div {
+.license-ledger div {
   display: grid;
   gap: 12px;
   border-right: 1px solid var(--legal-line);
 }
 
-.policy-ledger div:last-child,
-.license-ledger div:last-child,
-.terms-ledger div:last-child,
-.accessibility-ledger div:last-child {
+.license-ledger div:last-child {
   border-right: 0;
-}
-
-.policy-dossier,
-.license-dossier,
-.terms-dossier,
-.accessibility-dossier {
-  display: grid;
-  padding-top: clamp(28px, 5vw, 72px);
-}
-
-.policy-dossier article,
-.license-dossier article,
-.terms-dossier article,
-.accessibility-dossier article {
-  display: grid;
-  gap: clamp(18px, 4vw, 54px);
-  align-items: start;
-  padding: clamp(28px, 5vw, 54px) 0;
-  border-bottom: 1px solid var(--legal-line);
-}
-
-.policy-dossier article:first-child,
-.license-dossier article:first-child,
-.terms-dossier article:first-child,
-.accessibility-dossier article:first-child {
-  border-top: 1px solid var(--legal-line);
-}
-
-.policy-dossier h2,
-.license-dossier h2,
-.terms-dossier h2,
-.accessibility-dossier h2 {
-  margin: 0;
-  color: var(--legal-ink);
-  text-wrap: balance;
-}
-
-.policy-dossier p,
-.license-dossier p,
-.terms-dossier p,
-.accessibility-dossier p {
-  max-width: 760px;
-  margin: 0;
-  color: var(--legal-muted);
-  font-size: clamp(16px, 1.4vw, 19px);
-  line-height: 1.78;
 }
 
 .license-official-hero {
@@ -185,97 +111,6 @@
 
 .license-scope-panel p {
   margin: 0;
-}
-
-.license-page .license-dossier article {
-  grid-template-columns: 82px minmax(260px, 0.78fr) minmax(340px, 1fr);
-}
-
-.license-page .license-dossier h2 {
-  font-family: inherit;
-  font-size: clamp(24px, 3vw, 40px);
-  line-height: 1.12;
-}
-
-.privacy-official-hero {
-  grid-template-columns: minmax(0, 1fr) minmax(300px, 430px);
-}
-
-.privacy-official-hero h1 {
-  font-family: inherit;
-}
-
-.privacy-scope-panel {
-  display: grid;
-  gap: 14px;
-  min-width: 0;
-}
-
-.privacy-scope-panel p {
-  margin: 0;
-}
-
-.privacy-body .policy-dossier h2 {
-  font-family: inherit;
-}
-
-.accessibility-scope-panel {
-  min-width: 0;
-}
-
-.accessibility-scope-panel p {
-  margin: 0;
-}
-
-.accessibility-standard-actions {
-  justify-content: space-between;
-}
-
-.accessibility-standard-actions h2 {
-  margin: 0;
-}
-
-.accessibility-standard-actions p {
-  margin: 8px 0 0;
-}
-
-.accessibility-standard-actions a {
-  white-space: nowrap;
-}
-
-.accessibility-standard-actions a:hover,
-.accessibility-standard-actions a:focus-visible {
-  background: rgba(255, 255, 255, 0.1);
-  outline: none;
-}
-
-.privacy-cookie-list {
-  max-width: 760px;
-}
-
-.privacy-cookie-list li {
-  grid-template-columns: minmax(118px, 0.34fr) minmax(0, 1fr);
-  align-items: start;
-  background: transparent;
-}
-
-.policy-dossier a,
-.license-dossier a,
-.terms-dossier a,
-.accessibility-dossier a {
-  display: inline-flex;
-  width: fit-content;
-  margin-top: 14px;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.policy-dossier a:hover,
-.license-dossier a:hover,
-.terms-dossier a:hover,
-.accessibility-dossier a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 .feedback-cta {

@@ -1215,40 +1215,11 @@
   display: grid;
 }
 
-.trust-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.48fr);
-  gap: clamp(18px, 4vw, 42px);
-}
-
-.trust-hero p:not(.eyebrow),
-.trust-status-card p,
-.status-list p,
-.security-checklist p {
+.status-list p {
   font-weight: 650;
   line-height: 1.65;
 }
 
-.trust-status-card {
-  display: grid;
-  align-content: end;
-  gap: 12px;
-  min-height: 240px;
-}
-
-.trust-status-card span {
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: none;
-}
-
-.security-checklist {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.security-checklist article,
 .status-list article {
   display: grid;
   gap: 10px;
@@ -1258,14 +1229,12 @@
   text-decoration: none;
 }
 
-.security-checklist h2,
 .status-list strong {
   margin: 0;
   font-size: clamp(18px, 2.4vw, 24px);
   line-height: 1.15;
 }
 
-.security-checklist p,
 .status-list p {
   margin: 0;
 }

@@ -319,11 +319,6 @@
 }
 }
 
-:where(html[data-theme="light"]) .trust-status-card span,
-:where(html[data-theme="light"]) .trust-hero .eyebrow {
-  color: rgba(26, 26, 26, 0.64);
-}
-
 :root:where([data-theme="light"]) {
   --popup-backdrop: rgba(250, 250, 250, 0.72);
 }
@@ -335,11 +330,6 @@
   .settings-modal-button.is-danger
 ):is(:hover, :focus-visible) {
   color: #000000;
-}
-
-:where(html[data-theme="light"]) .terms-related-links a:hover,
-:where(html[data-theme="light"]) .terms-related-links a:focus-visible {
-  background: #dcdcdc;
 }
 
 :where(html[data-theme="light"]) .keyboard-shortcuts-dialog {

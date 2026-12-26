@@ -2,17 +2,6 @@
   display: grid;
 }
 
-@media (max-width: 900px) {
-
-  .accessibility-standard-actions {
-    flex-direction: column;
-  }
-
-  .accessibility-standard-actions a {
-    width: fit-content;
-  }
-}
-
 [data-theme="dark"] .home-body,
 [data-theme="dark"] .about-body,
 [data-theme="dark"] .creator-body,
@@ -45,15 +34,11 @@
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
 }
 
-[data-theme] .policy-hero h1,
-[data-theme] .license-registry-hero h1,
-[data-theme] .terms-hero h1 {
+[data-theme] .license-registry-hero h1 {
   color: var(--ink);
 }
 
-[data-theme] .policy-lead,
-[data-theme] .license-lead,
-[data-theme] .terms-lead {
+[data-theme] .license-lead {
   color: var(--muted);
 }
 
@@ -424,15 +409,9 @@
 
   .search-page-hero,
   .sitemap-hero,
-  .trust-hero,
-  .security-checklist,
   .error-page,
   .offline-page,
   .offline-tips {
-    grid-template-columns: 1fr;
-  }
-
-  .security-checklist {
     grid-template-columns: 1fr;
   }
 
@@ -571,46 +550,23 @@
 }
 
 @media (max-width: 1180px) {
-  .policy-hero,
-  .license-registry-hero,
-  .terms-hero,
-  .accessibility-hero {
+  .license-registry-hero {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 900px) {
 
-  .policy-ledger,
-  .license-ledger,
-  .terms-ledger,
-  .accessibility-ledger {
+  .license-ledger {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .policy-ledger div:nth-child(2n),
-  .license-ledger div:nth-child(2n),
-  .terms-ledger div:nth-child(2n),
-  .accessibility-ledger div:nth-child(2n) {
+  .license-ledger div:nth-child(2n) {
     border-right: 0;
   }
 
-  .policy-ledger div:nth-child(-n + 2),
-  .license-ledger div:nth-child(-n + 2),
-  .terms-ledger div:nth-child(-n + 2),
-  .accessibility-ledger div:nth-child(-n + 2) {
+  .license-ledger div:nth-child(-n + 2) {
     border-bottom: 1px solid var(--legal-line);
-  }
-
-  .policy-dossier article,
-  .license-dossier article,
-  .terms-dossier article,
-  .accessibility-dossier article {
-    gap: 14px;
-  }
-
-  .license-page .license-dossier article {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -631,66 +587,17 @@
     margin-top: 12px;
   }
 
-  .accessibility-official-hero h1 {
-    word-break: keep-all;
-    overflow-wrap: normal;
-  }
-
-  .privacy-cookie-list li {
+  .license-ledger {
     grid-template-columns: 1fr;
   }
 
-  .policy-ledger,
-  .license-ledger,
-  .terms-ledger,
-  .accessibility-ledger {
-    grid-template-columns: 1fr;
-  }
-
-  .policy-ledger div,
-  .license-ledger div,
-  .terms-ledger div,
-  .accessibility-ledger div {
+  .license-ledger div {
     border-right: 0;
     border-bottom: 1px solid var(--legal-line);
   }
 
-  .policy-ledger div:last-child,
-  .license-ledger div:last-child,
-  .terms-ledger div:last-child,
-  .accessibility-ledger div:last-child {
+  .license-ledger div:last-child {
     border-bottom: 0;
-  }
-
-  .policy-dossier,
-  .license-dossier,
-  .terms-dossier,
-  .accessibility-dossier {
-    padding-top: 34px;
-  }
-
-  .policy-dossier article,
-  .license-dossier article,
-  .terms-dossier article,
-  .accessibility-body .accessibility-dossier article,
-  .accessibility-dossier article {
-    gap: 12px;
-    padding: 30px 0;
-  }
-
-  .policy-dossier article > span,
-  .license-dossier article > span,
-  .terms-dossier article > span,
-  .accessibility-dossier article > span {
-    width: fit-content;
-  }
-
-  .policy-dossier p,
-  .license-dossier p,
-  .terms-dossier p,
-  .accessibility-dossier p {
-    font-size: 15.5px;
-    line-height: 1.72;
   }
 }
 
@@ -939,20 +846,6 @@
   border-color: rgba(244, 244, 244, 0.28);
   background: var(--highlight-strong);
   color: #ffffff;
-}
-
-.policy-dossier article > span,
-.license-dossier article > span,
-.terms-dossier article > span,
-.accessibility-dossier article > span {
-  color: var(--accent);
-}
-
-.policy-dossier article > span::after,
-.license-dossier article > span::after,
-.terms-dossier article > span::after,
-.accessibility-dossier article > span::after {
-  background: var(--accent);
 }
 
 /* Corporate popup system */

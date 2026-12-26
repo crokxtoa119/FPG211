@@ -272,15 +272,6 @@ html[data-theme] body {
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-
-  /* Sticky elements below the toolbar */
-  html[data-theme] body .doc-toc {
-    top: 76px;
-  }
-
-  html[data-theme] body .doc-body [id] {
-    scroll-margin-top: 76px;
-  }
 }
 
 /* Below desktop the search lives in the mobile quick actions */
