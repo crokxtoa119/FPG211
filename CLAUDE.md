@@ -56,7 +56,7 @@ dialog is added to the selector list there, not styled on its own.
 
 A page's own layout goes in a file between those. The home page, the portal
 and the about, bio, creator, trust, FAQ, community, feedback, status,
-updates and activity pages share one, `87-editorial.css`.
+updates, activity and discover pages share one, `87-editorial.css`.
 
 Dialogs are created by JavaScript and stay hidden until opened, so a page-level
 check does not see them. Check a dialog change with the dialog open.

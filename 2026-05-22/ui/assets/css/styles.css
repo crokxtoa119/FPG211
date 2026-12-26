@@ -9732,262 +9732,13 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
   padding-bottom: 110px;
 }
 
-.discover-hero {
-  max-width: 920px;
-  padding: 76px 0 58px;
-  border-bottom: 1px solid var(--line);
-}
-
-.discover-hero h1 {
-  word-break: keep-all;
-}
-
-.discover-hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.discover-spotlight {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
-  gap: 48px;
-  align-items: center;
-  padding: 56px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.discover-spotlight figure {
-  margin: 0;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--panel-solid);
-}
-
-.discover-spotlight img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.discover-spotlight-copy h2 {
-  margin: 9px 0 16px;
-  font-size: 42px;
-  line-height: 1.08;
-}
-
-.discover-spotlight-copy > p:not(.eyebrow) {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.65;
-}
-
-.discover-spotlight-meta {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 26px 0 24px;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.discover-spotlight-meta div {
-  display: grid;
-  gap: 5px;
-  padding: 16px 0;
-}
-
-.discover-spotlight-meta div + div {
-  padding-left: 18px;
-  border-left: 1px solid var(--line);
-}
-
-.discover-spotlight-meta dt {
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 650;
-  text-transform: none;
-}
-
-.discover-spotlight-meta dd {
-  margin: 0;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.discover-directory {
-  display: grid;
-  grid-template-columns: minmax(230px, 0.72fr) minmax(0, 1.28fr);
-  gap: 70px;
-  padding: 76px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.discover-section-heading h2 {
-  margin: 9px 0 16px;
-  font-size: 42px;
-  line-height: 1.08;
-}
-
-.discover-section-heading > p:not(.eyebrow) {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.65;
-}
-
-.discover-route-list {
-  border-top: 1px solid var(--line);
-}
-
-.discover-route-list a {
-  display: grid;
-  grid-template-columns: 36px minmax(0, 1fr) 20px;
-  align-items: center;
-  gap: 18px;
-  min-height: 104px;
-  padding: 18px 12px;
-  border-bottom: 1px solid var(--line);
-  color: var(--ink);
-  text-decoration: none;
-  transition: background 120ms ease;
-}
-
-.discover-route-list a:hover,
-.discover-route-list a:focus-visible {
-  background: color-mix(in srgb, var(--ink) 5%, transparent);
-  outline: none;
-}
-
-.discover-route-list a > span {
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 650;
-}
-
-.discover-route-list strong {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 18px;
-}
-
-.discover-route-list p {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.5;
-}
-
-.discover-route-list svg {
-  width: 18px;
-  height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-}
-
-.discover-noteworthy {
-  padding: 76px 0 0;
-}
-
-.discover-noteworthy > .discover-section-heading {
-  max-width: 700px;
-  margin-bottom: 32px;
-}
-
-.discover-noteworthy-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: 1fr;
-  gap: 14px;
-}
-
-.discover-noteworthy-grid article {
-  display: flex;
-  min-height: 230px;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 28px;
-}
-
 .uiux-project-media img {
   object-position: center 58%;
-}
-
-.discover-noteworthy-grid article > span {
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 650;
-  text-transform: none;
-}
-
-.discover-noteworthy-grid h3 {
-  max-width: 500px;
-  margin: 18px 0 12px;
-  font-size: 25px;
-  line-height: 1.2;
-}
-
-.discover-noteworthy-grid p {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.6;
-}
-
-.discover-noteworthy-grid a {
-  margin-top: auto;
-  padding-top: 24px;
-  color: var(--ink);
-  font-weight: 650;
-  text-decoration: none;
-}
-
-.discover-noteworthy-grid a:hover,
-.discover-noteworthy-grid a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 @media (max-width: 760px) {
   .discover-page {
     padding-bottom: 90px;
-  }
-
-  .discover-hero {
-    padding: 48px 0 38px;
-  }
-
-  .discover-hero-actions .button {
-    width: 100%;
-  }
-
-  .discover-spotlight,
-  .discover-directory {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 34px;
-    padding: 48px 0;
-  }
-
-  .discover-spotlight-copy h2,
-  .discover-section-heading h2 {
-    font-size: 34px;
-  }
-
-  .discover-route-list a {
-    grid-template-columns: 28px minmax(0, 1fr) 18px;
-    gap: 12px;
-    min-height: 96px;
-    padding-inline: 6px;
-  }
-
-  .discover-noteworthy {
-    padding-top: 48px;
-  }
-
-  .discover-noteworthy-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .discover-noteworthy-grid article {
-    min-height: 230px;
-    padding: 24px;
   }
 }
 
@@ -14275,7 +14026,6 @@ html:root[data-theme] body main.shell :is(
   .accessibility-section-heading, .accessibility-standard-actions, .terms-standard-actions,
   .updates-help-band, .activity-help-band, .bento-card, .release-entry, .security-checklist
 ) h2,
-html:root[data-theme] body main.shell .discover-noteworthy-grid h3,
 html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   font-size: var(--heading-sub);
   font-weight: var(--weight-semibold);
@@ -14293,7 +14043,7 @@ html:root[data-theme] body main.shell .brand-use-card h3 {
 
 /* ---- 87-editorial.css ---- */
 /* ---------------------------------------------------------------------------
-   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity
+   Editorial pages: Home, Portal, About, Bio, Creator, Trust, FAQ, Community, Feedback, Status, Updates, Activity, Discover
    The title set large on the page itself, one wide picture, then content as
    ruled lists. No cards, so a page reads top to bottom. The shared pieces are
    named home-*; a page's own pieces follow under its name. Buttons come from
@@ -15357,6 +15107,25 @@ html:root[data-theme] body main.shell .log-dates a:hover {
   html:root[data-theme] body main.shell .log-toggle svg {
     transition: none;
   }
+}
+
+/* ---- Discover: the featured project, its picture beside its name ---- */
+
+html:root[data-theme] body main.shell .discover-feature {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .discover-feature > .home-figure {
+  margin: 0;
+}
+
+html:root[data-theme] body main.shell .discover-feature > .home-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 /* ---- Status ---- */
