@@ -14,7 +14,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-comments1`;
+  const repairUrl = `${guard.fallback}?v=20261022-assist1`;
   window.location.replace(repairUrl);
   return true;
 };
@@ -423,9 +423,22 @@ const createSettingsDialog = () => {
           <div class="settings-modal-row">
             <div>
               <strong data-i18n="settings.kidModeTitle">화면 표시 보조</strong>
-              <span data-i18n="settings.kidModeBody">글자와 버튼을 크게 하고 대비를 높이며 일부 전환 효과를 줄입니다.</span>
+              <span data-i18n="settings.kidModeBody">글자와 버튼을 키우고 흐린 글자를 진하게 하며, 일부 움직임을 줄입니다.</span>
             </div>
-            <button class="toggle" type="button" aria-label="화면 표시 보조 꺼짐" aria-pressed="false" data-i18n-aria-label="settings.kidModeOff" data-toggle-key="kid-mode"></button>
+          </div>
+          <div class="settings-modal-choice-list" role="listbox" aria-label="화면 표시 보조 단계" data-i18n-aria-label="aria.kidModeLevel">
+            <button class="settings-modal-choice is-active" type="button" role="option" aria-selected="true" data-kid-mode-choice="off">
+              <strong data-i18n="settings.kidModeOffTitle">끄기</strong>
+              <span data-i18n="settings.kidModeOffBody">사이트의 기본 글자 크기와 색을 씁니다.</span>
+            </button>
+            <button class="settings-modal-choice" type="button" role="option" aria-selected="false" data-kid-mode-choice="soft">
+              <strong data-i18n="settings.kidModeSoftTitle">약하게</strong>
+              <span data-i18n="settings.kidModeSoftBody">글자와 버튼을 조금 키우고 흐린 글자를 조금 진하게 합니다.</span>
+            </button>
+            <button class="settings-modal-choice" type="button" role="option" aria-selected="false" data-kid-mode-choice="strong">
+              <strong data-i18n="settings.kidModeStrongTitle">강하게</strong>
+              <span data-i18n="settings.kidModeStrongBody">글자와 버튼을 더 키우고 흐린 글자를 더 진하게 합니다.</span>
+            </button>
           </div>
           <div class="settings-modal-row">
             <div>
@@ -1493,6 +1506,7 @@ const contextModeOpen = document.querySelector("[data-context-menu-open]");
 const contextModeDialog = document.querySelector("[data-context-mode-dialog]");
 const contextModeCloseButtons = [...document.querySelectorAll("[data-context-mode-close]")];
 const contextModeChoices = [...document.querySelectorAll("[data-context-menu-choice]")];
+const kidModeChoices = [...document.querySelectorAll("[data-kid-mode-choice]")];
 const cookieSettingsOpen = document.querySelector("[data-cookie-settings-open]");
 const cookieSettingsDialog = document.querySelector("[data-cookie-settings-dialog]");
 const cookieSettingsCloseButtons = [...document.querySelectorAll("[data-cookie-settings-close]")];
@@ -2417,11 +2431,7 @@ const setLanguage = (language) => {
   setTheme(document.documentElement.dataset.themePreference || getInitialTheme());
   setKidMode(document.documentElement.dataset.kidMode || "off");
   settingToggles.forEach((button) => {
-    // The display-assistance switch mirrors the stored mode, not its (possibly not yet synced) class.
-    const isOn = button.dataset.toggleKey === "kid-mode"
-      ? document.documentElement.dataset.kidMode !== "off"
-      : button.classList.contains("is-on");
-    updateSettingToggle(button, isOn);
+    updateSettingToggle(button, button.classList.contains("is-on"));
   });
   updateCookiePreferenceControls(getCookiePreferences().preferences);
   updateStorageEstimate();
@@ -2432,7 +2442,6 @@ const setLanguage = (language) => {
 
 const getToggleLabelKey = (key, isOn) => {
   const labels = {
-    "kid-mode": isOn ? "settings.kidModeOn" : "settings.kidModeOff",
     "keyboard-shortcuts": isOn ? "settings.keyboardShortcutsOn" : "settings.keyboardShortcutsOff",
     "custom-context-menu": isOn ? "settings.contextMenuOn" : "settings.contextMenuOff",
   };
@@ -2444,10 +2453,6 @@ const updateSettingToggle = (button, isOn) => {
   button.classList.toggle("is-on", isOn);
   button.setAttribute("aria-pressed", String(isOn));
 
-  if (button.dataset.toggleKey === "kid-mode") {
-    setKidMode(isOn ? "strong" : "off");
-  }
-
   const labelKey = getToggleLabelKey(button.dataset.toggleKey, isOn);
   if (labelKey) button.setAttribute("aria-label", translate(labelKey));
 
@@ -2458,9 +2463,7 @@ const setupSettingToggles = () => {
   settingToggles.forEach((button) => {
     const storageKey = `profile-setting-${button.dataset.toggleKey}`;
     const savedValue = localStorage.getItem(storageKey);
-    let isOn = normalizeBooleanSetting(savedValue, button.classList.contains("is-on"));
-    // setKidMode stores the mode name ("strong"/"soft") under the same key; treat it as on.
-    if (button.dataset.toggleKey === "kid-mode" && ["strong", "soft"].includes(savedValue)) isOn = true;
+    const isOn = normalizeBooleanSetting(savedValue, button.classList.contains("is-on"));
 
     updateSettingToggle(button, isOn);
     localStorage.setItem(storageKey, String(isOn));
@@ -2469,9 +2472,6 @@ const setupSettingToggles = () => {
       let nextValue = !button.classList.contains("is-on");
 
       localStorage.setItem(storageKey, String(nextValue));
-      if (button.dataset.toggleKey === "kid-mode") {
-        setKidMode(nextValue ? "strong" : "off");
-      }
       updateSettingToggle(button, nextValue);
       showCopyToast("settings.saved");
     });
@@ -2581,6 +2581,20 @@ const setKidMode = (mode) => {
 
   document.documentElement.dataset.kidMode = resolvedMode;
   localStorage.setItem("profile-setting-kid-mode", resolvedMode);
+  kidModeChoices.forEach((button) => {
+    const isActive = button.dataset.kidModeChoice === resolvedMode;
+    button.classList.toggle("is-active", isActive);
+    button.setAttribute("aria-selected", String(isActive));
+  });
+};
+
+const setupKidModeChoices = () => {
+  kidModeChoices.forEach((button) => {
+    button.addEventListener("click", () => {
+      setKidMode(button.dataset.kidModeChoice);
+      showCopyToast("settings.saved");
+    });
+  });
 };
 
 // ---- 45-dialog-builders.js ----
@@ -3371,7 +3385,7 @@ const clearSiteCache = () => {
   setKidMode("off");
 
   settingToggles.forEach((button) => {
-    const defaultOn = button.dataset.toggleKey === "kid-mode" ? false : button.classList.contains("is-on");
+    const defaultOn = button.classList.contains("is-on");
     localStorage.setItem(`profile-setting-${button.dataset.toggleKey}`, String(defaultOn));
     updateSettingToggle(button, defaultOn);
   });
@@ -4878,6 +4892,7 @@ setupToggleRightTrack();
 setupOfficialHomeMenus();
 setupBrandLogo();
 setKidMode(localStorage.getItem("profile-setting-kid-mode") || "off");
+setupKidModeChoices();
 updateStorageEstimate();
 
 themeChoices.forEach((button) => {
@@ -5456,8 +5471,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-comments1").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-comments1").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-assist1").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-assist1").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

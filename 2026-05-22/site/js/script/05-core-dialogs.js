@@ -188,9 +188,22 @@ const createSettingsDialog = () => {
           <div class="settings-modal-row">
             <div>
               <strong data-i18n="settings.kidModeTitle">화면 표시 보조</strong>
-              <span data-i18n="settings.kidModeBody">글자와 버튼을 크게 하고 대비를 높이며 일부 전환 효과를 줄입니다.</span>
+              <span data-i18n="settings.kidModeBody">글자와 버튼을 키우고 흐린 글자를 진하게 하며, 일부 움직임을 줄입니다.</span>
             </div>
-            <button class="toggle" type="button" aria-label="화면 표시 보조 꺼짐" aria-pressed="false" data-i18n-aria-label="settings.kidModeOff" data-toggle-key="kid-mode"></button>
+          </div>
+          <div class="settings-modal-choice-list" role="listbox" aria-label="화면 표시 보조 단계" data-i18n-aria-label="aria.kidModeLevel">
+            <button class="settings-modal-choice is-active" type="button" role="option" aria-selected="true" data-kid-mode-choice="off">
+              <strong data-i18n="settings.kidModeOffTitle">끄기</strong>
+              <span data-i18n="settings.kidModeOffBody">사이트의 기본 글자 크기와 색을 씁니다.</span>
+            </button>
+            <button class="settings-modal-choice" type="button" role="option" aria-selected="false" data-kid-mode-choice="soft">
+              <strong data-i18n="settings.kidModeSoftTitle">약하게</strong>
+              <span data-i18n="settings.kidModeSoftBody">글자와 버튼을 조금 키우고 흐린 글자를 조금 진하게 합니다.</span>
+            </button>
+            <button class="settings-modal-choice" type="button" role="option" aria-selected="false" data-kid-mode-choice="strong">
+              <strong data-i18n="settings.kidModeStrongTitle">강하게</strong>
+              <span data-i18n="settings.kidModeStrongBody">글자와 버튼을 더 키우고 흐린 글자를 더 진하게 합니다.</span>
+            </button>
           </div>
           <div class="settings-modal-row">
             <div>

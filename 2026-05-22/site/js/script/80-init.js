@@ -52,6 +52,7 @@ setupToggleRightTrack();
 setupOfficialHomeMenus();
 setupBrandLogo();
 setKidMode(localStorage.getItem("profile-setting-kid-mode") || "off");
+setupKidModeChoices();
 updateStorageEstimate();
 
 themeChoices.forEach((button) => {

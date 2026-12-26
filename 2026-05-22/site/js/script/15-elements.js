@@ -60,6 +60,7 @@ const contextModeOpen = document.querySelector("[data-context-menu-open]");
 const contextModeDialog = document.querySelector("[data-context-mode-dialog]");
 const contextModeCloseButtons = [...document.querySelectorAll("[data-context-mode-close]")];
 const contextModeChoices = [...document.querySelectorAll("[data-context-menu-choice]")];
+const kidModeChoices = [...document.querySelectorAll("[data-kid-mode-choice]")];
 const cookieSettingsOpen = document.querySelector("[data-cookie-settings-open]");
 const cookieSettingsDialog = document.querySelector("[data-cookie-settings-dialog]");
 const cookieSettingsCloseButtons = [...document.querySelectorAll("[data-cookie-settings-close]")];
