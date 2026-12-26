@@ -24,7 +24,6 @@ html:root[data-theme] body {
   --radius-lg: 10px;
   --page-title-size: clamp(32px, 1.6vw + 22px, 44px);
   --page-lead-size: 17px;
-  --ghost-fill-hover: var(--m-hover);
   --ink: var(--m-ink);
   --muted: var(--m-muted);
   --bg: var(--m-page);
@@ -84,8 +83,7 @@ html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
   transform: none;
 }
 
-html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])),
-html:root[data-theme] body main.shell :is(.updates-action-link, .bio-hero-actions a, .sitemap-xml-link, .about-outline-link, .creator-resource-links > a, .terms-related-links > a) {
+html:root[data-theme] body main.shell :is(.button.ghost, .button:not(.primary):not([class*="confirm"]):not([class*="save"])) {
   background: transparent;
   color: var(--m-ink);
   border: 1px solid var(--m-line-strong);
@@ -116,35 +114,9 @@ html:root[data-theme] body main.shell :is(
   box-shadow: none;
 }
 
-html:root[data-theme] body main.shell :is(
-  .bento-card, .about-route-list, .about-route-index, .about-principles, .about-trust-band,
-  .about-next-direction, .bio-editorial-grid, .creator-stage-rail, .release-group, .updates-release-rail,
-  .activity-release-rail, .activity-date-group, .sitemap-route-list, .giscus-shell,
-  .accessibility-limitations-grid, .search-page-results-panel
-) :is(
-  .bento-card, .about-route-list, .about-route-index, .about-principle-list, .creator-pricing-panel,
-  .creator-resources-panel, .release-group, .activity-date-group, .sitemap-route-list
-) {
-  border: 0;
-  border-radius: 0;
-}
-
 html:root[data-theme] body main.shell :is(.bento-card, .creator-project-link, .bento-link, .activity-action-link):is(a, button):is(:hover, :focus-visible) {
   background: var(--m-hover);
   border-color: var(--m-line-strong);
-}
-
-/* Summary strips and side panels: a single outlined strip, cells split by
-   hairlines instead of separate boxes. */
-html:root[data-theme] body main.shell :is(
-  .updates-release-meta, .activity-release-meta, .creator-ledger, .about-ledger, .faq-ledger,
-  .accessibility-ledger, .policy-ledger, .terms-ledger, .license-ledger, .sitemap-ledger, .bio-dossier,
-  .privacy-scope-panel, .terms-scope-panel, .license-scope-panel, .accessibility-scope-panel, .sitemap-scope-panel
-) {
-  background: transparent;
-  border: 1px solid var(--m-line);
-  border-radius: var(--radius-lg);
-  box-shadow: none;
 }
 
 /* Floating scroll buttons: small, flat, quiet. */
@@ -226,15 +198,6 @@ html:root[data-theme] body :is(.settings-dialog, .settings-modal-shell, .setting
   background: transparent;
   border: 1px solid var(--m-line-strong);
   color: var(--m-ink);
-}
-
-/* Cells of summary strips: no fill of their own. */
-html:root[data-theme] body main.shell :is(
-  .updates-release-meta, .activity-release-meta, .creator-ledger, .about-ledger, .faq-ledger,
-  .accessibility-ledger, .policy-ledger, .terms-ledger, .license-ledger, .sitemap-ledger, .bio-dossier,
-  .status-overall-meta
-) > * {
-  background: transparent;
 }
 
 /* Repeated items: outlined, never filled. */

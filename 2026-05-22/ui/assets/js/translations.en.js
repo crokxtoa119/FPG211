@@ -241,7 +241,7 @@ window.profileTranslations.en = {
   "sitemap.xmlLink": "Open search-engine XML",
   "sitemap.scopeLabel": "Sitemap scope",
   "sitemap.scopeEyebrow": "Index status",
-  "sitemap.scopeValue": "27 public routes",
+  "sitemap.scopeValue": "25 public routes",
   "sitemap.scopeBody": "404, 500, offline, maintenance, and pre-release screens are excluded from search results.",
   "sitemap.summaryLabel": "Sitemap summary",
   "sitemap.routesLabel": "Public routes",
