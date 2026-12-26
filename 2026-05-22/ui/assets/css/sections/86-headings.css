@@ -27,8 +27,7 @@ html:root[data-theme] body :is(.cache-dialog-panel, .user-profile-panel) h2 {
   letter-spacing: var(--tracking-heading);
 }
 
-html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2,
-html:root[data-theme] body main.shell .brand-use-card h3 {
+html:root[data-theme] body main.shell :is(.offline-tips, .search-section-heading) h2 {
   font-size: var(--heading-small);
   font-weight: var(--weight-semibold);
   line-height: var(--leading-snug);

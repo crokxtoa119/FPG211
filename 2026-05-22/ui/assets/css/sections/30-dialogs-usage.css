@@ -28,18 +28,8 @@
 [data-theme] .license-body,
 [data-theme] .terms-body {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: color-mix(in srgb, var(--accent) 10%, var(--pill-bg));
-  --legal-line: color-mix(in srgb, var(--accent) 12%, var(--line));
   --legal-line-strong: color-mix(in srgb, var(--accent) 42%, var(--line));
-}
-
-[data-theme] .license-registry-hero h1 {
-  color: var(--ink);
-}
-
-[data-theme] .license-lead {
-  color: var(--muted);
 }
 
 [data-theme] .about-page .button {
@@ -549,27 +539,6 @@
 
 }
 
-@media (max-width: 1180px) {
-  .license-registry-hero {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 900px) {
-
-  .license-ledger {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .license-ledger div:nth-child(2n) {
-    border-right: 0;
-  }
-
-  .license-ledger div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--legal-line);
-  }
-}
-
 @media (max-width: 560px) {
   .privacy-body .shell,
   .license-body .shell,
@@ -585,19 +554,6 @@
   .terms-body .topbar,
   .accessibility-body .topbar {
     margin-top: 12px;
-  }
-
-  .license-ledger {
-    grid-template-columns: 1fr;
-  }
-
-  .license-ledger div {
-    border-right: 0;
-    border-bottom: 1px solid var(--legal-line);
-  }
-
-  .license-ledger div:last-child {
-    border-bottom: 0;
   }
 }
 

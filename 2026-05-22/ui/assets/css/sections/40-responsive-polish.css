@@ -1835,9 +1835,7 @@ main.shell .eyebrow {
 
 [data-theme] body {
   --legal-ink: var(--ink);
-  --legal-muted: var(--muted);
   --legal-soft: var(--highlight-subtle);
-  --legal-line: var(--line);
   --legal-line-strong: var(--highlight-border);
   --settings-accent: var(--accent);
   color: var(--ink);
