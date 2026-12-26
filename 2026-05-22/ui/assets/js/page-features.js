@@ -176,10 +176,10 @@
 
     if (!items.length) {
       list.innerHTML = `
-        <article class="activity-empty">
+        <div class="log-empty">
           <strong>${translate("activity.emptyTitle")}</strong>
           <span>${translate("activity.emptyBody")}</span>
-        </article>
+        </div>
       `;
       return;
     }
@@ -197,37 +197,35 @@
         const isExpanded = groupIndex === 0;
 
         return `
-          <article class="activity-date-group${isExpanded ? " is-expanded" : ""}" data-activity-date-group>
-            <header>
-              <button class="activity-date-toggle" type="button" data-activity-date-toggle aria-expanded="${isExpanded}" aria-controls="${contentId}">
-                <span class="activity-date-toggle-main">
-                  <time>${escapeActivityText(dateLabel)}</time>
-                  <span class="activity-date-count">${escapeActivityText(formatActivityCount(groupItems.length))}</span>
-                </span>
-                <span class="activity-date-toggle-meta">
-                  ${groupIndex === 0 ? `<span>${translate("activity.latest")}</span>` : ""}
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
-                </span>
-              </button>
-            </header>
-            <div id="${contentId}" data-activity-date-content${isExpanded ? "" : " hidden"}>
+          <article class="log-group${isExpanded ? " is-expanded" : ""}" data-activity-date-group>
+            <button class="log-toggle" type="button" data-activity-date-toggle aria-expanded="${isExpanded}" aria-controls="${contentId}">
+              <span class="log-toggle-main">
+                <time>${escapeActivityText(dateLabel)}</time>
+                <span class="log-count">${escapeActivityText(formatActivityCount(groupItems.length))}</span>
+              </span>
+              <span class="log-toggle-meta">
+                ${groupIndex === 0 ? `<span>${translate("activity.latest")}</span>` : ""}
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+              </span>
+            </button>
+            <ul class="home-points home-points-tagged" id="${contentId}" data-activity-date-content${isExpanded ? "" : " hidden"}>
               ${groupItems
                 .map((item) => {
                   const typeLabel = item.type === "action" ? translate("activity.typeAction") : translate("activity.typeVisit");
                   const href = getSafeActivityUrl(item.url);
                   return `
-                    <div class="activity-item">
-                      <span class="activity-type-badge">${escapeActivityText(typeLabel)}</span>
+                    <li>
+                      <span>${escapeActivityText(typeLabel)}</span>
                       <div>
                         <strong>${escapeActivityText(item.label)}</strong>
-                        <span>${escapeActivityText(formatActivityTime(item.createdAt))}</span>
+                        <p>${escapeActivityText(formatActivityTime(item.createdAt))}</p>
                       </div>
-                      <a href="${escapeActivityText(href)}">${escapeActivityText(href)}</a>
-                    </div>
+                      <a class="log-link" href="${escapeActivityText(href)}">${escapeActivityText(href)}</a>
+                    </li>
                   `;
                 })
                 .join("")}
-            </div>
+            </ul>
           </article>
         `;
       })
@@ -297,7 +295,7 @@
       if (group?.matches("[data-release-group]")) setReleaseGroupExpanded(group, true);
     };
 
-    document.querySelectorAll('.updates-release-rail a[href^="#release-"]').forEach((link) => {
+    document.querySelectorAll('.log-dates a[href^="#release-"]').forEach((link) => {
       link.addEventListener("click", () => {
         const group = document.getElementById(link.hash.slice(1));
         if (group?.matches("[data-release-group]")) setReleaseGroupExpanded(group, true);

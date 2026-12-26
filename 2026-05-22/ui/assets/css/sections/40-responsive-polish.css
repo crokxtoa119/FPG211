@@ -1652,15 +1652,6 @@ body.accessibility-body .legal-document-page {
   text-wrap: balance;
 }
 
-:is(
-  .updates-page,
-  .activity-page,
-  .feedback-page
-) :is(.updates-hero, .activity-hero) h1 {
-  max-width: 900px;
-  text-wrap: balance;
-}
-
 main.shell :is(
   [class$="-card"],
   [class*="-card "],
@@ -1670,56 +1661,6 @@ main.shell :is(
   [class*="-board "]
 ) {
   border-radius: var(--site-panel-radius);
-}
-
-:is(
-  .home-hero-actions,
-  .about-hero-actions,
-  .bio-hero-actions,
-  .creator-studio-actions,
-  .faq-archive-actions,
-  .updates-hero-actions,
-  .activity-hero-actions,
-  .home-subscribe-actions
-) {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  justify-self: start;
-  gap: 10px;
-  width: auto;
-}
-
-:is(
-  .updates-page .updates-hero,
-  .activity-page .activity-hero,
-  .feedback-page .updates-hero
-) {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-:is(
-  .home-hero-actions,
-  .about-hero-actions,
-  .bio-hero-actions,
-  .creator-studio-actions,
-  .faq-archive-actions,
-  .updates-hero-actions,
-  .activity-hero-actions
-) > :is(a, button),
-:is(
-  .home-hero-actions,
-  .about-hero-actions,
-  .bio-hero-actions,
-  .creator-studio-actions,
-  .faq-archive-actions,
-  .updates-hero-actions,
-  .activity-hero-actions
-) .button {
-  width: auto;
-  min-width: 0;
-  padding-inline: 18px;
 }
 
 main.shell .eyebrow {
@@ -1777,45 +1718,6 @@ main.shell .eyebrow {
   .search-filter-row button {
     min-height: 40px;
     padding-inline: 14px;
-  }
-
-  :is(
-    .home-hero-actions,
-    .about-hero-actions,
-    .bio-hero-actions,
-    .creator-studio-actions,
-    .faq-archive-actions,
-    .updates-hero-actions,
-    .activity-hero-actions,
-    .home-subscribe-actions
-  ) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    justify-self: stretch;
-    width: 100%;
-  }
-
-  :is(
-    .home-hero-actions,
-    .about-hero-actions,
-    .bio-hero-actions,
-    .creator-studio-actions,
-    .faq-archive-actions,
-    .updates-hero-actions,
-    .activity-hero-actions,
-    .home-subscribe-actions
-  ) > :is(a, button),
-  :is(
-    .home-hero-actions,
-    .about-hero-actions,
-    .bio-hero-actions,
-    .creator-studio-actions,
-    .faq-archive-actions,
-    .updates-hero-actions,
-    .activity-hero-actions,
-    .home-subscribe-actions
-  ) .button {
-    width: 100%;
   }
 
   :is(
@@ -3173,36 +3075,6 @@ body .cookie-settings-dialog .cookie-settings-dialog-panel .cookie-settings-acti
     .official-mega-panel {
     display: grid !important;
     transform: none !important;
-  }
-}
-
-@media (max-width: 720px) {
-  .updates-page .updates-release-board {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .updates-page .updates-release-rail {
-    position: static;
-    display: flex;
-    width: 100%;
-    max-width: none;
-    gap: 6px;
-    padding: 10px;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-  }
-
-  .updates-page .updates-release-rail strong,
-  .updates-page .updates-release-rail a {
-    flex: 0 0 auto;
-    margin: 0;
-    white-space: nowrap;
-  }
-
-  .updates-page .updates-release-rail strong {
-    display: inline-flex;
-    align-items: center;
-    padding: 0 8px;
   }
 }
 
