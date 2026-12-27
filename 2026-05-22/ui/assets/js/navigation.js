@@ -192,15 +192,15 @@ const createSidebarHelpMenu = () => {
   [
     { href: "/FAQ", icon: navIconMarkup.faq, labelKey: "nav.faq", fallback: "FAQ" },
     { href: "/feedback", icon: navIconMarkup.support, labelKey: "nav.support", fallback: "Support" },
-    { href: "/status", icon: navIconMarkup.status, labelKey: "nav.status", fallback: "Status" },
+    { href: "/trust#status", icon: navIconMarkup.status, labelKey: "nav.status", fallback: "Status" },
     { divider: true },
     { href: "/trust", icon: navIconMarkup.trust, labelKey: "nav.trustCenter", fallback: "Trust Center" },
-    { href: "/security", icon: navIconMarkup.security, labelKey: "nav.security", fallback: "Security" },
-    { href: "/privacy", icon: navIconMarkup.privacy, labelKey: "nav.privacy", fallback: "Privacy Policy" },
+    { href: "/trust#security", icon: navIconMarkup.security, labelKey: "nav.security", fallback: "Security" },
+    { href: "/trust#privacy", icon: navIconMarkup.privacy, labelKey: "nav.privacy", fallback: "Privacy Policy" },
     { divider: true },
-    { href: "/terms", icon: navIconMarkup.terms, labelKey: "nav.terms", fallback: "Terms" },
-    { href: "/license", icon: navIconMarkup.license, labelKey: "nav.license", fallback: "License" },
-    { href: "/brand", icon: navIconMarkup.brand, labelKey: "nav.brand", fallback: "Brand" },
+    { href: "/trust#terms", icon: navIconMarkup.terms, labelKey: "nav.terms", fallback: "Terms" },
+    { href: "/trust#license", icon: navIconMarkup.license, labelKey: "nav.license", fallback: "License" },
+    { href: "/trust#brand", icon: navIconMarkup.brand, labelKey: "nav.brand", fallback: "Brand" },
   ].forEach((item) => {
     if (item.divider) {
       const divider = document.createElement("div");
@@ -395,8 +395,6 @@ const enhanceSidebarNavigation = () => {
         { href: "/learn", icon: navIconMarkup.discover, labelKey: "nav.learn", fallback: "Learn", tint: "purple" },
         { href: "/updates", icon: navIconMarkup.activity, labelKey: "nav.newsLog", fallback: "News log", tint: "red" },
         { href: "/trust", icon: navIconMarkup.security, labelKey: "nav.trustCenter", fallback: "Trust Center", tint: "blue" },
-        { href: "/privacy", icon: navIconMarkup.privacy, labelKey: "nav.privacy", fallback: "Privacy Policy", tint: "blue" },
-        { href: "/terms", icon: navIconMarkup.terms, labelKey: "nav.terms", fallback: "Terms", tint: "gray" },
         { href: "/settings", icon: navIconMarkup.settings, labelKey: "nav.settings", fallback: "Settings", tint: "gray" },
       ],
     },
@@ -515,9 +513,9 @@ const createStandardFooter = () => {
       <a href="/learn" data-i18n="nav.learn">Learn</a>
       <a href="/updates" data-i18n="nav.newsLog">News log</a>
       <a href="/trust" data-i18n="nav.trustCenter">Trust Center</a>
-      <a href="/privacy" data-i18n="nav.privacy">Privacy Policy</a>
-      <a href="/terms" data-i18n="nav.terms">Terms</a>
-      <a href="/accessibility" data-i18n="nav.accessibility">Accessibility</a>
+      <a href="/trust#privacy" data-i18n="nav.privacy">Privacy Policy</a>
+      <a href="/trust#terms" data-i18n="nav.terms">Terms</a>
+      <a href="/trust#accessibility" data-i18n="nav.accessibility">Accessibility</a>
     </nav>
   `;
 

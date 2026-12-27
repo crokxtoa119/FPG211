@@ -2150,3 +2150,12 @@ html:root[data-theme] body main.shell .home-facts-list li:first-child {
 html:root[data-theme] body main.shell .home-split > .home-faq {
   margin-top: 0;
 }
+
+/* Trust page: a stack of lists, logos and actions that need air between them. */
+html:root[data-theme] body main.shell .trust-section .home-prose > * + * {
+  margin-top: var(--space-6);
+}
+
+html:root[data-theme] body main.shell .trust-section .home-split-copy .button {
+  margin-top: var(--space-5);
+}

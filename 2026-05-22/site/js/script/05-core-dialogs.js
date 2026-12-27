@@ -210,7 +210,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="settings.accessibilityTitle">접근성 안내</strong>
               <span data-i18n="settings.accessibilityBody">키보드 이동, 언어, 화면 표시 보조, 모바일 지원 범위를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
+            <a class="settings-modal-link" href="/trust#accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
           </div>
         </section>
 
@@ -253,7 +253,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="nav.security">Security</strong>
               <span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/security" data-i18n="nav.security">Security</a>
+            <a class="settings-modal-link" href="/trust#security" data-i18n="nav.security">Security</a>
           </div>
         </section>
 
@@ -342,8 +342,8 @@ const createSettingsDialog = () => {
         </p>
         <p class="cookie-first-visit-note" data-i18n="settings.cookieFirstVisitNote">팝업을 닫으면 필수 기능만 사용합니다.</p>
         <div class="cookie-settings-links">
-          <a href="/privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
-          <a href="/privacy#cookies" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
+          <a href="/trust#privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
+          <a href="/trust#privacy" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
         </div>
         <div class="cookie-choice-list" role="group" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
           <div class="cookie-choice is-required">

@@ -1,11 +1,10 @@
-const CACHE_NAME = "profile-offline-20261022-nextB";
+const CACHE_NAME = "profile-offline-20261022-nextI";
 const OFFLINE_URL = "/offline";
 const PRECACHE_URLS = [
   OFFLINE_URL,
   "/",
   "/discover",
   "/portal",
-  "/accessibility",
   "/updates",
   "/search",
   "/activity",
@@ -17,17 +16,11 @@ const PRECACHE_URLS = [
   "/about",
   "/FAQ",
   "/settings",
-  "/privacy",
-  "/license",
-  "/brand",
   "/trust",
-  "/status",
-  "/security",
   "/sitemap",
   "/500",
   "/maintenance",
   "/coming-soon",
-  "/terms",
   "/feedback",
   "/community",
   "/assets/css/styles.css",

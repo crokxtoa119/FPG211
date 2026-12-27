@@ -14,7 +14,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-nextB`;
+  const repairUrl = `${guard.fallback}?v=20261022-nextI`;
   window.location.replace(repairUrl);
   return true;
 };
@@ -445,7 +445,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="settings.accessibilityTitle">접근성 안내</strong>
               <span data-i18n="settings.accessibilityBody">키보드 이동, 언어, 화면 표시 보조, 모바일 지원 범위를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
+            <a class="settings-modal-link" href="/trust#accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
           </div>
         </section>
 
@@ -488,7 +488,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="nav.security">Security</strong>
               <span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/security" data-i18n="nav.security">Security</a>
+            <a class="settings-modal-link" href="/trust#security" data-i18n="nav.security">Security</a>
           </div>
         </section>
 
@@ -577,8 +577,8 @@ const createSettingsDialog = () => {
         </p>
         <p class="cookie-first-visit-note" data-i18n="settings.cookieFirstVisitNote">팝업을 닫으면 필수 기능만 사용합니다.</p>
         <div class="cookie-settings-links">
-          <a href="/privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
-          <a href="/privacy#cookies" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
+          <a href="/trust#privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
+          <a href="/trust#privacy" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
         </div>
         <div class="cookie-choice-list" role="group" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
           <div class="cookie-choice is-required">
@@ -2236,7 +2236,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.statusTitle",
     bodyKey: "search.statusBody",
-    url: "/status",
+    url: "/trust#status",
     keywords: {
       ko: "status 상태 운영 라우트 알림 저장소 공유 메타 점검 operational",
       en: "status operational routes notifications storage sharing metadata health check",
@@ -2245,7 +2245,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.securityTitle",
     bodyKey: "search.securityBody",
-    url: "/security",
+    url: "/trust#security",
     keywords: {
       ko: "security 보안 쿠키 로컬 저장소 알림 권한 외부 서비스",
       en: "security cookies local storage notifications permissions external services",
@@ -2263,7 +2263,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.accessibilityTitle",
     bodyKey: "search.accessibilityBody",
-    url: "/accessibility",
+    url: "/trust#accessibility",
     keywords: {
       ko: "accessibility 접근성 키보드 포커스 색 대비 언어 움직임 감소",
       en: "accessibility keyboard focus contrast language mobile display standards",
@@ -2272,7 +2272,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.privacyTitle",
     bodyKey: "search.privacyBody",
-    url: "/privacy",
+    url: "/trust#privacy",
     keywords: {
       ko: "privacy 개인정보처리방침 로컬 저장소 localstorage 외부 링크 피드백",
       en: "privacy policy localstorage local preferences external links feedback",
@@ -2281,7 +2281,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.licenseTitle",
     bodyKey: "search.licenseBody",
-    url: "/license",
+    url: "/trust#license",
     keywords: {
       ko: "license 오픈소스 라이선스 mit 코드 이미지 로고 저작권",
       en: "license open source mit code images logo copyright",
@@ -2290,7 +2290,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.brandTitle",
     bodyKey: "search.brandBody",
-    url: "/brand",
+    url: "/trust#brand",
     keywords: {
       ko: "brand 브랜드 안내 로고 색상 글꼴 폰트 이름 상표 허가 사칭 가이드라인",
       en: "brand guidelines logo colors fonts name trademark permission impersonation",
@@ -2299,7 +2299,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.termsTitle",
     bodyKey: "search.termsBody",
-    url: "/terms",
+    url: "/trust#terms",
     keywords: {
       ko: "terms 이용약관 약관 사용 조건 피드백 로컬 설정",
       en: "terms terms of use conditions feedback local settings",
@@ -3111,9 +3111,9 @@ const normalizeSearchText = (value) => value.toLowerCase().replace(/\s+/g, " ").
 
 const getSearchCategory = (item) => {
   const url = item.url || "";
-  if (["/settings", "/accessibility"].includes(url)) return "settings";
+  if (url === "/settings" || url === "/trust#accessibility") return "settings";
   if (["/FAQ", "/feedback", "/community", "/updates", "/activity"].includes(url)) return "help";
-  if (["/privacy", "/license", "/brand", "/terms", "/trust", "/security", "/status"].includes(url)) return "legal";
+  if (url === "/trust" || url.startsWith("/trust#")) return "legal";
   return "pages";
 };
 
@@ -3252,6 +3252,7 @@ const setupSiteSearch = () => {
   resultsContainer?.addEventListener("click", (event) => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 };
@@ -3322,6 +3323,7 @@ const setupSearchPage = () => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
     saveRecentSearch(input.value || result.innerText || "");
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 
@@ -4350,26 +4352,6 @@ const PAGE_SUMMARY_GUIDES = {
       actionLabelKey: "summaryAction.viewActivity",
     },
   ],
-  "/privacy": [
-    { titleKey: "summaryGuide.privacyOneTitle", bodyKey: "summaryGuide.privacyOneBody" },
-    { titleKey: "summaryGuide.privacyTwoTitle", bodyKey: "summaryGuide.privacyTwoBody" },
-    {
-      titleKey: "summaryGuide.privacyThreeTitle",
-      bodyKey: "summaryGuide.privacyThreeBody",
-      actionUrl: "/security",
-      actionLabelKey: "summaryAction.viewSecurity",
-    },
-  ],
-  "/accessibility": [
-    { titleKey: "summaryGuide.accessibilityOneTitle", bodyKey: "summaryGuide.accessibilityOneBody" },
-    { titleKey: "summaryGuide.accessibilityTwoTitle", bodyKey: "summaryGuide.accessibilityTwoBody" },
-    {
-      titleKey: "summaryGuide.accessibilityThreeTitle",
-      bodyKey: "summaryGuide.accessibilityThreeBody",
-      actionUrl: "/settings",
-      actionLabelKey: "summaryAction.openSettings",
-    },
-  ],
   "/faq": [
     { titleKey: "summaryGuide.faqOneTitle", bodyKey: "summaryGuide.faqOneBody" },
     { titleKey: "summaryGuide.faqTwoTitle", bodyKey: "summaryGuide.faqTwoBody" },
@@ -4841,6 +4823,7 @@ const setupComments = () => {
 // Home page: marks the sidebar link of the section being read.
 
 const setupHomeSections = () => {
+  if (normalizeNavPath(window.location.pathname) !== "/") return;
   const sections = [...document.querySelectorAll(".home-editorial > section[id]")];
   if (!sections.length) return;
 
@@ -5514,8 +5497,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-nextB").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-nextB").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-nextI").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-nextI").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

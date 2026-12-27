@@ -13909,6 +13909,15 @@ html:root[data-theme] body main.shell .home-split > .home-faq {
   margin-top: 0;
 }
 
+/* Trust page: a stack of lists, logos and actions that need air between them. */
+html:root[data-theme] body main.shell .trust-section .home-prose > * + * {
+  margin-top: var(--space-6);
+}
+
+html:root[data-theme] body main.shell .trust-section .home-split-copy .button {
+  margin-top: var(--space-5);
+}
+
 /* ---- 88-layers.css ---- */
 /* ---------------------------------------------------------------------------
    Layers
@@ -14155,5 +14164,21 @@ html:root[data-theme] body .button.primary:is(:hover, :focus-visible) {
    not a control, so it needs no ring of its own. */
 [data-skip-target]:focus {
   outline: none;
+}
+
+/* ---- 92-transitions.css ---- */
+/* A short fade between pages. Browsers without cross-document view
+   transitions load the next page as before, and reduced motion skips it.
+   The sidebar is built by script, so the browser skips the fade whenever
+   the next page's scripts are not ready in time. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 160ms;
+  }
 }
 

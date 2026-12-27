@@ -51,16 +51,47 @@
       "source": "/Creator/uiux",
       "destination": "/projects/ui-ux",
       "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/trust#privacy",
+      "permanent": true
+    },
+    {
+      "source": "/security",
+      "destination": "/trust#security",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/trust#terms",
+      "permanent": true
+    },
+    {
+      "source": "/license",
+      "destination": "/trust#license",
+      "permanent": true
+    },
+    {
+      "source": "/accessibility",
+      "destination": "/trust#accessibility",
+      "permanent": true
+    },
+    {
+      "source": "/status",
+      "destination": "/trust#status",
+      "permanent": true
+    },
+    {
+      "source": "/brand",
+      "destination": "/trust#brand",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/settings",
       "destination": "/settings/index.html"
-    },
-    {
-      "source": "/accessibility",
-      "destination": "/accessibility/index.html"
     },
     {
       "source": "/activity",
@@ -95,20 +126,8 @@
       "destination": "/community/index.html"
     },
     {
-      "source": "/privacy",
-      "destination": "/privacy/index.html"
-    },
-    {
       "source": "/search",
       "destination": "/search/index.html"
-    },
-    {
-      "source": "/license",
-      "destination": "/license/index.html"
-    },
-    {
-      "source": "/brand",
-      "destination": "/brand/index.html"
     },
     {
       "source": "/sitemap",
@@ -117,18 +136,6 @@
     {
       "source": "/trust",
       "destination": "/trust/index.html"
-    },
-    {
-      "source": "/status",
-      "destination": "/status/index.html"
-    },
-    {
-      "source": "/security",
-      "destination": "/security/index.html"
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms/index.html"
     },
     {
       "source": "/updates",
