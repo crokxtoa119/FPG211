@@ -86,6 +86,41 @@
       "source": "/brand",
       "destination": "/trust#brand",
       "permanent": true
+    },
+    {
+      "source": "/portal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#maker",
+      "permanent": true
+    },
+    {
+      "source": "/Bio",
+      "destination": "/#maker",
+      "permanent": true
+    },
+    {
+      "source": "/discover",
+      "destination": "/#projects",
+      "permanent": true
+    },
+    {
+      "source": "/FAQ",
+      "destination": "/#together",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/About",
+      "destination": "/#maker",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -102,22 +137,6 @@
       "destination": "/500/index.html"
     },
     {
-      "source": "/Bio",
-      "destination": "/Bio/index.html"
-    },
-    {
-      "source": "/about",
-      "destination": "/about/index.html"
-    },
-    {
-      "source": "/About",
-      "destination": "/about/index.html"
-    },
-    {
-      "source": "/FAQ",
-      "destination": "/FAQ/index.html"
-    },
-    {
       "source": "/feedback",
       "destination": "/feedback/index.html"
     },
@@ -128,10 +147,6 @@
     {
       "source": "/search",
       "destination": "/search/index.html"
-    },
-    {
-      "source": "/sitemap",
-      "destination": "/sitemap/index.html"
     },
     {
       "source": "/trust",

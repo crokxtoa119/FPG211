@@ -70,16 +70,6 @@ const normalizePageSummaryText = (value = "", maxLength = 320) => {
 };
 
 const PAGE_SUMMARY_GUIDES = {
-  "/": [
-    { titleKey: "summaryGuide.homeOneTitle", bodyKey: "summaryGuide.homeOneBody" },
-    { titleKey: "summaryGuide.homeTwoTitle", bodyKey: "summaryGuide.homeTwoBody" },
-    {
-      titleKey: "summaryGuide.homeThreeTitle",
-      bodyKey: "summaryGuide.homeThreeBody",
-      actionUrl: "/portal",
-      actionLabelKey: "summaryAction.openPortal",
-    },
-  ],
   "/updates": [
     { titleKey: "summaryGuide.updatesOneTitle", bodyKey: "summaryGuide.updatesOneBody" },
     { titleKey: "summaryGuide.updatesTwoTitle", bodyKey: "summaryGuide.updatesTwoBody" },
@@ -88,16 +78,6 @@ const PAGE_SUMMARY_GUIDES = {
       bodyKey: "summaryGuide.updatesThreeBody",
       actionUrl: "/activity",
       actionLabelKey: "summaryAction.viewActivity",
-    },
-  ],
-  "/faq": [
-    { titleKey: "summaryGuide.faqOneTitle", bodyKey: "summaryGuide.faqOneBody" },
-    { titleKey: "summaryGuide.faqTwoTitle", bodyKey: "summaryGuide.faqTwoBody" },
-    {
-      titleKey: "summaryGuide.faqThreeTitle",
-      bodyKey: "summaryGuide.faqThreeBody",
-      actionUrl: "/feedback",
-      actionLabelKey: "summaryAction.sendQuestion",
     },
   ],
 };

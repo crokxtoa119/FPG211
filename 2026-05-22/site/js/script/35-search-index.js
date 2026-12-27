@@ -11,24 +11,6 @@ const siteSearchIndex = [
     },
   },
   {
-    titleKey: "search.portalTitle",
-    bodyKey: "search.portalBody",
-    url: "/portal",
-    keywords: {
-      ko: "portal 포털 기존 home 공유 구독 업데이트 피드백 빠른 이동",
-      en: "portal old home share subscribe updates feedback quick navigation",
-    },
-  },
-  {
-    titleKey: "search.discoverTitle",
-    bodyKey: "search.discoverBody",
-    url: "/discover",
-    keywords: {
-      ko: "discover 둘러보기 추천 프로젝트 최신 업데이트 커뮤니티 탐색",
-      en: "discover featured projects latest updates community explore browse",
-    },
-  },
-  {
     titleKey: "search.creatorTitle",
     bodyKey: "search.creatorBody",
     url: "/learn",
@@ -65,33 +47,6 @@ const siteSearchIndex = [
     },
   },
   {
-    titleKey: "search.bioTitle",
-    bodyKey: "search.bioBody",
-    url: "/Bio",
-    keywords: {
-      ko: "bio 자기소개 좋아하는 것 게임 ui ux roblox baldi bbq",
-      en: "bio about favorite things game ui ux roblox baldi bbq",
-    },
-  },
-  {
-    titleKey: "search.aboutTitle",
-    bodyKey: "search.aboutBody",
-    url: "/about",
-    keywords: {
-      ko: "about first prizegames 소개 게임 크리에이터 운영 원칙 접근성 개인정보 브라우저 저장 구글 로그인 외부 서비스 피드백",
-      en: "about first prizegames games creator principles accessibility privacy browser storage google sign in external services feedback",
-    },
-  },
-  {
-    titleKey: "search.faqTitle",
-    bodyKey: "search.faqBody",
-    url: "/FAQ",
-    keywords: {
-      ko: "faq emt paramedic 미국 응급구조사 게임 개발자 배포 문의 개인정보",
-      en: "faq emt paramedic united states game developer deployment contact privacy",
-    },
-  },
-  {
     titleKey: "search.updatesTitle",
     bodyKey: "search.updatesBody",
     url: "/updates",
@@ -107,15 +62,6 @@ const siteSearchIndex = [
     keywords: {
       ko: "activity 활동 최근 방문 기록 타임라인 검색 공유 로컬 저장소 지우기",
       en: "activity recent visits actions timeline search share local storage clear",
-    },
-  },
-  {
-    titleKey: "search.sitemapTitle",
-    bodyKey: "search.sitemapBody",
-    url: "/sitemap",
-    keywords: {
-      ko: "sitemap 사이트맵 전체 페이지 링크 구조 검색엔진 xml 정책 설정 도구",
-      en: "sitemap site map all pages links structure search engine xml policy settings tools",
     },
   },
   {
