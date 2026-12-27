@@ -1,5 +1,7 @@
 /* A short fade between pages. Browsers without cross-document view
-   transitions load the next page as before, and reduced motion skips it. */
+   transitions load the next page as before, and reduced motion skips it.
+   The sidebar is built by script, so the browser skips the fade whenever
+   the next page's scripts are not ready in time. */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
     navigation: auto;

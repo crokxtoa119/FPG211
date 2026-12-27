@@ -11,7 +11,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-nextF`;
+  const repairUrl = `${guard.fallback}?v=20261022-nextH`;
   window.location.replace(repairUrl);
   return true;
 };
