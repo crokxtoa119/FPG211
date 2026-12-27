@@ -14,7 +14,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-nextH`;
+  const repairUrl = `${guard.fallback}?v=20261022-nextI`;
   window.location.replace(repairUrl);
   return true;
 };
@@ -3252,6 +3252,7 @@ const setupSiteSearch = () => {
   resultsContainer?.addEventListener("click", (event) => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 };
@@ -3322,6 +3323,7 @@ const setupSearchPage = () => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
     saveRecentSearch(input.value || result.innerText || "");
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 
@@ -5495,8 +5497,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-nextH").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-nextH").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-nextI").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-nextI").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

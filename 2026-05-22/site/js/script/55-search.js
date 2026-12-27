@@ -169,6 +169,7 @@ const setupSiteSearch = () => {
   resultsContainer?.addEventListener("click", (event) => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 };
@@ -239,6 +240,7 @@ const setupSearchPage = () => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
     saveRecentSearch(input.value || result.innerText || "");
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 
