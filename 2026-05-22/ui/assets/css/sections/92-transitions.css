@@ -1,0 +1,12 @@
+/* A short fade between pages. Browsers without cross-document view
+   transitions load the next page as before, and reduced motion skips it. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 160ms;
+  }
+}

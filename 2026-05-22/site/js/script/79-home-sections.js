@@ -1,6 +1,7 @@
 // Home page: marks the sidebar link of the section being read.
 
 const setupHomeSections = () => {
+  if (normalizeNavPath(window.location.pathname) !== "/") return;
   const sections = [...document.querySelectorAll(".home-editorial > section[id]")];
   if (!sections.length) return;
 

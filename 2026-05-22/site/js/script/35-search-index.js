@@ -157,7 +157,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.statusTitle",
     bodyKey: "search.statusBody",
-    url: "/status",
+    url: "/trust#status",
     keywords: {
       ko: "status 상태 운영 라우트 알림 저장소 공유 메타 점검 operational",
       en: "status operational routes notifications storage sharing metadata health check",
@@ -166,7 +166,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.securityTitle",
     bodyKey: "search.securityBody",
-    url: "/security",
+    url: "/trust#security",
     keywords: {
       ko: "security 보안 쿠키 로컬 저장소 알림 권한 외부 서비스",
       en: "security cookies local storage notifications permissions external services",
@@ -184,7 +184,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.accessibilityTitle",
     bodyKey: "search.accessibilityBody",
-    url: "/accessibility",
+    url: "/trust#accessibility",
     keywords: {
       ko: "accessibility 접근성 키보드 포커스 색 대비 언어 움직임 감소",
       en: "accessibility keyboard focus contrast language mobile display standards",
@@ -193,7 +193,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.privacyTitle",
     bodyKey: "search.privacyBody",
-    url: "/privacy",
+    url: "/trust#privacy",
     keywords: {
       ko: "privacy 개인정보처리방침 로컬 저장소 localstorage 외부 링크 피드백",
       en: "privacy policy localstorage local preferences external links feedback",
@@ -202,7 +202,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.licenseTitle",
     bodyKey: "search.licenseBody",
-    url: "/license",
+    url: "/trust#license",
     keywords: {
       ko: "license 오픈소스 라이선스 mit 코드 이미지 로고 저작권",
       en: "license open source mit code images logo copyright",
@@ -211,7 +211,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.brandTitle",
     bodyKey: "search.brandBody",
-    url: "/brand",
+    url: "/trust#brand",
     keywords: {
       ko: "brand 브랜드 안내 로고 색상 글꼴 폰트 이름 상표 허가 사칭 가이드라인",
       en: "brand guidelines logo colors fonts name trademark permission impersonation",
@@ -220,7 +220,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.termsTitle",
     bodyKey: "search.termsBody",
-    url: "/terms",
+    url: "/trust#terms",
     keywords: {
       ko: "terms 이용약관 약관 사용 조건 피드백 로컬 설정",
       en: "terms terms of use conditions feedback local settings",

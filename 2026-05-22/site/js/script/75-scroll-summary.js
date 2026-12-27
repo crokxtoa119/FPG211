@@ -90,26 +90,6 @@ const PAGE_SUMMARY_GUIDES = {
       actionLabelKey: "summaryAction.viewActivity",
     },
   ],
-  "/privacy": [
-    { titleKey: "summaryGuide.privacyOneTitle", bodyKey: "summaryGuide.privacyOneBody" },
-    { titleKey: "summaryGuide.privacyTwoTitle", bodyKey: "summaryGuide.privacyTwoBody" },
-    {
-      titleKey: "summaryGuide.privacyThreeTitle",
-      bodyKey: "summaryGuide.privacyThreeBody",
-      actionUrl: "/security",
-      actionLabelKey: "summaryAction.viewSecurity",
-    },
-  ],
-  "/accessibility": [
-    { titleKey: "summaryGuide.accessibilityOneTitle", bodyKey: "summaryGuide.accessibilityOneBody" },
-    { titleKey: "summaryGuide.accessibilityTwoTitle", bodyKey: "summaryGuide.accessibilityTwoBody" },
-    {
-      titleKey: "summaryGuide.accessibilityThreeTitle",
-      bodyKey: "summaryGuide.accessibilityThreeBody",
-      actionUrl: "/settings",
-      actionLabelKey: "summaryAction.openSettings",
-    },
-  ],
   "/faq": [
     { titleKey: "summaryGuide.faqOneTitle", bodyKey: "summaryGuide.faqOneBody" },
     { titleKey: "summaryGuide.faqTwoTitle", bodyKey: "summaryGuide.faqTwoBody" },

@@ -28,9 +28,9 @@ const normalizeSearchText = (value) => value.toLowerCase().replace(/\s+/g, " ").
 
 const getSearchCategory = (item) => {
   const url = item.url || "";
-  if (["/settings", "/accessibility"].includes(url)) return "settings";
+  if (url === "/settings" || url === "/trust#accessibility") return "settings";
   if (["/FAQ", "/feedback", "/community", "/updates", "/activity"].includes(url)) return "help";
-  if (["/privacy", "/license", "/brand", "/terms", "/trust", "/security", "/status"].includes(url)) return "legal";
+  if (url === "/trust" || url.startsWith("/trust#")) return "legal";
   return "pages";
 };
 
