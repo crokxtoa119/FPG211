@@ -392,6 +392,7 @@ const enhanceSidebarNavigation = () => {
       label: "MORE",
       labelKey: "nav.groupMore",
       items: [
+        { href: "/learn", icon: navIconMarkup.discover, labelKey: "nav.learn", fallback: "Learn", tint: "purple" },
         { href: "/updates", icon: navIconMarkup.activity, labelKey: "nav.newsLog", fallback: "News log", tint: "red" },
         { href: "/trust", icon: navIconMarkup.security, labelKey: "nav.trustCenter", fallback: "Trust Center", tint: "blue" },
         { href: "/privacy", icon: navIconMarkup.privacy, labelKey: "nav.privacy", fallback: "Privacy Policy", tint: "blue" },
@@ -511,6 +512,7 @@ const createStandardFooter = () => {
     </div>
     <nav class="site-footer-links" aria-label="Footer links" data-i18n-aria-label="aria.footerLinks">
       <a href="/#projects" data-i18n="nav.projects">Projects</a>
+      <a href="/learn" data-i18n="nav.learn">Learn</a>
       <a href="/updates" data-i18n="nav.newsLog">News log</a>
       <a href="/trust" data-i18n="nav.trustCenter">Trust Center</a>
       <a href="/privacy" data-i18n="nav.privacy">Privacy Policy</a>

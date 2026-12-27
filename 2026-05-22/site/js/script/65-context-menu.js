@@ -404,7 +404,7 @@ const handleContextMenuAction = async (action) => {
   }
 
   if (action === "creator") {
-    window.location.href = "/Creator";
+    window.location.href = "/#projects";
     return;
   }
 
