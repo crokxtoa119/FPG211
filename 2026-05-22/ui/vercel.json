@@ -31,16 +31,102 @@
       "source": "/pricing/(.*)",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/Creator",
+      "destination": "/#projects",
+      "permanent": true
+    },
+    {
+      "source": "/Creator/baldimods",
+      "destination": "/projects/baldi-mods",
+      "permanent": true
+    },
+    {
+      "source": "/Creator/newrobloxexperience",
+      "destination": "/projects/new-roblox-experience",
+      "permanent": true
+    },
+    {
+      "source": "/Creator/uiux",
+      "destination": "/projects/ui-ux",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/trust#privacy",
+      "permanent": true
+    },
+    {
+      "source": "/security",
+      "destination": "/trust#security",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/trust#terms",
+      "permanent": true
+    },
+    {
+      "source": "/license",
+      "destination": "/trust#license",
+      "permanent": true
+    },
+    {
+      "source": "/accessibility",
+      "destination": "/trust#accessibility",
+      "permanent": true
+    },
+    {
+      "source": "/status",
+      "destination": "/trust#status",
+      "permanent": true
+    },
+    {
+      "source": "/brand",
+      "destination": "/trust#brand",
+      "permanent": true
+    },
+    {
+      "source": "/portal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/#maker",
+      "permanent": true
+    },
+    {
+      "source": "/Bio",
+      "destination": "/#maker",
+      "permanent": true
+    },
+    {
+      "source": "/discover",
+      "destination": "/#projects",
+      "permanent": true
+    },
+    {
+      "source": "/FAQ",
+      "destination": "/#together",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/About",
+      "destination": "/#maker",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/settings",
       "destination": "/settings/index.html"
-    },
-    {
-      "source": "/accessibility",
-      "destination": "/accessibility/index.html"
     },
     {
       "source": "/activity",
@@ -51,26 +137,6 @@
       "destination": "/500/index.html"
     },
     {
-      "source": "/Creator",
-      "destination": "/Creator/index.html"
-    },
-    {
-      "source": "/Bio",
-      "destination": "/Bio/index.html"
-    },
-    {
-      "source": "/about",
-      "destination": "/about/index.html"
-    },
-    {
-      "source": "/About",
-      "destination": "/about/index.html"
-    },
-    {
-      "source": "/FAQ",
-      "destination": "/FAQ/index.html"
-    },
-    {
       "source": "/feedback",
       "destination": "/feedback/index.html"
     },
@@ -79,40 +145,12 @@
       "destination": "/community/index.html"
     },
     {
-      "source": "/privacy",
-      "destination": "/privacy/index.html"
-    },
-    {
       "source": "/search",
       "destination": "/search/index.html"
     },
     {
-      "source": "/license",
-      "destination": "/license/index.html"
-    },
-    {
-      "source": "/brand",
-      "destination": "/brand/index.html"
-    },
-    {
-      "source": "/sitemap",
-      "destination": "/sitemap/index.html"
-    },
-    {
       "source": "/trust",
       "destination": "/trust/index.html"
-    },
-    {
-      "source": "/status",
-      "destination": "/status/index.html"
-    },
-    {
-      "source": "/security",
-      "destination": "/security/index.html"
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms/index.html"
     },
     {
       "source": "/updates",
@@ -129,6 +167,22 @@
     {
       "source": "/offline",
       "destination": "/offline/index.html"
+    },
+    {
+      "source": "/learn",
+      "destination": "/learn/index.html"
+    },
+    {
+      "source": "/projects/baldi-mods",
+      "destination": "/projects/baldi-mods/index.html"
+    },
+    {
+      "source": "/projects/new-roblox-experience",
+      "destination": "/projects/new-roblox-experience/index.html"
+    },
+    {
+      "source": "/projects/ui-ux",
+      "destination": "/projects/ui-ux/index.html"
     }
   ],
   "headers": [

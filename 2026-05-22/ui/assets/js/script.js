@@ -14,7 +14,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-assist2`;
+  const repairUrl = `${guard.fallback}?v=20261022-nextK`;
   window.location.replace(repairUrl);
   return true;
 };
@@ -445,7 +445,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="settings.accessibilityTitle">접근성 안내</strong>
               <span data-i18n="settings.accessibilityBody">키보드 이동, 언어, 화면 표시 보조, 모바일 지원 범위를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
+            <a class="settings-modal-link" href="/trust#accessibility" data-i18n="settings.accessibilityOpen">Accessibility 열기</a>
           </div>
         </section>
 
@@ -488,7 +488,7 @@ const createSettingsDialog = () => {
               <strong data-i18n="nav.security">Security</strong>
               <span data-i18n="search.securityBody">브라우저 저장소, 쿠키, 알림 권한의 보안 경계를 확인합니다.</span>
             </div>
-            <a class="settings-modal-link" href="/security" data-i18n="nav.security">Security</a>
+            <a class="settings-modal-link" href="/trust#security" data-i18n="nav.security">Security</a>
           </div>
         </section>
 
@@ -577,8 +577,8 @@ const createSettingsDialog = () => {
         </p>
         <p class="cookie-first-visit-note" data-i18n="settings.cookieFirstVisitNote">팝업을 닫으면 필수 기능만 사용합니다.</p>
         <div class="cookie-settings-links">
-          <a href="/privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
-          <a href="/privacy#cookies" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
+          <a href="/trust#privacy" data-i18n="nav.privacy">개인정보 처리방침</a>
+          <a href="/trust#privacy" data-i18n="settings.cookieStorageDetails">브라우저 저장소 자세히 보기</a>
         </div>
         <div class="cookie-choice-list" role="group" aria-label="쿠키 종류 선택" data-i18n-aria-label="aria.cookieSettings">
           <div class="cookie-choice is-required">
@@ -1419,7 +1419,7 @@ const setupContextMenuEarlyRecovery = () => {
         return;
       }
       if (action === "creator") {
-        window.location.href = "/Creator";
+        window.location.href = "/#projects";
         return;
       }
       if (action === "feedback") {
@@ -2090,36 +2090,18 @@ const siteSearchIndex = [
     },
   },
   {
-    titleKey: "search.portalTitle",
-    bodyKey: "search.portalBody",
-    url: "/portal",
-    keywords: {
-      ko: "portal 포털 기존 home 공유 구독 업데이트 피드백 빠른 이동",
-      en: "portal old home share subscribe updates feedback quick navigation",
-    },
-  },
-  {
-    titleKey: "search.discoverTitle",
-    bodyKey: "search.discoverBody",
-    url: "/discover",
-    keywords: {
-      ko: "discover 둘러보기 추천 프로젝트 최신 업데이트 커뮤니티 탐색",
-      en: "discover featured projects latest updates community explore browse",
-    },
-  },
-  {
     titleKey: "search.creatorTitle",
     bodyKey: "search.creatorBody",
-    url: "/Creator",
+    url: "/learn",
     keywords: {
-      ko: "creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
-      en: "creator unity game development c# script scene pricing personal pro enterprise industry",
+      ko: "배우기 learn creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
+      en: "learn creator unity game development c# script scene pricing personal pro enterprise industry",
     },
   },
   {
     titleKey: "search.baldiModsTitle",
     bodyKey: "search.baldiModsBody",
-    url: "/Creator/baldimods",
+    url: "/projects/baldi-mods",
     keywords: {
       ko: "baldi mods 발디 모드 creator 팬 프로젝트 배포 설치 호환성 릴리스",
       en: "baldi mods creator fan project release install compatibility distribution",
@@ -2128,7 +2110,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.newRobloxTitle",
     bodyKey: "search.newRobloxBody",
-    url: "/Creator/newrobloxexperience",
+    url: "/projects/new-roblox-experience",
     keywords: {
       ko: "new roblox experience 로블록스 게임 creator 프로젝트 공개 접속 기기 지원",
       en: "new roblox experience creator project public access device support game",
@@ -2137,37 +2119,10 @@ const siteSearchIndex = [
   {
     titleKey: "search.uiuxTitle",
     bodyKey: "search.uiuxBody",
-    url: "/Creator/uiux",
+    url: "/projects/ui-ux",
     keywords: {
       ko: "ui ux 디자인 사용자 경험 인터페이스 반응형 접근성 정보 구조 디자인 시스템 사례",
       en: "ui ux design user experience interface responsive accessibility information architecture design system case study",
-    },
-  },
-  {
-    titleKey: "search.bioTitle",
-    bodyKey: "search.bioBody",
-    url: "/Bio",
-    keywords: {
-      ko: "bio 자기소개 좋아하는 것 게임 ui ux roblox baldi bbq",
-      en: "bio about favorite things game ui ux roblox baldi bbq",
-    },
-  },
-  {
-    titleKey: "search.aboutTitle",
-    bodyKey: "search.aboutBody",
-    url: "/about",
-    keywords: {
-      ko: "about first prizegames 소개 게임 크리에이터 운영 원칙 접근성 개인정보 브라우저 저장 구글 로그인 외부 서비스 피드백",
-      en: "about first prizegames games creator principles accessibility privacy browser storage google sign in external services feedback",
-    },
-  },
-  {
-    titleKey: "search.faqTitle",
-    bodyKey: "search.faqBody",
-    url: "/FAQ",
-    keywords: {
-      ko: "faq emt paramedic 미국 응급구조사 게임 개발자 배포 문의 개인정보",
-      en: "faq emt paramedic united states game developer deployment contact privacy",
     },
   },
   {
@@ -2186,15 +2141,6 @@ const siteSearchIndex = [
     keywords: {
       ko: "activity 활동 최근 방문 기록 타임라인 검색 공유 로컬 저장소 지우기",
       en: "activity recent visits actions timeline search share local storage clear",
-    },
-  },
-  {
-    titleKey: "search.sitemapTitle",
-    bodyKey: "search.sitemapBody",
-    url: "/sitemap",
-    keywords: {
-      ko: "sitemap 사이트맵 전체 페이지 링크 구조 검색엔진 xml 정책 설정 도구",
-      en: "sitemap site map all pages links structure search engine xml policy settings tools",
     },
   },
   {
@@ -2236,7 +2182,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.statusTitle",
     bodyKey: "search.statusBody",
-    url: "/status",
+    url: "/trust#status",
     keywords: {
       ko: "status 상태 운영 라우트 알림 저장소 공유 메타 점검 operational",
       en: "status operational routes notifications storage sharing metadata health check",
@@ -2245,7 +2191,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.securityTitle",
     bodyKey: "search.securityBody",
-    url: "/security",
+    url: "/trust#security",
     keywords: {
       ko: "security 보안 쿠키 로컬 저장소 알림 권한 외부 서비스",
       en: "security cookies local storage notifications permissions external services",
@@ -2263,7 +2209,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.accessibilityTitle",
     bodyKey: "search.accessibilityBody",
-    url: "/accessibility",
+    url: "/trust#accessibility",
     keywords: {
       ko: "accessibility 접근성 키보드 포커스 색 대비 언어 움직임 감소",
       en: "accessibility keyboard focus contrast language mobile display standards",
@@ -2272,7 +2218,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.privacyTitle",
     bodyKey: "search.privacyBody",
-    url: "/privacy",
+    url: "/trust#privacy",
     keywords: {
       ko: "privacy 개인정보처리방침 로컬 저장소 localstorage 외부 링크 피드백",
       en: "privacy policy localstorage local preferences external links feedback",
@@ -2281,7 +2227,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.licenseTitle",
     bodyKey: "search.licenseBody",
-    url: "/license",
+    url: "/trust#license",
     keywords: {
       ko: "license 오픈소스 라이선스 mit 코드 이미지 로고 저작권",
       en: "license open source mit code images logo copyright",
@@ -2290,7 +2236,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.brandTitle",
     bodyKey: "search.brandBody",
-    url: "/brand",
+    url: "/trust#brand",
     keywords: {
       ko: "brand 브랜드 안내 로고 색상 글꼴 폰트 이름 상표 허가 사칭 가이드라인",
       en: "brand guidelines logo colors fonts name trademark permission impersonation",
@@ -2299,7 +2245,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.termsTitle",
     bodyKey: "search.termsBody",
-    url: "/terms",
+    url: "/trust#terms",
     keywords: {
       ko: "terms 이용약관 약관 사용 조건 피드백 로컬 설정",
       en: "terms terms of use conditions feedback local settings",
@@ -3111,9 +3057,9 @@ const normalizeSearchText = (value) => value.toLowerCase().replace(/\s+/g, " ").
 
 const getSearchCategory = (item) => {
   const url = item.url || "";
-  if (["/settings", "/accessibility"].includes(url)) return "settings";
+  if (url === "/settings" || url === "/trust#accessibility") return "settings";
   if (["/FAQ", "/feedback", "/community", "/updates", "/activity"].includes(url)) return "help";
-  if (["/privacy", "/license", "/brand", "/terms", "/trust", "/security", "/status"].includes(url)) return "legal";
+  if (url === "/trust" || url.startsWith("/trust#")) return "legal";
   return "pages";
 };
 
@@ -3252,6 +3198,7 @@ const setupSiteSearch = () => {
   resultsContainer?.addEventListener("click", (event) => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 };
@@ -3322,6 +3269,7 @@ const setupSearchPage = () => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
     saveRecentSearch(input.value || result.innerText || "");
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 
@@ -4009,7 +3957,7 @@ const handleContextMenuAction = async (action) => {
   }
 
   if (action === "creator") {
-    window.location.href = "/Creator";
+    window.location.href = "/#projects";
     return;
   }
 
@@ -4330,16 +4278,6 @@ const normalizePageSummaryText = (value = "", maxLength = 320) => {
 };
 
 const PAGE_SUMMARY_GUIDES = {
-  "/": [
-    { titleKey: "summaryGuide.homeOneTitle", bodyKey: "summaryGuide.homeOneBody" },
-    { titleKey: "summaryGuide.homeTwoTitle", bodyKey: "summaryGuide.homeTwoBody" },
-    {
-      titleKey: "summaryGuide.homeThreeTitle",
-      bodyKey: "summaryGuide.homeThreeBody",
-      actionUrl: "/portal",
-      actionLabelKey: "summaryAction.openPortal",
-    },
-  ],
   "/updates": [
     { titleKey: "summaryGuide.updatesOneTitle", bodyKey: "summaryGuide.updatesOneBody" },
     { titleKey: "summaryGuide.updatesTwoTitle", bodyKey: "summaryGuide.updatesTwoBody" },
@@ -4348,36 +4286,6 @@ const PAGE_SUMMARY_GUIDES = {
       bodyKey: "summaryGuide.updatesThreeBody",
       actionUrl: "/activity",
       actionLabelKey: "summaryAction.viewActivity",
-    },
-  ],
-  "/privacy": [
-    { titleKey: "summaryGuide.privacyOneTitle", bodyKey: "summaryGuide.privacyOneBody" },
-    { titleKey: "summaryGuide.privacyTwoTitle", bodyKey: "summaryGuide.privacyTwoBody" },
-    {
-      titleKey: "summaryGuide.privacyThreeTitle",
-      bodyKey: "summaryGuide.privacyThreeBody",
-      actionUrl: "/security",
-      actionLabelKey: "summaryAction.viewSecurity",
-    },
-  ],
-  "/accessibility": [
-    { titleKey: "summaryGuide.accessibilityOneTitle", bodyKey: "summaryGuide.accessibilityOneBody" },
-    { titleKey: "summaryGuide.accessibilityTwoTitle", bodyKey: "summaryGuide.accessibilityTwoBody" },
-    {
-      titleKey: "summaryGuide.accessibilityThreeTitle",
-      bodyKey: "summaryGuide.accessibilityThreeBody",
-      actionUrl: "/settings",
-      actionLabelKey: "summaryAction.openSettings",
-    },
-  ],
-  "/faq": [
-    { titleKey: "summaryGuide.faqOneTitle", bodyKey: "summaryGuide.faqOneBody" },
-    { titleKey: "summaryGuide.faqTwoTitle", bodyKey: "summaryGuide.faqTwoBody" },
-    {
-      titleKey: "summaryGuide.faqThreeTitle",
-      bodyKey: "summaryGuide.faqThreeBody",
-      actionUrl: "/feedback",
-      actionLabelKey: "summaryAction.sendQuestion",
     },
   ],
 };
@@ -4837,6 +4745,49 @@ const setupComments = () => {
   });
 };
 
+// ---- 79-home-sections.js ----
+// Home page: marks the sidebar link of the section being read.
+
+const setupHomeSections = () => {
+  if (normalizeNavPath(window.location.pathname) !== "/") return;
+  const sections = [...document.querySelectorAll(".home-editorial > section[id]")];
+  if (!sections.length) return;
+
+  const setActive = (id) => {
+    document.querySelectorAll('.nav-links a[href^="/#"]').forEach((link) => {
+      const isActive = link.getAttribute("href") === `/#${id}`;
+      link.classList.toggle("is-active", isActive);
+      if (isActive) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+    document.querySelectorAll('.nav-links a[href="/"]').forEach((link) => {
+      link.classList.toggle("is-active", !id);
+      if (id) link.removeAttribute("aria-current");
+      else link.setAttribute("aria-current", "page");
+    });
+  };
+
+  // The section being read is the last one whose top has passed a line near the top of the window;
+  // at the very bottom the last section wins, since it may be too short to reach that line.
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    const line = Math.min(window.innerHeight * 0.4, 140);
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    let current = "";
+    if (atBottom) current = sections[sections.length - 1].id;
+    else sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= line) current = section.id;
+    });
+    setActive(current);
+  };
+  window.addEventListener("scroll", () => {
+    if (!frame) frame = requestAnimationFrame(update);
+  }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+};
+
 // ---- 80-init.js ----
 // Start-up: runs the setup functions and attaches the page-wide listeners.
 
@@ -4847,6 +4798,7 @@ updateScrollProgress();
 window.addEventListener("scroll", updateScrollProgress, { passive: true });
 window.addEventListener("resize", updateScrollProgress);
 setupPageSummary();
+setupHomeSections();
 updateScrollActions();
 window.addEventListener("scroll", updateScrollActions, { passive: true });
 window.addEventListener("resize", updateScrollActions);
@@ -5471,8 +5423,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-assist2").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-assist2").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-nextK").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-nextK").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

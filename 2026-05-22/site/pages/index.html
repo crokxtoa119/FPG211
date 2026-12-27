@@ -5,14 +5,14 @@
     <title>First PrizeGames</title>
     <meta
       name="description"
-      content="The official First PrizeGames home for profile, portal, creator notes, support, privacy, and trust information."
+      content="Games and tools, made by hand. Projects, news, and how this site handles your data."
     />
     <meta name="theme-color" content="#151514" />
     <link rel="canonical" href="https://firstprizegames.info/" />
     <meta property="og:title" content="First PrizeGames" />
     <meta
       property="og:description"
-      content="The official First PrizeGames home for profile, portal, creator notes, support, privacy, and trust information."
+      content="Games and tools, made by hand. Projects, news, and how this site handles your data."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="First PrizeGames" />
@@ -24,11 +24,10 @@
     <meta name="twitter:title" content="First PrizeGames" />
     <meta
       name="twitter:description"
-      content="The official First PrizeGames home for profile, portal, creator notes, support, privacy, and trust information."
+      content="Games and tools, made by hand. Projects, news, and how this site handles your data."
     />
     <meta name="twitter:image" content="https://firstprizegames.info/assets/official-home-operations-hero.jpg" />
     <!--@include head-icons-->
-    <link rel="preload" href="assets/official-home-operations-hero.webp" as="image" fetchpriority="high" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -71,76 +70,146 @@
 
       <div class="home-editorial">
         <header class="home-intro" id="intro">
-          <p class="home-kicker" data-i18n="homeCorporate.kicker">Official site</p>
-          <h1 data-i18n="homeCorporate.title">First PrizeGames</h1>
-          <p class="home-lead" data-i18n="homeCorporate.lead">
-            응급 대응 프로필과 제작 기록, 지원과 개인정보 안내까지. First PrizeGames의 모든 것을 한곳에서 만나 보세요.
-          </p>
+          <p class="home-kicker" data-i18n="next.heroKicker">공식 사이트</p>
+          <h1 data-i18n="next.heroTitle">First PrizeGames</h1>
+          <p class="home-lead" data-i18n="next.heroLead">직접 만드는 게임과 도구.</p>
           <div class="home-actions">
-            <a class="button primary" href="/portal" data-i18n="homeCorporate.openPortal">Portal 열기</a>
-            <a class="button ghost" href="/about" data-i18n="homeCorporate.openAbout">사이트 소개</a>
+            <a class="button primary" href="#projects" data-i18n="next.heroProjects">프로젝트 보기</a>
+            <a class="button ghost" href="#news" data-i18n="next.heroNews">소식 보기</a>
           </div>
         </header>
-        <figure class="home-figure">
-          <img src="assets/official-home-operations-hero.webp" alt="" width="1672" height="941" loading="eager" decoding="async" fetchpriority="high" />
-          <figcaption>
-            <span data-i18n="homeCorporate.mediaLabel">Public profile</span>
-            <strong data-i18n="homeCorporate.mediaValue">Emergency response and the work behind it</strong>
-          </figcaption>
-        </figure>
-        <section class="home-block" aria-labelledby="home-routes-title">
-          <h2 class="home-block-title" id="home-routes-title" data-i18n="homeCorporate.routesKicker">Start here</h2>
-          <ul class="home-routes">
+        <section class="home-split" id="projects" aria-labelledby="projects-title">
+          <div class="home-split-copy">
+            <h2 id="projects-title" data-i18n="next.projectsTitle">프로젝트</h2>
+            <p data-i18n="next.projectsLead">만들고 있는 게임과 도구입니다.</p>
+            <a class="home-more" href="/learn"><span data-i18n="next.learnMore">첫 게임 만드는 법 배우기</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+          </div>
+          <ul class="home-projects">
             <li>
-              <a class="home-route" href="/portal">
-                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10" /><path d="M10 20V6" /><path d="M16 20v-8" /><path d="M22 20H2" /></svg>
-                <span class="home-route-text">
-                  <strong data-i18n="homeCorporate.routePortalTitle">Portal</strong>
-                  <span data-i18n="homeCorporate.routePortalBody">공유, 구독, 빠른 이동을 한데 모은 운영 공간입니다.</span>
+              <a class="home-project" href="/projects/baldi-mods">
+                <span class="home-project-head">
+                  <strong>Baldi Mods</strong>
+                  <span class="home-badge" data-i18n="next.statusPending">준비 중 · 미공개</span>
                 </span>
+                <span class="home-project-body" data-i18n="next.baldiBody">비공식 팬 모드. 검증된 빌드가 나오면 올립니다.</span>
                 <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
               </a>
             </li>
             <li>
-              <a class="home-route" href="/Bio">
-                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
-                <span class="home-route-text">
-                  <strong data-i18n="homeCorporate.routeBioTitle">프로필</strong>
-                  <span data-i18n="homeCorporate.routeBioBody">프로필과 관심사, 소개를 담았습니다.</span>
+              <a class="home-project" href="/projects/new-roblox-experience">
+                <span class="home-project-head">
+                  <strong>New Roblox Experience</strong>
+                  <span class="home-badge" data-i18n="next.statusPending">준비 중 · 미공개</span>
                 </span>
+                <span class="home-project-body" data-i18n="next.robloxBody">Roblox 게임. 공식 링크는 테스트가 끝난 뒤에 엽니다.</span>
                 <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
               </a>
             </li>
             <li>
-              <a class="home-route" href="/Creator">
-                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z" /><path d="m3 14 9 5 9-5" /><path d="m3 11 9 5 9-5" /></svg>
-                <span class="home-route-text">
-                  <strong data-i18n="homeCorporate.routeCreatorTitle">Creator</strong>
-                  <span data-i18n="homeCorporate.routeCreatorBody">제작 기록과 프로젝트의 방향을 소개합니다.</span>
+              <a class="home-project" href="/projects/ui-ux">
+                <span class="home-project-head">
+                  <strong>UI/UX Design</strong>
+                  <span class="home-badge" data-i18n="next.statusOngoing">개선 중</span>
                 </span>
-                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="home-route" href="/trust">
-                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8.4 7 10 4.2-1.6 7-5.6 7-10V6l-7-3Z" /><path d="M8.5 12.5 11 15l4.5-5" /></svg>
-                <span class="home-route-text">
-                  <strong data-i18n="homeCorporate.routeTrustTitle">Trust Center</strong>
-                  <span data-i18n="homeCorporate.routeTrustBody">개인정보, 보안, 운영 상태를 한곳에서 확인합니다.</span>
-                </span>
+                <span class="home-project-body" data-i18n="next.uiuxBody">이 사이트를 만든 과정과 디자인 규칙.</span>
                 <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
               </a>
             </li>
           </ul>
         </section>
-        <section class="home-block home-support" aria-labelledby="home-support-title">
-          <h2 class="home-block-title" id="home-support-title" data-i18n="homeCorporate.stripKicker">Support</h2>
-          <p data-i18n="homeCorporate.stripBody">커뮤니티, 피드백, 업데이트를 각각의 페이지에서 더 명확하게 확인하실 수 있습니다.</p>
-          <nav class="home-support-links" aria-label="Support" data-i18n-aria-label="aria.homeFeedback">
-            <a href="/community"><span data-i18n="homeCorporate.communityButton">Community</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-            <a href="/feedback"><span data-i18n="homeCorporate.feedbackButton">Feedback</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-            <a href="/updates"><span data-i18n="homeCorporate.updatesButton">Updates</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
-          </nav>
+        <section class="home-split" id="news" aria-labelledby="news-title">
+          <div class="home-split-copy">
+            <h2 id="news-title" data-i18n="next.newsTitle">소식</h2>
+            <p data-i18n="next.newsLead">최근에 바뀐 것입니다.</p>
+            <a class="home-more" href="/updates"><span data-i18n="next.newsAll">전체 기록</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+          </div>
+          <ul class="home-dated">
+            <li>
+              <time datetime="2026-07-21">2026.07.21</time>
+              <strong data-i18n="next.newsOneTitle">로그인하면 새 소식 알림이 보입니다.</strong>
+              <p data-i18n="next.newsOneBody">새 게임과 모드 소식을 사이트 안에서 확인합니다. 읽음 표시는 이 브라우저에만 저장됩니다.</p>
+            </li>
+            <li>
+              <time datetime="2026-07-19">2026.07.19</time>
+              <strong data-i18n="next.newsTwoTitle">댓글로 대화하는 커뮤니티를 열었습니다.</strong>
+              <p data-i18n="next.newsTwoBody">GitHub 계정으로 질문과 의견을 남깁니다.</p>
+            </li>
+            <li>
+              <time datetime="2026-07-18">2026.07.18</time>
+              <strong data-i18n="next.newsThreeTitle">선택형 Google 로그인을 넣었습니다.</strong>
+              <p data-i18n="next.newsThreeBody">비밀번호 입력란은 없습니다. 계정은 Google 창에서 고릅니다.</p>
+            </li>
+          </ul>
+        </section>
+        <section class="home-statement" id="maker" aria-labelledby="maker-title">
+          <p class="home-kicker" id="maker-title" data-i18n="next.makerKicker">만든 사람</p>
+          <p class="home-statement-text" data-i18n="next.makerStatement">게임과 도구를 만드는 사람입니다.</p>
+          <p data-i18n="next.makerBody">본업은 구급대원입니다. 현장에서 익힌 침착함과 기록하는 습관을 만드는 일에도 가져옵니다.</p>
+        </section>
+        <section class="home-split" id="together" aria-labelledby="together-title">
+          <div class="home-split-copy">
+            <h2 id="together-title" data-i18n="next.togetherTitle">함께하기</h2>
+            <p data-i18n="next.togetherLead">의견과 질문을 받습니다.</p>
+          </div>
+          <div class="home-together">
+            <ul class="home-routes">
+            <li>
+              <a class="home-route" href="/feedback">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z" /><path d="M8 9h8" /><path d="M8 12h5" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="next.feedbackTitle">의견 보내기</strong>
+                  <span data-i18n="next.feedbackBody">깨진 화면, 어색한 문장, 막히는 흐름을 알려 주세요.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            <li>
+              <a class="home-route" href="/community">
+                <svg class="home-route-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" /><path d="M8.5 11h.01" /><path d="M12 11h.01" /><path d="M15.5 11h.01" /></svg>
+                <span class="home-route-text">
+                  <strong data-i18n="next.communityTitle">대화하기</strong>
+                  <span data-i18n="next.communityBody">GitHub 계정으로 질문과 아이디어를 남깁니다.</span>
+                </span>
+                <svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+            </ul>
+            <h3 class="home-faq-title" data-i18n="next.faqTitle">자주 묻는 질문</h3>
+            <div class="home-faq">
+            <details>
+              <summary data-i18n="next.faqContactQ">문의는 어디로 하나요?</summary>
+              <p data-i18n="next.faqContactA">의견 보내기 양식을 쓰세요. 목적과 필요한 정보를 짧게 적으면 됩니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="next.faqDataQ">내 정보는 어떻게 다루나요?</summary>
+              <p data-i18n="next.faqDataA">테마, 언어, 표시 설정은 이 브라우저에만 저장됩니다. 로그인은 Firebase Authentication이, 양식은 Google Forms가 처리합니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="next.faqSignInQ">로그인이 꼭 필요한가요?</summary>
+              <p data-i18n="next.faqSignInA">아니요. 로그인은 선택입니다. 하면 새 소식 알림을 볼 수 있습니다. 사이트 전용 비밀번호는 없습니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="next.faqReleaseQ">프로젝트는 언제 공개되나요?</summary>
+              <p data-i18n="next.faqReleaseA">날짜는 정해지지 않았습니다. 검증된 빌드가 준비되면 프로젝트 페이지에 올립니다.</p>
+            </details>
+            <details>
+              <summary data-i18n="next.faqOfflineQ">오프라인에서도 열리나요?</summary>
+              <p data-i18n="next.faqOfflineA">주요 페이지는 미리 저장해 두어 연결이 끊겨도 열립니다. 저장되지 않은 페이지는 오프라인 안내가 뜹니다.</p>
+            </details>
+            </div>
+          </div>
+        </section>
+        <section class="home-split" id="trust" aria-labelledby="trust-title">
+          <div class="home-split-copy">
+            <h2 id="trust-title" data-i18n="next.trustTitle">신뢰</h2>
+            <p data-i18n="next.trustLead">이 사이트가 저장하는 것과 저장하지 않는 것.</p>
+            <a class="home-more" href="/trust"><span data-i18n="next.trustMore">자세히 보기</span><svg class="home-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></a>
+          </div>
+          <ul class="home-facts-list">
+            <li data-i18n="next.trustOne">비밀번호는 저장하지 않습니다.</li>
+            <li data-i18n="next.trustTwo">설정은 이 브라우저에만 남습니다.</li>
+            <li data-i18n="next.trustThree">광고·분석 쿠키는 쓰지 않습니다.</li>
+          </ul>
         </section>
       </div>
       <div class="cache-dialog share-dialog" data-share-dialog hidden>

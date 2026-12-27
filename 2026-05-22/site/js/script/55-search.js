@@ -28,9 +28,9 @@ const normalizeSearchText = (value) => value.toLowerCase().replace(/\s+/g, " ").
 
 const getSearchCategory = (item) => {
   const url = item.url || "";
-  if (["/settings", "/accessibility"].includes(url)) return "settings";
+  if (url === "/settings" || url === "/trust#accessibility") return "settings";
   if (["/FAQ", "/feedback", "/community", "/updates", "/activity"].includes(url)) return "help";
-  if (["/privacy", "/license", "/brand", "/terms", "/trust", "/security", "/status"].includes(url)) return "legal";
+  if (url === "/trust" || url.startsWith("/trust#")) return "legal";
   return "pages";
 };
 
@@ -169,6 +169,7 @@ const setupSiteSearch = () => {
   resultsContainer?.addEventListener("click", (event) => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 };
@@ -239,6 +240,7 @@ const setupSearchPage = () => {
     const result = event.target.closest?.("[data-search-url]");
     if (!result) return;
     saveRecentSearch(input.value || result.innerText || "");
+    closeSiteSearchDialog();
     window.location.href = result.dataset.searchUrl;
   });
 

@@ -10,7 +10,7 @@ const siteNewsItems = [
     categoryKey: "siteNews.categoryGame",
     titleKey: "siteNews.robloxTitle",
     bodyKey: "siteNews.robloxBody",
-    href: "/Creator/newrobloxexperience",
+    href: "/projects/new-roblox-experience",
   },
   {
     id: "baldi-mods-2026-07-20",
@@ -18,7 +18,7 @@ const siteNewsItems = [
     categoryKey: "siteNews.categoryMod",
     titleKey: "siteNews.baldiTitle",
     bodyKey: "siteNews.baldiBody",
-    href: "/Creator/baldimods",
+    href: "/projects/baldi-mods",
   },
   {
     id: "community-2026-07-19",

@@ -11,36 +11,18 @@ const siteSearchIndex = [
     },
   },
   {
-    titleKey: "search.portalTitle",
-    bodyKey: "search.portalBody",
-    url: "/portal",
-    keywords: {
-      ko: "portal 포털 기존 home 공유 구독 업데이트 피드백 빠른 이동",
-      en: "portal old home share subscribe updates feedback quick navigation",
-    },
-  },
-  {
-    titleKey: "search.discoverTitle",
-    bodyKey: "search.discoverBody",
-    url: "/discover",
-    keywords: {
-      ko: "discover 둘러보기 추천 프로젝트 최신 업데이트 커뮤니티 탐색",
-      en: "discover featured projects latest updates community explore browse",
-    },
-  },
-  {
     titleKey: "search.creatorTitle",
     bodyKey: "search.creatorBody",
-    url: "/Creator",
+    url: "/learn",
     keywords: {
-      ko: "creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
-      en: "creator unity game development c# script scene pricing personal pro enterprise industry",
+      ko: "배우기 learn creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
+      en: "learn creator unity game development c# script scene pricing personal pro enterprise industry",
     },
   },
   {
     titleKey: "search.baldiModsTitle",
     bodyKey: "search.baldiModsBody",
-    url: "/Creator/baldimods",
+    url: "/projects/baldi-mods",
     keywords: {
       ko: "baldi mods 발디 모드 creator 팬 프로젝트 배포 설치 호환성 릴리스",
       en: "baldi mods creator fan project release install compatibility distribution",
@@ -49,7 +31,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.newRobloxTitle",
     bodyKey: "search.newRobloxBody",
-    url: "/Creator/newrobloxexperience",
+    url: "/projects/new-roblox-experience",
     keywords: {
       ko: "new roblox experience 로블록스 게임 creator 프로젝트 공개 접속 기기 지원",
       en: "new roblox experience creator project public access device support game",
@@ -58,37 +40,10 @@ const siteSearchIndex = [
   {
     titleKey: "search.uiuxTitle",
     bodyKey: "search.uiuxBody",
-    url: "/Creator/uiux",
+    url: "/projects/ui-ux",
     keywords: {
       ko: "ui ux 디자인 사용자 경험 인터페이스 반응형 접근성 정보 구조 디자인 시스템 사례",
       en: "ui ux design user experience interface responsive accessibility information architecture design system case study",
-    },
-  },
-  {
-    titleKey: "search.bioTitle",
-    bodyKey: "search.bioBody",
-    url: "/Bio",
-    keywords: {
-      ko: "bio 자기소개 좋아하는 것 게임 ui ux roblox baldi bbq",
-      en: "bio about favorite things game ui ux roblox baldi bbq",
-    },
-  },
-  {
-    titleKey: "search.aboutTitle",
-    bodyKey: "search.aboutBody",
-    url: "/about",
-    keywords: {
-      ko: "about first prizegames 소개 게임 크리에이터 운영 원칙 접근성 개인정보 브라우저 저장 구글 로그인 외부 서비스 피드백",
-      en: "about first prizegames games creator principles accessibility privacy browser storage google sign in external services feedback",
-    },
-  },
-  {
-    titleKey: "search.faqTitle",
-    bodyKey: "search.faqBody",
-    url: "/FAQ",
-    keywords: {
-      ko: "faq emt paramedic 미국 응급구조사 게임 개발자 배포 문의 개인정보",
-      en: "faq emt paramedic united states game developer deployment contact privacy",
     },
   },
   {
@@ -107,15 +62,6 @@ const siteSearchIndex = [
     keywords: {
       ko: "activity 활동 최근 방문 기록 타임라인 검색 공유 로컬 저장소 지우기",
       en: "activity recent visits actions timeline search share local storage clear",
-    },
-  },
-  {
-    titleKey: "search.sitemapTitle",
-    bodyKey: "search.sitemapBody",
-    url: "/sitemap",
-    keywords: {
-      ko: "sitemap 사이트맵 전체 페이지 링크 구조 검색엔진 xml 정책 설정 도구",
-      en: "sitemap site map all pages links structure search engine xml policy settings tools",
     },
   },
   {
@@ -157,7 +103,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.statusTitle",
     bodyKey: "search.statusBody",
-    url: "/status",
+    url: "/trust#status",
     keywords: {
       ko: "status 상태 운영 라우트 알림 저장소 공유 메타 점검 operational",
       en: "status operational routes notifications storage sharing metadata health check",
@@ -166,7 +112,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.securityTitle",
     bodyKey: "search.securityBody",
-    url: "/security",
+    url: "/trust#security",
     keywords: {
       ko: "security 보안 쿠키 로컬 저장소 알림 권한 외부 서비스",
       en: "security cookies local storage notifications permissions external services",
@@ -184,7 +130,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.accessibilityTitle",
     bodyKey: "search.accessibilityBody",
-    url: "/accessibility",
+    url: "/trust#accessibility",
     keywords: {
       ko: "accessibility 접근성 키보드 포커스 색 대비 언어 움직임 감소",
       en: "accessibility keyboard focus contrast language mobile display standards",
@@ -193,7 +139,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.privacyTitle",
     bodyKey: "search.privacyBody",
-    url: "/privacy",
+    url: "/trust#privacy",
     keywords: {
       ko: "privacy 개인정보처리방침 로컬 저장소 localstorage 외부 링크 피드백",
       en: "privacy policy localstorage local preferences external links feedback",
@@ -202,7 +148,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.licenseTitle",
     bodyKey: "search.licenseBody",
-    url: "/license",
+    url: "/trust#license",
     keywords: {
       ko: "license 오픈소스 라이선스 mit 코드 이미지 로고 저작권",
       en: "license open source mit code images logo copyright",
@@ -211,7 +157,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.brandTitle",
     bodyKey: "search.brandBody",
-    url: "/brand",
+    url: "/trust#brand",
     keywords: {
       ko: "brand 브랜드 안내 로고 색상 글꼴 폰트 이름 상표 허가 사칭 가이드라인",
       en: "brand guidelines logo colors fonts name trademark permission impersonation",
@@ -220,7 +166,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.termsTitle",
     bodyKey: "search.termsBody",
-    url: "/terms",
+    url: "/trust#terms",
     keywords: {
       ko: "terms 이용약관 약관 사용 조건 피드백 로컬 설정",
       en: "terms terms of use conditions feedback local settings",

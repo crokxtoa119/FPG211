@@ -70,16 +70,6 @@ const normalizePageSummaryText = (value = "", maxLength = 320) => {
 };
 
 const PAGE_SUMMARY_GUIDES = {
-  "/": [
-    { titleKey: "summaryGuide.homeOneTitle", bodyKey: "summaryGuide.homeOneBody" },
-    { titleKey: "summaryGuide.homeTwoTitle", bodyKey: "summaryGuide.homeTwoBody" },
-    {
-      titleKey: "summaryGuide.homeThreeTitle",
-      bodyKey: "summaryGuide.homeThreeBody",
-      actionUrl: "/portal",
-      actionLabelKey: "summaryAction.openPortal",
-    },
-  ],
   "/updates": [
     { titleKey: "summaryGuide.updatesOneTitle", bodyKey: "summaryGuide.updatesOneBody" },
     { titleKey: "summaryGuide.updatesTwoTitle", bodyKey: "summaryGuide.updatesTwoBody" },
@@ -88,36 +78,6 @@ const PAGE_SUMMARY_GUIDES = {
       bodyKey: "summaryGuide.updatesThreeBody",
       actionUrl: "/activity",
       actionLabelKey: "summaryAction.viewActivity",
-    },
-  ],
-  "/privacy": [
-    { titleKey: "summaryGuide.privacyOneTitle", bodyKey: "summaryGuide.privacyOneBody" },
-    { titleKey: "summaryGuide.privacyTwoTitle", bodyKey: "summaryGuide.privacyTwoBody" },
-    {
-      titleKey: "summaryGuide.privacyThreeTitle",
-      bodyKey: "summaryGuide.privacyThreeBody",
-      actionUrl: "/security",
-      actionLabelKey: "summaryAction.viewSecurity",
-    },
-  ],
-  "/accessibility": [
-    { titleKey: "summaryGuide.accessibilityOneTitle", bodyKey: "summaryGuide.accessibilityOneBody" },
-    { titleKey: "summaryGuide.accessibilityTwoTitle", bodyKey: "summaryGuide.accessibilityTwoBody" },
-    {
-      titleKey: "summaryGuide.accessibilityThreeTitle",
-      bodyKey: "summaryGuide.accessibilityThreeBody",
-      actionUrl: "/settings",
-      actionLabelKey: "summaryAction.openSettings",
-    },
-  ],
-  "/faq": [
-    { titleKey: "summaryGuide.faqOneTitle", bodyKey: "summaryGuide.faqOneBody" },
-    { titleKey: "summaryGuide.faqTwoTitle", bodyKey: "summaryGuide.faqTwoBody" },
-    {
-      titleKey: "summaryGuide.faqThreeTitle",
-      bodyKey: "summaryGuide.faqThreeBody",
-      actionUrl: "/feedback",
-      actionLabelKey: "summaryAction.sendQuestion",
     },
   ],
 };

@@ -597,7 +597,7 @@ const setupContextMenuEarlyRecovery = () => {
         return;
       }
       if (action === "creator") {
-        window.location.href = "/Creator";
+        window.location.href = "/#projects";
         return;
       }
       if (action === "feedback") {
