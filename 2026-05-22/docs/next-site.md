@@ -112,6 +112,12 @@
 3. **회원 전용 새 소식**: 코드(`site-notifications.js`)가 있어 유지합니다. **Pro Checkout**: 결제 코드가 없어 업데이트 기록에서 뺍니다 (`releaseCheckout`, 사용량·Team 관련 문구 포함 점검).
 4. **구독 입력란**: 서버 발송이 없어 새 홈에서 뺍니다.
 
-## 9. 다음 단계
+## 9. 완료 기록 (5단계 기준)
 
-2단계: `claude/next-site` 브랜치에서 새 헤더·푸터와 긴 홈을 만들고 미리보기로 확인합니다.
+최종 구조는 계획과 아래가 다릅니다.
+
+- `/feedback`, `/community`, `/settings`, `/search`, `/activity` 는 기능이 있는 페이지라 홈 구역이나 패널로 바꾸지 않고 그대로 두었습니다. (홈 "함께하기"가 `/feedback`, `/community` 로 연결됩니다.)
+- 옛 `/portal`, `/about`, `/Bio`, `/discover`, `/FAQ`, `/sitemap` 은 홈의 구역(`/#maker`, `/#projects`, `/#together`)이나 `/` 로 301 이동합니다.
+- 신뢰 7개 문서는 `/trust#privacy`, `#security`, `#terms`, `#license`, `#brand`, `#accessibility`, `#status` 로 이동합니다.
+- 번역 키는 1,554개에서 1,060개로 줄었습니다. 목표 500개는 설정·대화상자·소식 기록의 실제 사용 키가 많아 도달하지 못했습니다.
+- 페이지 전환 효과는 `@view-transition` 으로 넣었으나, 사이드바를 스크립트가 만들기 때문에 스크립트가 늦으면 브라우저가 건너뜁니다. 사이드바를 HTML에 미리 넣으면 안정됩니다.

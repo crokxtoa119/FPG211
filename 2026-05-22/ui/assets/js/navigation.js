@@ -190,7 +190,7 @@ const createSidebarHelpMenu = () => {
   panel.setAttribute("role", "menu");
 
   [
-    { href: "/FAQ", icon: navIconMarkup.faq, labelKey: "nav.faq", fallback: "FAQ" },
+    { href: "/#together", icon: navIconMarkup.faq, labelKey: "nav.faq", fallback: "FAQ" },
     { href: "/feedback", icon: navIconMarkup.support, labelKey: "nav.support", fallback: "Support" },
     { href: "/trust#status", icon: navIconMarkup.status, labelKey: "nav.status", fallback: "Status" },
     { divider: true },

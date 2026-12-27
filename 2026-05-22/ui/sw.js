@@ -1,10 +1,8 @@
-const CACHE_NAME = "profile-offline-20261022-nextI";
+const CACHE_NAME = "profile-offline-20261022-nextK";
 const OFFLINE_URL = "/offline";
 const PRECACHE_URLS = [
   OFFLINE_URL,
   "/",
-  "/discover",
-  "/portal",
   "/updates",
   "/search",
   "/activity",
@@ -12,12 +10,8 @@ const PRECACHE_URLS = [
   "/projects/baldi-mods",
   "/projects/new-roblox-experience",
   "/projects/ui-ux",
-  "/Bio",
-  "/about",
-  "/FAQ",
   "/settings",
   "/trust",
-  "/sitemap",
   "/500",
   "/maintenance",
   "/coming-soon",
