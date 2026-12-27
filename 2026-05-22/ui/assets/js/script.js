@@ -14,7 +14,7 @@ const repairRouteDocumentMismatch = () => {
   if (sessionStorage.getItem(`route-repair:${currentPath}`) === "true") return false;
 
   sessionStorage.setItem(`route-repair:${currentPath}`, "true");
-  const repairUrl = `${guard.fallback}?v=20261022-nextA`;
+  const repairUrl = `${guard.fallback}?v=20261022-nextB`;
   window.location.replace(repairUrl);
   return true;
 };
@@ -1419,7 +1419,7 @@ const setupContextMenuEarlyRecovery = () => {
         return;
       }
       if (action === "creator") {
-        window.location.href = "/Creator";
+        window.location.href = "/#projects";
         return;
       }
       if (action === "feedback") {
@@ -2110,16 +2110,16 @@ const siteSearchIndex = [
   {
     titleKey: "search.creatorTitle",
     bodyKey: "search.creatorBody",
-    url: "/Creator",
+    url: "/learn",
     keywords: {
-      ko: "creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
-      en: "creator unity game development c# script scene pricing personal pro enterprise industry",
+      ko: "배우기 learn creator unity 유니티 게임 개발 c# 스크립트 씬 가격 요금제 pricing personal pro enterprise industry",
+      en: "learn creator unity game development c# script scene pricing personal pro enterprise industry",
     },
   },
   {
     titleKey: "search.baldiModsTitle",
     bodyKey: "search.baldiModsBody",
-    url: "/Creator/baldimods",
+    url: "/projects/baldi-mods",
     keywords: {
       ko: "baldi mods 발디 모드 creator 팬 프로젝트 배포 설치 호환성 릴리스",
       en: "baldi mods creator fan project release install compatibility distribution",
@@ -2128,7 +2128,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.newRobloxTitle",
     bodyKey: "search.newRobloxBody",
-    url: "/Creator/newrobloxexperience",
+    url: "/projects/new-roblox-experience",
     keywords: {
       ko: "new roblox experience 로블록스 게임 creator 프로젝트 공개 접속 기기 지원",
       en: "new roblox experience creator project public access device support game",
@@ -2137,7 +2137,7 @@ const siteSearchIndex = [
   {
     titleKey: "search.uiuxTitle",
     bodyKey: "search.uiuxBody",
-    url: "/Creator/uiux",
+    url: "/projects/ui-ux",
     keywords: {
       ko: "ui ux 디자인 사용자 경험 인터페이스 반응형 접근성 정보 구조 디자인 시스템 사례",
       en: "ui ux design user experience interface responsive accessibility information architecture design system case study",
@@ -4009,7 +4009,7 @@ const handleContextMenuAction = async (action) => {
   }
 
   if (action === "creator") {
-    window.location.href = "/Creator";
+    window.location.href = "/#projects";
     return;
   }
 
@@ -5514,8 +5514,8 @@ infoTabs.forEach((tab) => {
   });
 });
 
-import("/assets/js/site-notifications.js?v=20261022-nextA").catch(() => {});
-import("/assets/js/firebase-auth.js?v=20261022-nextA").catch(() => {
+import("/assets/js/site-notifications.js?v=20261022-nextB").catch(() => {});
+import("/assets/js/firebase-auth.js?v=20261022-nextB").catch(() => {
   document.documentElement.dataset.authState = "unavailable";
   window.profileAuthUser = null;
   window.dispatchEvent(new CustomEvent("profile-auth-change"));

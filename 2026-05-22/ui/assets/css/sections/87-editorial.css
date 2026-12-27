@@ -2145,3 +2145,8 @@ html:root[data-theme] body main.shell .home-facts-list li:first-child {
     padding-block: var(--space-4);
   }
 }
+
+/* A question list beside its heading needs no pull-up: there is no label above it. */
+html:root[data-theme] body main.shell .home-split > .home-faq {
+  margin-top: 0;
+}
