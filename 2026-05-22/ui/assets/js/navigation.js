@@ -67,6 +67,7 @@ const normalizeNavPath = (path) => {
 };
 
 const isCurrentNavPath = (href) => {
+  if (href.includes("#")) return false;
   const currentPath = normalizeNavPath(window.location.pathname).toLowerCase();
   const targetPath = normalizeNavPath(href).toLowerCase();
   return currentPath === targetPath || (targetPath !== "/" && currentPath.startsWith(`${targetPath}/`));
@@ -379,45 +380,22 @@ const enhanceSidebarNavigation = () => {
       labelKey: "nav.groupMain",
       items: [
         { href: "/", icon: navIconMarkup.home, labelKey: "nav.home", fallback: "Home", tint: "blue" },
-        { href: "/portal", icon: navIconMarkup.analytics, labelKey: "nav.portal", fallback: "Portal", tint: "indigo" },
-        { href: "/updates", icon: navIconMarkup.updates, labelKey: "nav.updates", fallback: "Updates", tint: "red" },
-        { href: "/activity", icon: navIconMarkup.activity, labelKey: "nav.activity", fallback: "Activity", tint: "orange" },
+        { href: "/#projects", icon: navIconMarkup.creator, labelKey: "nav.projects", fallback: "Projects", tint: "purple" },
+        { href: "/#news", icon: navIconMarkup.updates, labelKey: "nav.news", fallback: "News", tint: "red" },
+        { href: "/#maker", icon: navIconMarkup.bio, labelKey: "nav.maker", fallback: "The maker", tint: "green" },
+        { href: "/#together", icon: navIconMarkup.community, labelKey: "nav.together", fallback: "Get involved", tint: "orange" },
+        { href: "/#trust", icon: navIconMarkup.trust, labelKey: "nav.trust", fallback: "Trust", tint: "teal" },
       ],
     },
     {
-      id: "explore",
-      label: "EXPLORE",
-      labelKey: "nav.groupExplore",
+      id: "more",
+      label: "MORE",
+      labelKey: "nav.groupMore",
       items: [
-        { href: "/discover", icon: navIconMarkup.discover, labelKey: "nav.discover", fallback: "Discover", tint: "teal" },
-        { href: "/Creator", icon: navIconMarkup.creator, labelKey: "nav.creator", fallback: "Creator", tint: "purple" },
-        { href: "/Bio", icon: navIconMarkup.bio, labelKey: "nav.bio", fallback: "Bio", tint: "green" },
-        { href: "/about", icon: navIconMarkup.about, labelKey: "nav.aboutUs", fallback: "About us", tint: "gray" },
-      ],
-    },
-    {
-      id: "support",
-      label: "SUPPORT",
-      labelKey: "nav.groupResources",
-      items: [
-        { href: "/FAQ", icon: navIconMarkup.faq, labelKey: "nav.faq", fallback: "FAQ", tint: "blue" },
-        { href: "/community", icon: navIconMarkup.community, labelKey: "nav.community", fallback: "Community", tint: "green" },
-        { href: "/feedback", icon: navIconMarkup.feedback, labelKey: "nav.feedback", fallback: "Feedback", tint: "orange" },
-        { href: "/status", icon: navIconMarkup.status, labelKey: "nav.status", fallback: "Status", tint: "teal" },
-      ],
-    },
-    {
-      id: "policies",
-      label: "POLICIES",
-      labelKey: "nav.groupPolicies",
-      items: [
-        { href: "/trust", icon: navIconMarkup.trust, labelKey: "nav.trustCenter", fallback: "Trust Center", tint: "blue" },
-        { href: "/security", icon: navIconMarkup.security, labelKey: "nav.security", fallback: "Security", tint: "gray" },
+        { href: "/updates", icon: navIconMarkup.activity, labelKey: "nav.newsLog", fallback: "News log", tint: "red" },
+        { href: "/trust", icon: navIconMarkup.security, labelKey: "nav.trustCenter", fallback: "Trust Center", tint: "blue" },
         { href: "/privacy", icon: navIconMarkup.privacy, labelKey: "nav.privacy", fallback: "Privacy Policy", tint: "blue" },
         { href: "/terms", icon: navIconMarkup.terms, labelKey: "nav.terms", fallback: "Terms", tint: "gray" },
-        { href: "/license", icon: navIconMarkup.license, labelKey: "nav.license", fallback: "License", tint: "gray" },
-        { href: "/brand", icon: navIconMarkup.brand, labelKey: "nav.brand", fallback: "Brand", tint: "purple" },
-        { href: "/accessibility", icon: navIconMarkup.accessibility, labelKey: "nav.accessibility", fallback: "Accessibility", tint: "blue" },
         { href: "/settings", icon: navIconMarkup.settings, labelKey: "nav.settings", fallback: "Settings", tint: "gray" },
       ],
     },
@@ -532,13 +510,12 @@ const createStandardFooter = () => {
       <span data-i18n="footer.tagline">Trust, status, privacy, and support links in one place.</span>
     </div>
     <nav class="site-footer-links" aria-label="Footer links" data-i18n-aria-label="aria.footerLinks">
+      <a href="/#projects" data-i18n="nav.projects">Projects</a>
+      <a href="/updates" data-i18n="nav.newsLog">News log</a>
       <a href="/trust" data-i18n="nav.trustCenter">Trust Center</a>
-      <a href="/status" data-i18n="nav.status">Status</a>
-      <a href="/security" data-i18n="nav.security">Security</a>
       <a href="/privacy" data-i18n="nav.privacy">Privacy Policy</a>
       <a href="/terms" data-i18n="nav.terms">Terms</a>
       <a href="/accessibility" data-i18n="nav.accessibility">Accessibility</a>
-      <a href="/sitemap" data-i18n="nav.sitemap">Sitemap</a>
     </nav>
   `;
 
