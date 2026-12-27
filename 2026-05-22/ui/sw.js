@@ -1,4 +1,4 @@
-const CACHE_NAME = "profile-offline-20261022-assist2";
+const CACHE_NAME = "profile-offline-20261022-nextA";
 const OFFLINE_URL = "/offline";
 const PRECACHE_URLS = [
   OFFLINE_URL,

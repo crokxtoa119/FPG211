@@ -7,6 +7,7 @@ updateScrollProgress();
 window.addEventListener("scroll", updateScrollProgress, { passive: true });
 window.addEventListener("resize", updateScrollProgress);
 setupPageSummary();
+setupHomeSections();
 updateScrollActions();
 window.addEventListener("scroll", updateScrollActions, { passive: true });
 window.addEventListener("resize", updateScrollActions);

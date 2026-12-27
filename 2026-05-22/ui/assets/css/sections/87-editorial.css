@@ -1953,3 +1953,195 @@ html:root[data-theme] body main.shell .status-editorial .status-monitor-note {
     transition: none;
   }
 }
+
+/* Long home page: projects, a plain list of what is stored, questions. */
+html:root[data-theme] body main.shell .home-projects {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-projects li {
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-projects li:first-child {
+  border-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-4);
+  align-items: center;
+  padding-block: var(--space-5);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-projects li:first-child .home-project {
+  padding-top: 0;
+}
+
+html:root[data-theme] body main.shell .home-project-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+html:root[data-theme] body main.shell .home-project-head strong {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.02em;
+}
+
+html:root[data-theme] body main.shell .home-project-body {
+  grid-column: 1;
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-project .home-arrow {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+}
+
+html:root[data-theme] body main.shell .home-project:hover .home-arrow {
+  transform: translateX(3px);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-badge {
+  padding: 2px var(--space-3);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-normal);
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-more {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+html:root[data-theme] body main.shell .home-more:hover .home-arrow {
+  transform: translateX(3px);
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-together {
+  display: grid;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+html:root[data-theme] body main.shell .home-faq-title {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-faq {
+  display: grid;
+  margin-top: calc(var(--space-6) * -1);
+}
+
+html:root[data-theme] body main.shell .home-faq details {
+  border-top: 1px solid var(--color-line);
+}
+
+html:root[data-theme] body main.shell .home-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--size-control);
+  padding-block: var(--space-3);
+  font-size: var(--text-md);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+html:root[data-theme] body main.shell .home-faq summary::after {
+  content: "+";
+  flex: none;
+  font-size: var(--text-lg);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-faq details[open] summary::after {
+  content: "\2212";
+}
+
+html:root[data-theme] body main.shell .home-faq details p {
+  max-width: 40em;
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+}
+
+html:root[data-theme] body main.shell .home-facts-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+html:root[data-theme] body main.shell .home-facts-list li {
+  padding-block: var(--space-4);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+html:root[data-theme] body main.shell .home-facts-list li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Sections fade in as they enter the viewport. No fallback: it is decoration. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes home-section-in {
+      from {
+        opacity: 0;
+        translate: 0 var(--space-5);
+      }
+    }
+
+    html:root[data-theme] body main.shell .home-editorial > :is(.home-split, .home-statement) {
+      animation: home-section-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  html:root[data-theme] body main.shell .home-project {
+    padding-block: var(--space-4);
+  }
+}
